@@ -8,7 +8,7 @@ format:
     toc-depth: 2
 ---
 
-Propuesta de trabajo del Módulo 3 para 2027. La logística y las condiciones del examen se confirman con coordinación.
+**Borrador didáctico para revisión.** La secuencia, las actividades, los materiales y la evaluación son propuestas de trabajo. La asignación del aula y la lista de alumnos son datos operativos confirmados.
 
 ## Alcance del módulo
 
@@ -22,11 +22,11 @@ Se usarán dos representaciones complementarias. El DAG explicita los supuestos 
 
 El primer módulo del curso comienza el **lunes 4 de enero**. El Módulo III se imparte **del 25 al 29 de enero y del 2 al 5 de febrero de 2027**, de **10:00 a 14:00**. Son 36 horas. El lunes 1 de febrero es feriado. El examen escrito está previsto para el viernes 5 de febrero.
 
-La coordinación valida el padrón y los datos de inscripción antes del módulo. Usar el número de lista para el seguimiento interno de asistencia y entregas.
+El aula asignada y la lista de alumnos están confirmadas. Los datos nominales y de contacto se gestionan en el padrón interno. Usar el número de lista para el seguimiento de asistencia y entregas.
 
 | Cuándo | Responsable propuesto | Qué dejar listo |
 |---|---|---|
-| Antes del 4 de enero | Miguel y coordinación | Verificar el padrón, acordar el canal para materiales y entregas, y confirmar datos faltantes. |
+| Antes del 4 de enero | Miguel y coordinación | Preparar el registro de trabajo a partir de la lista confirmada, completar los campos administrativos que falten y acordar el canal para materiales y entregas. |
 | Entre el 4 y el 22 de enero | Miguel y coordinación | Confirmar la política de recursos, duración y ponderación del examen. Consultar qué preparación en R traen los estudiantes y acordar una comprobación breve de instalación o ejecución. |
 | Antes del 25 de enero | Miguel | Preparar datos de trabajo locales, DAGs, esquemas de asignación, scripts iniciales, salidas de referencia y copias accesibles en el aula. Completar las guías de comparaciones y transformaciones, anidamiento y medidas repetidas. Verificar los materiales reutilizados desde una copia limpia. |
 | Al terminar el diagnóstico del 25 de enero | Miguel | Registrar resultados por criterio y decidir si la práctica supervisada con IA se realiza en equipos o mediante una demostración. Para el trabajo por equipos, formar parejas y, si hace falta, un trío. |

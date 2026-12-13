@@ -23,3 +23,7 @@ La [primera versión del plan](../99-archivo/m3-inecol-2027-plan-operativo-v1.qm
 > Guardé la revisión como **versión 2** y mantuve el calendario y la preparación del padrón.
 
 [Plan operativo revisado en Quarto](../01-diseno-curso/m3-inecol-2027-plan-operativo-v2.qmd). Las dos versiones publicadas se adaptaron para omitir referencias internas de coordinación y datos del grupo.
+
+## Aclaración del titular sobre el estado de la propuesta {#aclaracion-estado-propuesta}
+
+> No es necesario hacer esa compilación completa. También anotada que lo que estamos aportando aquí no es definitivo en cuanto a propuesta didáctica.  Lo que sí es sólido son los datos de aulas de clase y lista de alumnos.

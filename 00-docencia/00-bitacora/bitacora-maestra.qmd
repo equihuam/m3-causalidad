@@ -162,3 +162,14 @@ Las entradas históricas de agosto y la primera formulación de reproducibilidad
 **Implementación:** las nueve sesiones del [plan operativo de 2027](../01-diseno-curso/m3-inecol-2027-plan-operativo-v2.qmd) vinculan DAG, asignación, contraste, modelo e incertidumbre. Se conserva la [primera versión](../99-archivo/m3-inecol-2027-plan-operativo-v1.qmd) como referencia del cambio.
 
 **Pendientes:** ajustar las guías para cada práctica y confirmar con coordinación las condiciones del examen. La demostración, la ejecución por equipos y el criterio de acceso al piloto son propuestas del asistente sujetas a la preparación del grupo y los recursos disponibles.
+
+
+## DC-20261212-02 — 2026-12-12 — Precisar el estado del plan didáctico {#dc-20261212-02}
+
+**Aclara:** Miguel Equihua, titular del Módulo 3. **Registra:** asistente.
+
+**Fuente:** [Aclaración del titular sobre el estado de la propuesta](intercambio-rediseno-m3-2027.md#aclaracion-estado-propuesta).
+
+**Estado del plan:** la propuesta didáctica de [la entrada anterior](#dc-20261212-01), incluida la secuencia de las sesiones y los detalles de implementación, sigue en revisión. El aula asignada y la lista de alumnos son datos operativos confirmados por el titular.
+
+**Implementación:** se explicita esta distinción en el [plan de trabajo](../01-diseno-curso/m3-inecol-2027-plan-operativo-v2.qmd) y en el índice docente.

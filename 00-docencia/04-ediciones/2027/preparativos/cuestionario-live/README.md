@@ -43,3 +43,7 @@ Fuentes técnicas: [Quarto Live](https://r-wasm.github.io/quarto-live/), [persis
 ## Ensayo híbrido Quarto Live + Vevox
 
 Prototipo dividido: [hibrido-live-vevox.qmd](hibrido-live-vevox.qmd). Guía, evidencia de dos participantes ficticios y límites de identidad: [PRUEBA-HIBRIDA.md](PRUEBA-HIBRIDA.md). El script de compilación genera ambos prototipos; ninguno forma parte del libro.
+
+## Recepción Drive y Sheets (v0.2)
+
+Nueva etapa: [entregas-drive/README.md](entregas-drive/README.md). Incluye código del receptor, registro privado en Sheets, paquetes completos A/B y consolidación. Pruebas locales y remotas realizadas: recepción, acuses A/B e idempotencia verificadas; cotejo Vevox por interfaz. [Resultados vigentes](entregas-drive/PRUEBA-REMOTA.md).

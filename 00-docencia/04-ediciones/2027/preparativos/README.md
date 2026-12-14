@@ -25,3 +25,5 @@ Se leyó la conversación completa visible en el enlace compartido. Se intentó 
 La lectura del chat no verifica sus referencias externas ni sus afirmaciones de haber probado código. No se añadieron datos personales al padrón, no se investigaron perfiles de estudiantes ni se modificaron eventos del calendario.
 
 - [Ensayo Quarto Live + Vevox en pantalla dividida](cuestionario-live/PRUEBA-HIBRIDA.md): prototipo técnico probado con dos identidades ficticias, Excel y JSON cruzados; todavía no integrado al libro.
+
+- [Recepción Drive + Sheets + Vevox v0.2](cuestionario-live/entregas-drive/README.md): implementación y ensayo remoto con acuses A/B comprobados; cotejo por interfaz y consolidado privado. [Informe remoto](cuestionario-live/entregas-drive/PRUEBA-REMOTA.md).

@@ -4,7 +4,7 @@ $liveSourceDir = $PSScriptRoot
 $liveTempRoot = Join-Path ([System.IO.Path]::GetTempPath()) ('m3live-' + [guid]::NewGuid().ToString('N'))
 $liveTempDir = Join-Path $liveTempRoot 'diagnostico-m3-2027-v01'
 New-Item -ItemType Directory -Path $liveTempDir -Force | Out-Null
-foreach ($liveInputFile in @('_quarto.yml', 'diagnostico-inicial-live.qmd', 'interfaz-es.R', 'hibrido-live-vevox.qmd', '_extensions')) {
+foreach ($liveInputFile in @('_quarto.yml', 'diagnostico-inicial-live.qmd', 'interfaz-es.R', 'hibrido-live-vevox.qmd', 'hibrido-entregas-drive.qmd', 'receptor-drive.js', '_extensions')) {
     Copy-Item -LiteralPath (Join-Path $liveSourceDir $liveInputFile) -Destination $liveTempDir -Recurse
 }
 Push-Location $liveTempDir

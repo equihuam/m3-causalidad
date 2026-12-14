@@ -1,0 +1,17 @@
+{
+  "version": "m3-vevox-captura-ui-v01",
+  "fecha_observacion_utc": "2026-12-14T22:04:08.610Z",
+  "fuente": "Observación de perfiles y confirmaciones Vote received en la app participante; no es exportación Excel",
+  "sesion": "145137606",
+  "pregunta": "PRUEBA v02 Drive: pega el recibo del paquete recibido en Drive y añade tu interpretación causal. Usa el mismo nombre ficticio A/B.",
+  "filas": [
+    {
+      "nombre_vevox": "PRUEBA A",
+      "respuesta_vevox": "M3LIVE|ca5e7913-6238-46d0-805e-6703b1ecba6b|n=12;sin=9.0;con=11.0;ajuste=0.0;diferencia=2.0|sha256=a4817a7f8bb6e8cccd46eb512371198483e0e3ddfa53bed057f84ec2df9fa7bc | Diferencia descriptiva; causalidad requiere evidencia del diseño."
+    },
+    {
+      "nombre_vevox": "PRUEBA B",
+      "respuesta_vevox": "M3LIVE|e9b60ea9-526f-45a9-9994-ae8659b154e4|n=12;sin=9.0;con=11.0;ajuste=1.0;diferencia=3.0|sha256=1c9a0c0a451abf0a1d79c3377a0438f292e83193fa8231dd0299ba27c0eec5c0 | El ajuste artificial cambia el resultado; no es evidencia causal."
+    }
+  ]
+}

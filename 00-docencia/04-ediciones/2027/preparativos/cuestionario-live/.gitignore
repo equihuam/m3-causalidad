@@ -6,3 +6,5 @@
 **/*.quarto_ipynb
 /hibrido-live-vevox_files/
 /__pycache__/
+/hibrido-entregas-drive_files/
+**/__pycache__/

@@ -1,0 +1,98 @@
+{
+  "version": "m3-consolidado-v01",
+  "generado_utc": "2026-12-14T22:04:45.171833+00:00",
+  "fuente_cotejo": "captura_interfaz_participante",
+  "entregas": [
+    {
+      "archivo_original": "ca5e7913-6238-46d0-805e-6703b1ecba6b.json",
+      "acuse_servidor": {
+        "estado": "recibido",
+        "intento": "ca5e7913-6238-46d0-805e-6703b1ecba6b",
+        "sha256": "a4817a7f8bb6e8cccd46eb512371198483e0e3ddfa53bed057f84ec2df9fa7bc",
+        "recibido_utc": "2026-12-14T21:56:10.718Z",
+        "folio": "M3-4590cedd-2c45-4577-af87-26ac8e75f3ea",
+        "identidad": "declarada; pendiente de cotejo Vevox"
+      },
+      "evidencia": {
+        "version": "m3-entrega-v02",
+        "actividad": "diagnostico-hibrido-piloto",
+        "intento": "ca5e7913-6238-46d0-805e-6703b1ecba6b",
+        "fecha_cliente": "2026-12-14T21:56:08.420Z",
+        "dataset": "macetas-sinteticas-12-v01",
+        "participante": {
+          "nombre": "PRUEBA A",
+          "numero_lista": "0",
+          "tipo_identidad": "declarada"
+        },
+        "respuestas": [
+          {
+            "id": "unidad",
+            "respuesta": "La maceta es la unidad experimental."
+          },
+          {
+            "id": "prediccion",
+            "respuesta": "Predigo diferencia de 2 cm para el ensayo A."
+          },
+          {
+            "id": "interpretacion",
+            "respuesta": "Diferencia descriptiva. La causalidad requiere evidencia del diseño y sus supuestos."
+          }
+        ],
+        "resultado_R": "n=12;sin=9.0;con=11.0;ajuste=0.0;diferencia=2.0",
+        "codigo": "ajuste <- 0\nmacetas <- data.frame(\n  id = sprintf(\"M%02d\", 1:12),\n  tratamiento = rep(c(\"sin\", \"con\"), each = 6),\n  longitud_cm = c(7,8,9,9,10,11,9,10,11,11,12,13)\n)\nstopifnot(nrow(macetas) == 12, !anyDuplicated(macetas$id))\nmedias <- tapply(macetas$longitud_cm, macetas$tratamiento, mean)\ndiferencia <- unname(medias[\"con\"] - medias[\"sin\"]) + ajuste\n# Esta cadena se exporta desde R a la interfaz, sin transcribir el resultado.\nresultado_recibo <- sprintf(\"n=%d;sin=%.1f;con=%.1f;ajuste=%.1f;diferencia=%.1f\",\n  nrow(macetas), medias[\"sin\"], medias[\"con\"], ajuste, diferencia)\ncat(resultado_recibo)"
+      },
+      "sha256": "a4817a7f8bb6e8cccd46eb512371198483e0e3ddfa53bed057f84ec2df9fa7bc",
+      "cotejo_vevox": {
+        "estado": "coincide_ui",
+        "nombre_vevox": "PRUEBA A",
+        "respuesta_vevox": "M3LIVE|ca5e7913-6238-46d0-805e-6703b1ecba6b|n=12;sin=9.0;con=11.0;ajuste=0.0;diferencia=2.0|sha256=a4817a7f8bb6e8cccd46eb512371198483e0e3ddfa53bed057f84ec2df9fa7bc | Diferencia descriptiva; causalidad requiere evidencia del diseño."
+      }
+    },
+    {
+      "archivo_original": "e9b60ea9-526f-45a9-9994-ae8659b154e4.json",
+      "acuse_servidor": {
+        "estado": "recibido",
+        "intento": "e9b60ea9-526f-45a9-9994-ae8659b154e4",
+        "sha256": "1c9a0c0a451abf0a1d79c3377a0438f292e83193fa8231dd0299ba27c0eec5c0",
+        "recibido_utc": "2026-12-14T21:58:07.567Z",
+        "folio": "M3-2880bba7-dfdc-4e04-b3ba-b811eb8c783b",
+        "identidad": "declarada; pendiente de cotejo Vevox"
+      },
+      "evidencia": {
+        "version": "m3-entrega-v02",
+        "actividad": "diagnostico-hibrido-piloto",
+        "intento": "e9b60ea9-526f-45a9-9994-ae8659b154e4",
+        "fecha_cliente": "2026-12-14T20:41:51.041Z",
+        "dataset": "macetas-sinteticas-12-v01",
+        "participante": {
+          "nombre": "PRUEBA B",
+          "numero_lista": "0",
+          "tipo_identidad": "declarada"
+        },
+        "respuestas": [
+          {
+            "id": "unidad",
+            "respuesta": "La maceta, no las hojas individuales."
+          },
+          {
+            "id": "prediccion",
+            "respuesta": "Con ajuste artificial 1, predigo 3 cm."
+          },
+          {
+            "id": "interpretacion",
+            "respuesta": "El ajuste cambia el resultado a propósito; no es evidencia causal."
+          }
+        ],
+        "resultado_R": "n=12;sin=9.0;con=11.0;ajuste=1.0;diferencia=3.0",
+        "codigo": "ajuste <- 1\nmacetas <- data.frame(\n  id = sprintf(\"M%02d\", 1:12),\n  tratamiento = rep(c(\"sin\", \"con\"), each = 6),\n  longitud_cm = c(7,8,9,9,10,11,9,10,11,11,12,13)\n)\nstopifnot(nrow(macetas) == 12, !anyDuplicated(macetas$id))\nmedias <- tapply(macetas$longitud_cm, macetas$tratamiento, mean)\ndiferencia <- unname(medias[\"con\"] - medias[\"sin\"]) + ajuste\n# Esta cadena se exporta desde R a la interfaz, sin transcribir el resultado.\nresultado_recibo <- sprintf(\"n=%d;sin=%.1f;con=%.1f;ajuste=%.1f;diferencia=%.1f\",\n  nrow(macetas), medias[\"sin\"], medias[\"con\"], ajuste, diferencia)\ncat(resultado_recibo)"
+      },
+      "sha256": "1c9a0c0a451abf0a1d79c3377a0438f292e83193fa8231dd0299ba27c0eec5c0",
+      "cotejo_vevox": {
+        "estado": "coincide_ui",
+        "nombre_vevox": "PRUEBA B",
+        "respuesta_vevox": "M3LIVE|e9b60ea9-526f-45a9-9994-ae8659b154e4|n=12;sin=9.0;con=11.0;ajuste=1.0;diferencia=3.0|sha256=1c9a0c0a451abf0a1d79c3377a0438f292e83193fa8231dd0299ba27c0eec5c0 | El ajuste artificial cambia el resultado; no es evidencia causal."
+      }
+    }
+  ],
+  "intentos_vevox_sin_json": []
+}

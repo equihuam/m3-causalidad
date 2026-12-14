@@ -1,9 +1,12 @@
 project:
   type: default
   output-dir: _salida
+  resources:
+    - receptor-drive.js
   render:
     - diagnostico-inicial-live.qmd
     - hibrido-live-vevox.qmd
+    - hibrido-entregas-drive.qmd
 lang: es
 engine: knitr
 format:

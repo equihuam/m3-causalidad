@@ -1,0 +1,34 @@
+---
+title: "Plan operativo 2027: recepción y revisión inicial"
+date: 2026-12-14
+lang: es
+---
+
+## Procedencia y preservación
+
+El responsable aportó el archivo `m3-inecol-2027-plan-operativo.qmd.md` en este chat el 14 de diciembre de 2026. Se copió íntegro como [m3-inecol-2027-plan-operativo.qmd](m3-inecol-2027-plan-operativo.qmd), restaurando la extensión Quarto. Se comprobó igualdad de huellas SHA-256 entre el adjunto y la copia. No se modificó el contenido del original.
+
+Registra e implementa: asistente. Estado: **borrador recuperado para revisión**. Aportar el documento permite incorporarlo a los preparativos; no demuestra adopción de sus horarios internos, evaluación, criterios o actividades. Permanece fuera del libro y del paquete estudiantil.
+
+## Qué añade frente al texto del chat
+
+- Desglosa las nueve sesiones con resultados esperados, actividades, productos y materiales.
+- Explicita pausas de 11:30–11:40 y 12:45–12:55 en las primeras ocho sesiones. Las 36 horas corresponden a la agenda completa, incluidas pausas y evaluación.
+- Propone ocho parejas y un trío para 19 asistentes, sujeto a asistencia.
+- Fija un criterio propuesto para el piloto agéntico: al menos 75 % de los diagnósticos completos con las tres tareas logradas y viabilidad gratuita comprobada en aula; con 19 diagnósticos completos, 15 personas. Este umbral no era visible en el texto del chat recuperado inicialmente.
+- Sitúa una demostración agéntica el 2 de febrero y la ejecución condicionada por equipos el 3 de febrero, con una vía preparada si el acceso o los fundamentos requieren apoyo.
+- Describe dos mesas para el caso de ocho bandejas y 32 plantas. Afirma un efecto estimado de +1,5 g y 29 frente a 5 grados de libertad residuales en un conjunto balanceado.
+- Propone un examen escrito de dos horas, sin IA sujeto a acuerdo, seguido de revisión de la pregunta propia y reflexión final.
+
+## Aspectos pendientes
+
+1. **Práctica de bandejas:** siguen faltando el adjunto, los datos y el código. La estimación de +1,5 g y los grados de libertad son resultados declarados en el plan, no cálculos reproducidos aquí. Tampoco se certifican la independencia ni el error adecuado sin revisar la asignación concreta.
+2. **Materiales:** el plan llama «ya preparada» a la práctica de bandejas, pero todavía no está disponible en esta copia. Identifica como pendientes las guías de comparaciones y transformaciones, anidamiento y medidas repetidas. Revisar también disponibilidad y ejecución de todos los scripts, casos y salidas citados.
+3. **Diagnóstico y piloto:** precisar cómo se califican las tres tareas y cómo se atiende a quienes no las logren. El umbral grupal no sustituye el apoyo individual. La disponibilidad gratuita y el ensayo del flujo requieren comprobación real.
+4. **Evaluación:** confirmar duración, recursos y ponderación con coordinación; no convertir las propuestas del borrador en decisiones vigentes.
+5. **Transferencia al proyecto:** el último criterio pide justificar un cambio concreto. El programa actual admite también continuidades justificadas en la pregunta inicial. Al adaptar el plan, conservar esa posibilidad para no exigir un cambio artificial.
+6. **Padrón:** el nivel deducido de prefijos MM/DD y los programas individuales requieren confirmación administrativa. Conservar la lista canónica sin promover inferencias a datos verificados.
+
+## Siguiente uso
+
+Usar este documento como base concreta para revisar cada sesión frente al programa de coordinación y los fundamentos del proyecto. Registrar las decisiones que adopte el responsable en la bitácora docente; trabajar las futuras adaptaciones en una copia identificada, conservando este original.

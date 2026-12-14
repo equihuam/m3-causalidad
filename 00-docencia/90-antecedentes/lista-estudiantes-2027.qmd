@@ -1,0 +1,8 @@
+---
+title: "Lista de referencia de estudiantes — edición 2027"
+lang: es
+---
+
+La referencia vigente se encuentra en la [carpeta de la edición 2027](../04-ediciones/2027/README.md), junto con su procedencia, aula y agenda.
+
+La lista canónica está en [estudiantes.csv](../04-ediciones/2027/estudiantes.csv). Se conserva esta ruta como enlace de continuidad; la tabla se trasladó al CSV el 14 de diciembre de 2026 por solicitud del responsable del curso.

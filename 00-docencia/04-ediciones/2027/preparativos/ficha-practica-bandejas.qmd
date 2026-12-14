@@ -1,0 +1,30 @@
+---
+title: "Práctica de bandejas: ficha para revisar y desarrollar"
+lang: es
+---
+
+## Procedencia y estado
+
+Idea descrita en la [conversación de planeación](https://chatgpt.com/share/6b2032a1-e954-83e8-bd6c-dc1c6a9f3e2f?ogimg=plain). Ficha elaborada por el asistente el 14 de diciembre de 2026 a partir del texto visible. **No es el archivo original `m3-inecol-2027-practica-bandejas.qmd`**, cuyo contenido no se recuperó. No contiene datos ni resultados de referencia y no está lista para entrega estudiantil.
+
+## Idea recuperada
+
+**Actualización:** el [plan operativo recuperado](m3-inecol-2027-plan-operativo.qmd) añade que hay dos mesas y declara una diferencia de +1,5 g y 29 frente a 5 grados de libertad residuales. Son afirmaciones del borrador; el adjunto de la práctica, los datos y el código siguen sin recuperarse. Esta ficha mantiene pendientes las comprobaciones siguientes.
+
+El chat propone auditar una respuesta de IA que trata 32 plantas como réplicas independientes aunque el tratamiento fue asignado a ocho bandejas. Los estudiantes compararían análisis y discutirían cómo cambia la incertidumbre. La fecha sugerida en la conversación es el 29 de enero de 2027; su inclusión no está adoptada.
+
+El argumento didáctico es distinguir unidad de asignación, unidad de observación y replicación. Se vincula con la revisión de una afirmación plausible y su contraste con el diseño y los cálculos.
+
+## Qué debe comprobarse antes de usarla
+
+- Recuperar la asignación concreta: número de tratamientos, bandejas por tratamiento, plantas por bandeja, mecanismo de aleatorización y posibles pérdidas. El total 32/8 no basta para reconstruir el diseño.
+- Precisar el estimando, la respuesta y las condiciones para interpretar el contraste causalmente.
+- Identificar el análisis que corresponde al diseño y explicar qué independencia supone cada alternativa.
+- Recuperar o generar de manera explícita los datos simulados y su mecanismo, semilla, unidades y diccionario. Una simulación examina el procedimiento bajo ese mecanismo; no aporta evidencia empírica sobre plantas reales.
+- Ejecutar y contrastar código, estimación, error estándar e intervalos. El chat afirma igualdad de estimaciones entre dos análisis: debe comprobarse bajo el diseño y modelos concretos. No es una propiedad garantizada en cualquier conjunto de datos.
+- No prometer que un intervalo siempre se ensancha por una cantidad determinada: recuperar el caso y examinar sus resultados.
+- Preparar una respuesta de IA auditable, una vía sin servicio de IA y una guía docente de comprobación separada de la consigna estudiantil.
+
+## Posibles evidencias de aprendizaje — propuesta nueva para revisión
+
+Un esquema de asignación y medición; una comparación reconstruible de análisis; una conclusión acotada por diseño y supuestos; y una entrada de bitácora que registre el error inicial, la evidencia revisada y el cambio de confianza. Esta especificación es una propuesta del asistente de este proyecto, no texto recuperado del adjunto.

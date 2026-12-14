@@ -1,0 +1,300 @@
+---
+title: "M3 2027: propuesta de actividades y contenidos"
+subtitle: "Nueve sesiones para articular causalidad, análisis y delegación crítica a IA"
+date: 2026-12-14
+lang: es
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    embed-resources: true
+---
+
+## Estado y recomendación principal
+
+**Borrador v1 para deliberación docente. Propone y registra: asistente.** Fuente del encargo: solicitud del responsable en este chat de integrar lo recuperado con el libro y valorar cuándo introducir el enfoque agéntico. El responsable plantea como supuesto de planeación que el grupo ya usa IA web; no se trata de una medición de su competencia crítica ni técnica. Ninguna actividad, duración, regla de avance o ponderación de este documento se presenta como decisión adoptada.
+
+**Recomiendo exponer al grupo al enfoque agéntico, con una introducción gradual y una práctica operativa condicionada.** Formalizar el uso web desde el día 1; presentar la diferencia entre consultar y delegar acciones al cerrar el día 4; mostrar un ciclo completo supervisado el día 6; realizar un ensayo acotado en equipos el día 7 si están dadas las condiciones; auditar sus resultados el día 8. No organizar el módulo alrededor de aprender una plataforma.
+
+El momento decisivo es cuando el estudiante ya puede decir **qué comparación quiere, qué archivos intervienen, qué cambio espera y qué comprobación aceptará**. Antes de eso, delegar puede ocultar precisamente las decisiones que buscamos enseñar. Esperar hasta la última sesión, en cambio, dejaría poco tiempo para revisar el efecto de la delegación.
+
+La alfabetización sobre agentes puede ser común a todos mediante demostración o expediente preparado. La operación directa no será requisito para aprobar: quien use la vía manual debe demostrar el mismo juicio científico. Observar una ejecución o auditar un expediente no equivale a haber operado un agente; registraremos esas experiencias de manera distinta.
+
+## Bases y decisiones que permanecen abiertas
+
+Se usan como antecedentes el [plan operativo recuperado](m3-inecol-2027-plan-operativo.qmd), su [revisión](revision-plan-operativo-recuperado.qmd), el [programa del libro](../../../../01-estudiantes/00-curso/programa-del-curso.qmd), la [secuencia epistemológica](../../../01-diseno-curso/contenido-tematico-y-experiencia-de-aprendizaje.qmd), el [marco epistemológico](../../../01-diseno-curso/marco-epistemologico-ia-causalidad.qmd) y la [arquitectura de talleres](../../../01-diseno-curso/arquitectura-actividades-rstudio.qmd).
+
+El calendario local fija nueve eventos, de 10:00 a 14:00, del 25–29 de enero y 2–5 de febrero. Conservamos los temas de esos eventos como marco de trabajo; no se ha contrastado aquí el programa analítico adjunto de coordinación. El examen figura en agenda el 5 de febrero; formato, duración, recursos y peso requieren acuerdo. La [logística de la edición](../README.md) conserva aula y fuentes.
+
+La secuencia del libro tiene un énfasis distinto de la agenda: pregunta → contrafactual → DAG → identificación → diseño → análisis → auditoría → reflexión. La propuesta siguiente **redistribuye ese recorrido entre los problemas estadísticos de cada jornada**. No afirma impartir íntegros todos los talleres ni cubrir un curso completo de inferencia causal y otro de modelos mixtos en paralelo.
+
+Para proyectos observacionales se permite concluir que la pregunta causal todavía no es identificable y acotar el análisis a una asociación. El objetivo es justificar el alcance, no forzar que todos los proyectos parezcan experimentales.
+
+## Qué formalizamos del uso web que ya existe
+
+La familiaridad con un chat no garantiza capacidad para evaluar sus contribuciones. Desde el comienzo se utiliza un protocolo común, tomado de las [controversias](../../../../01-estudiantes/02-actividades/controversias-ia/README.md) y la [auditoría epistemológica](../../../../01-estudiantes/02-actividades/auditoria-epistemologica-ia.qmd):
+
+1. Plantear la pregunta y una predicción o respuesta propia **antes** de consultar.
+2. Dar contexto suficiente: unidades, diseño, datos disponibles y límites.
+3. Pedir una tarea acotada: una objeción, una alternativa o la revisión de una decisión.
+4. Separar afirmaciones y distinguir tipo, respaldo y alcance causal.
+5. Comprobar con el recurso pertinente: fuente, cálculo, diseño, contraejemplo o simulación explícita.
+6. Justificar qué se acepta, corrige, descarta o deja pendiente y actualizar la confianza.
+7. Conservar el fragmento utilizado, su procedencia disponible y la evidencia en archivos propios, enlazados desde la bitácora.
+
+Se presenta la generación probabilística insuficientemente anclada como una manera didáctica de examinar alucinaciones, sin usarla como explicación técnica exhaustiva. Un dato inventado, una hipótesis especulativa y un salto inferencial no son el mismo problema. La creatividad amplía alternativas; la evidencia y los supuestos restringen cuáles podemos defender.
+
+No se requiere aprender trucos de prompts ni producir muchas consultas. Un único intercambio bien comprobado puede ser suficiente. Las respuestas prefabricadas están identificadas como construidas para el curso; no se atribuyen a una plataforma real. La [continuidad gratuita](../../../../01-estudiantes/01-guias/guia-continuidad-ia-free-tier.qmd) se enseña con archivos y un resumen de estado, sin depender de la memoria del chat.
+
+## Organización del tiempo y de los productos
+
+Son **36 horas de agenda**. Para las primeras ocho sesiones se proponen cinco bloques, con 220 minutos efectivos y dos pausas. La sesión final tiene distribución propia. Estos horarios internos sustituyen, en este borrador, las pausas del plan recuperado; no cambian los eventos del calendario.
+
+| Bloque | Horario | Función habitual |
+|---|---|---|
+| A | 10:00–10:20 | Recuperar una idea, anticipar y localizar la dificultad |
+| B | 10:20–11:15 | Construcción conceptual y decisiones de diseño |
+| Pausa | 11:15–11:25 | 10 minutos |
+| C | 11:25–12:25 | Práctica guiada con datos, código o argumentos |
+| Pausa | 12:25–12:35 | 10 minutos |
+| D | 12:35–13:20 | Contraste, auditoría o revisión entre pares |
+| E | 13:20–14:00 | Transferencia al proyecto, evidencia y retroalimentación |
+
+Las cápsulas de epistemología, IA y reproducibilidad ocurren dentro de esos bloques. No se suman las duraciones completas de las guías a la jornada. Se identifican abajo los extractos adaptados y las actividades completas.
+
+Cada persona conserva una pregunta propia y una bitácora analítica. Cada equipo desarrolla **un anexo reproducible acumulativo**, preferentemente con el factorial de agua × fertilización del libro; los otros casos sirven para contrastar diseños, sin exigir un paquete completo nuevo por sesión. Las prácticas producen aportes a ese anexo y evidencias breves, no nueve informes extensos. Se proponen ocho parejas y un trío si asisten 19 personas, con funciones rotatorias de ejecución, revisión e interpretación.
+
+## Mapa de las nueve sesiones
+
+| Sesión | Fecha | Tema estadístico de agenda | Pregunta epistemológica | Función de IA |
+|---:|---|---|---|---|
+| 1 | 25 de enero | ANOVA de una vía | ¿Qué permite pasar de diferencia observada a efecto causal? | Formalizar la auditoría de una respuesta |
+| 2 | 26 de enero | Comparaciones y transformaciones | ¿Qué contraste y escala responden la pregunta? | Formular una objeción y comprobarla |
+| 3 | 27 de enero | Factoriales e interacción | ¿Cómo depende el efecto de otra condición? | Contrastar interpretaciones y dejar un resultado reconstruible |
+| 4 | 28 de enero | Efectos fijos, aleatorios y mixtos | ¿Qué agrupación y supuestos sostienen la inferencia? | Criticar el ajuste indiscriminado; introducir delegación |
+| 5 | 29 de enero | Bloques completos al azar | ¿Cuántas réplicas del tratamiento hay realmente? | Auditar pseudorreplicación y comprobar preparación |
+| 6 | 2 de febrero | Anidamiento | ¿Qué representa cada nivel y qué depende de qué? | Demostración de un ciclo agéntico acotado |
+| 7 | 3 de febrero | Parcelas divididas | ¿Qué nivel de asignación sostiene cada contraste? | Ensayo supervisado o vía manual equivalente en objetivos |
+| 8 | 4 de febrero | Medidas repetidas | ¿Qué reconstruimos y qué sigue abierto? | Auditoría independiente del resultado y su interpretación |
+| 9 | 5 de febrero | Evaluación y cierre | ¿Qué podemos defender y qué cambió o se mantuvo? | Evaluar juicio propio y uso documentado de las herramientas |
+
+## Sesión 1 — Pregunta, evidencia y ANOVA de una vía
+
+**Resultado esperado:** distinguir descripción, asociación, predicción y causalidad; identificar unidad y comparación; interpretar una diferencia y su incertidumbre sin confundir una prueba con identificación causal.
+
+| Bloque | Actividad y contenido |
+|---|---|
+| A · 20 min | Diagnóstico breve, sin calificación: 5 min para unidades y réplicas; 5 para formular un contraste; 5 para ejecutar un script mínimo proporcionado; 5 para decir cómo comprobarían una afirmación de IA. No resolver una consulta de IA durante el diagnóstico. |
+| B · 55 min | Controversia de germinación completa: separar afirmaciones, defender y objetar, revelar A y B en orden, actualizar confianza y redactar una conclusión acotada. Introducir contrafactual y explicitar el supuesto que conecta grupos observados con ese contraste. |
+| C · 60 min | Caso continuo simple de fertilización: medias, predictor categórico, diferencia con intervalo, idea de prueba F y residuos. Script guiado previamente probado. Germinación es el caso argumental; no se añade aquí un taller de modelos binomiales. |
+| D · 45 min | 20 min para comparar el resultado estadístico con una conclusión causal; 15 para aplicar el protocolo de IA a una afirmación del caso continuo; 10 para modelar una entrada de bitácora con evidencia y límites. |
+| E · 40 min | Escribir la versión inicial de una pregunta propia, unidades, comparación y evidencia necesaria. Guardar versión sin sobrescribirla; retroalimentación por pares. Abrir proyecto con README, fuentes y resultados identificados. |
+
+**Se conserva:** cuartilla inicial, diagnóstico y una tabla de auditoría enlazada desde la primera entrada de bitácora. La pregunta inicial puede ser imperfecta; no es una prueba de conocimientos previos.
+
+**Base:** [germinación](../../../../01-estudiantes/02-actividades/controversias-ia/01-germinacion-y-causalidad.qmd), [bitácora](../../../../01-estudiantes/01-guias/guia-bitacora-analitica.qmd). **Por preparar:** script y datos del caso continuo, hoja diagnóstica y pauta breve de revisión. No se presupone recuperar sin ajustes el caso de fertilización de 2026.
+
+## Sesión 2 — Contrastes, escala y primeros DAG
+
+**Resultado esperado:** formular un contraste antes de elegir la prueba, reconocer la familia de comparaciones y representar una causa común y un mediador sin decidir las flechas por significancia estadística.
+
+| Bloque | Actividad y contenido |
+|---|---|
+| A · 20 min | Recuperar dos preguntas iniciales y escribir la comparación contrafáctica correspondiente. Distinguir estimando, estimación y población de referencia. |
+| B · 55 min | Comparaciones planeadas frente a todos los pares; multiplicidad; escala de la respuesta y transformaciones. Formular la familia antes de consultar resultados y distinguir diferencia de medias de razón en escala original. |
+| C · 60 min | Práctica guiada con cuatro tratamientos: 35 min de contrastes e intervalos y 25 de un ejemplo preparado de transformación para datos positivos. No transformar automáticamente porque una prueba de normalidad sea significativa. |
+| D · 45 min | Introducción acotada a Dagitty: historia del dosel, causa común y mediación, predicción del ajuste y definición textual del DAG. Se toma un extracto del taller de 75 min; no se pretende completarlo. Distinguir supuestos del grafo y evidencia sobre el mundo. |
+| E · 40 min | 15 min para pedir a IA o a un par una objeción al contraste y comprobarla; 25 para añadir a la pregunta propia un contraste, su escala, un DAG provisional y una flecha incierta. |
+
+**Se conserva:** contraste justificado, ejemplo de interpretación en escala pertinente y DAG inicial comentado. La objeción no se acepta sólo porque parezca sofisticada.
+
+**Base:** [introducción a Dagitty](../../../../01-estudiantes/02-actividades/talleres-rstudio/00-introduccion-dagitty-web-r.qmd). **Por preparar:** guía de comparaciones y transformación con datos positivos y comprobaciones; no asumir que toda simulación normal del libro sirve para logaritmos.
+
+## Sesión 3 — Factorial, mecanismos e interacción
+
+**Resultado esperado:** interpretar interacción mediante efectos condicionados, relacionar asignación y contraste y comenzar un resultado acumulativo que un tercero pueda reconstruir.
+
+| Bloque | Actividad y contenido |
+|---|---|
+| A · 20 min | Esbozar DAG de agua y fertilización a biomasa; marcar asignación y supuestos. Anticipar perfiles de medias y distinguir interacción estadística de afirmación sobre mecanismo. |
+| B · 55 min | Factorial 2 × 2, regresión, efectos principales, efectos condicionados y diferencia de diferencias. Separar aleatorización experimental de muestreo de una población. |
+| C · 60 min | Ejecutar el núcleo del taller agua × fertilización: generador identificado, semilla, modelo, gráfico y dos contrastes condicionados. Guardar una sola realización de datos para comparar análisis sobre la misma muestra. |
+| D · 45 min | Revisar una interpretación de IA y rastrear su cifra hasta el código. Comparar tres representaciones: DAG causal, dependencias computacionales y mapa de afirmación–evidencia; una flecha computacional no prueba causalidad. |
+| E · 40 min | 20 min para iniciar README y ficha del anexo con un resultado principal y criterio numérico de comprobación; 20 para transferir a la pregunta propia un modificador del efecto o justificar por qué no corresponde. |
+
+**Se conserva:** minirreporte factorial y primera versión del anexo. En las fases A–D hay tiempo para el núcleo del taller de 100 min; sus extensiones no se agregan completas.
+
+**Base:** [factorial](../../../../01-estudiantes/02-actividades/talleres-rstudio/01-factorial-completamente-aleatorizado.qmd), [ficha reproducible](../../../../01-estudiantes/01-guias/ficha-entrega-reproducible.qmd). **Por preparar:** selección exacta de apartados, script separado si se utilizará y resultado de referencia probado.
+
+## Sesión 4 — Agrupación, ajuste y límites del modelo
+
+**Resultado esperado:** distinguir agrupación de confusión, efecto fijo de aleatorio según la pregunta, y ajuste estadístico de justificación causal.
+
+| Bloque | Actividad y contenido |
+|---|---|
+| A · 20 min | Devolver errores comunes del diagnóstico y del DAG. Introducir colisionador y selección con una historia breve, retomando causa común y mediador. |
+| B · 55 min | Construir la jerarquía de un caso preparado con grupos; comparar la pregunta sobre grupos concretos con inferencia a una población de grupos. Variación entre grupos e interceptos aleatorios. Un modelo mixto no crea réplicas ni elimina confusión automáticamente. |
+| C · 60 min | Contrastar dos modelos guiados sobre los mismos datos y observar estimación, intervalo y variación entre grupos. Usar una extracción validada del caso de parcela dividida o un caso mínimo propio; no impartir aún toda la aleatorización en dos etapas. |
+| D · 45 min | Extracto dirigido de «controlar todas las variables»: localizar mediación y selección en sobrevivientes; examinar por qué añadir predictores no identifica cualquier efecto. Reducir rondas, conservando el miniprotocolo completo y sus condiciones; no se realiza aquí la guía completa de 70 min. |
+| E · 40 min | 25 min para revisar una variable que cada estudiante ajustaría y registrar su razón; 15 para presentar qué cambia al pasar de chat a agente: acceso a archivos, acciones, ciclo de revisión y responsabilidad humana. Aún no se opera un agente. |
+
+**Se conserva:** decisión de modelo y variable de ajuste con justificación; primera delimitación de qué podría delegarse y qué decisión conserva el investigador.
+
+**Base:** [controversia de ajuste](../../../../01-estudiantes/02-actividades/controversias-ia/02-controlar-todas-las-variables.qmd) y [parcela dividida](../../../../01-estudiantes/02-actividades/talleres-rstudio/03-parcela-dividida.qmd). **Por preparar:** ejemplo de modelos y extracto con supuestos suficientes; no introducir otro paquete por comodidad sin probar el entorno.
+
+## Sesión 5 — Bloques, pseudorreplicación y preparación para delegar
+
+**Resultado esperado:** explicar cómo la asignación determina las réplicas y justificar la representación de bloques y submuestras, antes de aceptar una fórmula o un resultado de IA.
+
+| Bloque | Actividad y contenido |
+|---|---|
+| A · 20 min | Contar filas, unidades de observación y unidades que reciben el tratamiento; anticipar dónde una respuesta de IA podría confundirlas. |
+| B · 55 min | Diseño en bloques: restricción de la aleatorización y comparación dentro de bloque; núcleo conceptual del taller disponible. El bloqueo no mejora siempre la precisión ni reemplaza la replicación. |
+| C · 60 min | Vía principal hoy disponible: núcleo de R del taller de bloques, con y sin representación de bloque sobre los mismos datos. Si bandejas se recupera y valida antes del curso, puede sustituir este bloque; no se suman dos prácticas completas. |
+| D · 45 min | Vía disponible: extracto de «muchas observaciones, pocas réplicas», contrastando asignación no aleatoria y aleatoria, sin completar la guía de 70 min. Con bandejas validada, usar en su lugar su auditoría por planta/bandeja y la variante de tratamiento por mesa. |
+| E · 40 min | 20 min para que cada integrante explique el contraste, localice archivos, proponga un cambio y su comprobación; 20 para registrar una decisión del proyecto y preparar la ficha del anexo. El docente recoge necesidades de apoyo para los días 6–7. |
+
+**Se conserva:** argumento sobre la unidad experimental, comparación comprobada y ficha de preparación. No se adopta la cifra +1,5 g del plan recuperado sin datos y ejecución que la respalden.
+
+**Base:** [bloques](../../../../01-estudiantes/02-actividades/talleres-rstudio/02-bloques-aleatorizados.qmd), [pseudorreplicación](../../../../01-estudiantes/02-actividades/controversias-ia/03-muchas-observaciones-pocas-replicas.qmd), [ficha de bandejas](ficha-practica-bandejas.qmd). **Por preparar:** seleccionar el núcleo y validar el caso que efectivamente se utilizará. La opción con materiales existentes evita depender del adjunto aún faltante.
+
+## Sesión 6 — Anidamiento y demostración agéntica supervisada
+
+**Resultado esperado:** representar jerarquía, identificar qué archivo o fórmula representa esa estructura y juzgar un cambio propuesto y ejecutado por un agente.
+
+| Bloque | Actividad y contenido |
+|---|---|
+| A · 20 min | Recuperar unidades, explicar la diferencia entre cruce y anidamiento y anticipar errores con identificadores locales repetidos. |
+| B · 55 min | Un caso mínimo de parcelas y mediciones anidadas; estructura del modelo y límites de información. Comparar jerarquía de muestreo y nivel de asignación, sin intercambiarlos. |
+| C · 60 min | Ajuste guiado en R con datos y salidas preparados; un ejemplo controlado de identificador o fórmula incorrectos y su corrección. Acordar qué debería cambiar y qué permanecer igual. |
+| D · 45 min | Demostración docente agéntica: 5 min de encargo y predicción; 10 de plan y delimitación; 10 de inspección del cambio; 10 de ejecución y prueba; 10 de interpretación y límites. Todos auditan con una hoja común. Si falla el acceso, auditar un expediente de ejecución real previamente preparado e identificado. |
+| E · 40 min | 20 min para explicar individualmente por qué aceptar o rechazar el cambio; 20 para cerrar el estado del anexo y el paquete de continuidad. Registrar quién operó, observó o auditó un expediente. |
+
+**Se conserva:** esquema jerárquico, fórmula razonada, predicción y juicio sobre el cambio. Una ejecución finalizada no demuestra que el cambio represente bien el diseño.
+
+**Por preparar:** guía mínima de anidamiento, datos, modelos, resultados de comprobación y demostración ensayada. No hay un taller completo de anidamiento listo en el libro. Si no se dispone de agente, el objetivo de alfabetización se mantiene con el expediente; la operación real queda pendiente.
+
+## Sesión 7 — Parcela dividida y ensayo acotado
+
+**Resultado esperado:** justificar dos escalas de asignación e incertidumbre y mantener control del análisis al delegar una tarea pequeña.
+
+| Bloque | Actividad y contenido |
+|---|---|
+| A · 20 min | Dibujar la aleatorización en dos etapas y definir un contraste por factor. Recuperar lo que un efecto aleatorio no resuelve. |
+| B · 55 min | Riego en parcela completa y fertilización en subparcela; estratos de error y comparación con un factorial completamente aleatorizado. |
+| C · 60 min | Núcleo de R del taller de parcela dividida: ajuste, contraste por factor y comparación razonada con el análisis ingenuo. Preparar datos fijos y una versión identificada. |
+| D · 45 min | Ensayo agéntico por equipos preparados o ejecución manual con revisión por pares: una sola tarea de comprobación sobre el anexo factorial ya conocido, siguiendo el ciclo definido abajo. No pedir al agente que elija el diseño ni que resuelva por primera vez la parcela dividida. |
+| E · 40 min | 20 min para comparar las vías por evidencia y errores detectados, sin atribuir eficacia causal a esa comparación de aula; 20 para empaquetar el anexo que otro equipo reconstruirá mañana. |
+
+**Se conserva:** minirresultado de parcela dividida y prueba de cambio del anexo, con su modalidad de trabajo identificada. El núcleo de la guía de 120 min se distribuye entre A–C y el cierre de su interpretación; no se añaden todas las extensiones. El caso factorial sigue siendo el anexo acumulativo por defecto.
+
+**Base:** [parcela dividida](../../../../01-estudiantes/02-actividades/talleres-rstudio/03-parcela-dividida.qmd). **Por preparar:** tarea acotada para el agente, copia manual equivalente y pruebas con valores de referencia.
+
+## Sesión 8 — Medidas repetidas y auditoría independiente
+
+**Resultado esperado:** distinguir sujetos de observaciones repetidas y separar reconstrucción computacional de validez inferencial y causal.
+
+| Bloque | Actividad y contenido |
+|---|---|
+| A · 20 min | Contar sujetos y tiempos; distinguir nuevas mediciones de nuevas unidades de asignación. Preguntar qué comparación representa una trayectoria. |
+| B · 55 min | Caso Sitka o alternativa mínima validada: dependencia dentro de individuo, tratamiento × tiempo, supuestos sobre el tiempo y fuentes de variación. No enseñar varias estructuras de correlación como repertorio exhaustivo. |
+| C · 60 min | Práctica guiada para obtener un contraste de trayectorias o un contraste en un tiempo definido, adecuado al modelo. Revisar dependencia residual. Conservar código y una limitación; no abrir otro anexo obligatorio. |
+| D · 45 min | Auditoría de reproducibilidad completa del anexo factorial intercambiado: 5 de predicción, 15 de reconstrucción, 10 de diagnóstico, 10 de examen inferencial y 5 de acta. Ejecutar código fijo, sin reparación automática durante la primera prueba. |
+| E · 40 min | 20 min para corregir documentación o identificar una nueva versión y ejecución pendiente; 20 para revisar la pregunta propia, supuestos y alcance antes del cierre. No declarar éxito si no se reconstruyó. |
+
+**Se conserva:** acta de reconstrucción y conclusión sobre una afirmación del informe, enlazadas desde la misma bitácora. Si un problema técnico requiere una segunda oportunidad, se programa esa comprobación sin penalizar la infraestructura ni inventar un resultado.
+
+**Base:** [auditoría de reproducibilidad](../../../../01-estudiantes/02-actividades/auditoria-reproducibilidad-analitica.qmd) y [auditoría epistemológica](../../../../01-estudiantes/02-actividades/auditoria-epistemologica-ia.qmd). **Por preparar:** recuperar y probar Sitka o un caso alternativo; el taller de medidas repetidas todavía no está terminado en el libro.
+
+## Sesión 9 — Evidencia individual y revisión del proyecto
+
+**Resultado esperado:** defender una comparación, interpretar una salida y justificar cambios o continuidades de la pregunta propia con evidencia del proceso.
+
+| Horario propuesto | Actividad |
+|---|---|
+| 10:00–10:10 | Explicar consignas y recursos acordados previamente; localizar los materiales de evaluación. |
+| 10:10–12:10 | Examen individual propuesto, con caso nuevo y salidas dadas: unidades, contraste, estructura, interpretación, supuestos y crítica de una contribución de IA. Se propone sin IA en vivo para observar juicio propio; requiere acuerdo de coordinación. |
+| 12:10–12:20 | Pausa. |
+| 12:20–13:10 | Revisar el escrito inicial y completar propuesta: pregunta, contraste contrafáctico, DAG o representación justificada, diseño, evidencia y límites. Reconocer identificación insuficiente es una conclusión defendible. |
+| 13:10–13:40 | Reflexión individual con dos evidencias enlazadas: qué cambió o se mantuvo y por qué. Diferenciar mejora de redacción de revisión conceptual. |
+| 13:40–14:00 | Entregar un índice único de propuesta, anexo, acta y bitácora; cierre sobre qué se delegaría en adelante y qué se necesita comprobar. Registrar pruebas de reconstrucción pendientes. |
+
+No se exige éxito de un agente, cambios de opinión ni adhesión a la interpretación del docente. Las ponderaciones orientativas del libro no se vuelven definitivas por aparecer este plan. Si coordinación requiere otro formato de examen, se ajustará este día y se comunicará antes al grupo.
+
+## Cómo decidir la operación agéntica
+
+### Distinciones que enseñaremos
+
+Un chat puede proponer código y el estudiante copiarlo y ejecutarlo. Aquí llamamos **trabajo agéntico** a delegar una tarea en un sistema que puede encadenar acciones con herramientas —leer archivos, proponer modificaciones y ejecutar comprobaciones— y ajustar su siguiente acción a los resultados, dentro del alcance permitido. Se debe observar qué acceso y capacidad tiene el sistema concreto; el nombre comercial no lo determina.
+
+Un script fijo que ejecutamos en R es automatización. Un motor de dependencias coordina tareas declaradas. Un agente que propone acciones constituye otra forma de delegación. Las tres cosas pueden combinarse, pero ninguna es prerrequisito conceptual de las otras. **No añadiría en este piloto enseñanza obligatoria de Snakemake o targets.** El libro mantiene esa posibilidad de orquestación como desarrollo pendiente; reconstruir un Quarto completo basta para la práctica base, declarando su alcance.
+
+### Preparación observable, sin convertir un umbral en evidencia
+
+El plan recuperado propone 75 % del grupo con tres tareas logradas. Esta versión recomienda usar el diagnóstico del día 1 y la comprobación del día 5 para organizar apoyo y decidir la modalidad de cada equipo, en lugar de una regla grupal única. No hay validación aportada para afirmar que 75 % sea el umbral adecuado. Ambas reglas son propuestas; el responsable debe adoptar una antes del ensayo.
+
+| Criterio | Evidencia que se observa el día 5 | Si falta |
+|---|---|---|
+| Juicio sobre la pregunta | Cada integrante explica unidad, contraste y un límite del modelo sin consultar IA | Reforzar el diseño; trabajar con demostración o vía manual |
+| Control de los archivos | Localiza entrada, código, salida y versión; ejecuta el script inicial con la ayuda prevista | Proporcionar entorno y guía; no delegar sobre archivos que no puede identificar |
+| Criterio de comprobación | Anticipa un resultado o una invariante e identifica una prueba pertinente | Escribir y discutir la prueba antes de operar |
+| Revisión y recuperación | Reconoce el cambio entre versiones y puede volver a la copia conservada | Ensayar con dos archivos pequeños y una copia identificada |
+
+Para el ensayo directo, cada equipo debe poder realizar las cuatro operaciones con el andamiaje disponible y cada integrante explicar al menos la pregunta y la prueba. No se exige memorizar comandos ni programar desde cero. Si sólo una persona opera, las demás registran revisión e interpretación y se rotan funciones; no se da por demostrada la habilidad de todos por el desempeño del operador.
+
+Además, el docente debe haber comprobado acceso gratuito suficiente para la tarea, disponibilidad de equipo, archivos de práctica, ejecución, respaldo y tiempo. Una cuenta paga o una instalación improvisada no será la puerta de entrada al aprendizaje. La herramienta concreta queda por seleccionar y ensayar cerca del curso; no se presume disponibilidad por conocer su oferta actual.
+
+### Primer encargo agéntico recomendado
+
+La tarea del día 7 retoma el anexo factorial que el equipo ya entiende. Se propone pedir al agente **una comprobación de integridad de los datos** y su documentación, conservando datos, semilla, modelo y resultado de referencia. El objetivo es poder detectar si la generación de código respeta el encargo, no acelerar un análisis desconocido.
+
+Ejemplos de propiedades: identificador único de maceta, combinaciones de tratamiento previstas y número esperado de unidades por celda. Los valores esperados se fijan antes a partir de la versión del ejercicio. Se prepara una copia con un error conocido —por ejemplo, un identificador duplicado— y se exige que la comprobación lo detecte. No se «reparan» los datos para lograr que pase.
+
+**Ciclo de 45 minutos:** 5 para formular encargo, archivos permitidos e invariantes; 5 para revisar el plan; 10 para generar e inspeccionar el cambio; 10 para ejecutar la prueba sobre copia correcta y copia con error conocido; 10 para comprobar que el resultado analítico original se conserva; 5 para guardar decisión, versiones y modalidad en la bitácora. Si no termina, registrar el punto alcanzado; no ampliar la tarea para obtener una apariencia de éxito.
+
+El docente prepara de antemano la vía manual con el mismo objetivo, entradas y criterio de comprobación. Ambas vías permiten evaluar verificación; sólo la operación directa permite observar desempeño operativo agéntico. Rechazar una propuesta de código injustificada puede ser un buen resultado del ensayo.
+
+En aula se trabaja en copias de datos didácticos. Se define qué archivos puede modificar el agente y qué comandos pueden revisarse y ejecutarse; se conserva el original y se inspecciona el cambio antes de adoptarlo. No se necesita publicar, conectar cuentas personales, transferir el padrón ni trabajar sobre proyectos reales para aprender este ciclo.
+
+### Qué observar para decidir si conviene repetirlo
+
+Registrar tiempo consumido por infraestructura y por razonamiento; si cada integrante puede explicar el cambio; si se detecta el error conocido; si el resultado de referencia se conserva; si se distingue una prueba computacional de una justificación científica; y si mejora o dificulta mantener trazabilidad. Son observaciones del piloto, no una comparación experimental de eficacia entre las vías.
+
+La evidencia puede justificar sostener, reducir o posponer la operación. Si el agente produce un error, se convierte en objeto de revisión cuando el tiempo lo permita; no debe absorber el bloque de auditoría independiente del día 8.
+
+## Qué conservar y qué preparar antes de impartirlo
+
+| Recurso | Uso en este borrador | Estado real |
+|---|---|---|
+| Marco epistemológico, programa, bitácora, continuidad y rúbrica | Fundamento, registro y revisión de productos | Fuentes disponibles; requieren selección y comunicación para 2027 |
+| Germinación, ajuste y pseudorreplicación | Una controversia completa y dos extractos identificados | Textos disponibles; ensayar duración y orden de revelación |
+| Dagitty, factorial, bloques y parcela dividida | Núcleo de prácticas y anexo acumulativo | Fuentes disponibles; disponibilidad no certifica ejecución limpia en los equipos del aula |
+| Plan operativo recuperado | Antecedente de horarios, contenidos y propuestas | Original preservado; esta propuesta no lo sobrescribe |
+| Bandejas | Sustitución posible del bloque del día 5 | Datos, código y adjunto pendientes; no es dependencia del plan base |
+| Comparaciones y transformación | Día 2 | Guía, datos positivos y comprobaciones por preparar |
+| Modelos agrupados y anidamiento | Días 4 y 6 | Selección o desarrollo mínimo y prueba pendientes |
+| Sitka o alternativa de medidas repetidas | Día 8 | Recuperación/adaptación y comprobación pendientes |
+| Diagnóstico y control de preparación | Días 1 y 5 | Instrumentos y pautas por redactar y pilotar |
+| Demostración y ensayo agénticos | Días 6 y 7 | Herramienta, archivos, prueba de error conocido y expediente por preparar |
+| Evaluación final | Día 9 | Formato, duración, recursos y peso por acordar; caso y pauta por preparar |
+
+Las [lecturas del libro](../../../../01-estudiantes/03-lecturas/README.md) se recuperan por una idea y página aplicada, sin añadir tres ensayos: contexto y medición en días 1–2; transparencia del DAG en días 2–4; límites del micromundo y modelización en días 3 y 8. No se presupone que esas lecturas proporcionen evidencia empírica del proyecto de cada estudiante.
+
+Antes del curso: confirmar programa de coordinación y evaluación; ensayar desde una copia limpia los bloques que se impartirán; preparar salidas e instrucciones locales; comprobar las rutas manual y agéntica; y ajustar tiempos con evidencia del ensayo. Antes del día 6: revisar resultados de preparación y decidir modalidad. Después del día 8: recoger incidencias y valorar qué merece conservarse en otra edición.
+
+## Productos y evaluación propuestos
+
+Se conserva la estructura del libro: pregunta inicial como línea base; propuesta final; **un** anexo con resultado principal, instrucciones y acta de reconstrucción; bitácora acumulada; reflexión individual. Las evidencias diarias se enlazan, no se transcriben repetidamente en varios documentos. La bitácora del estudiante permanece separada de la docente.
+
+La [rúbrica actual](../../../../01-estudiantes/04-evaluacion/rubrica-proyecto-y-reflexion.qmd) sirve para retroalimentar pregunta, supuestos, diseño, respaldo, juicio sobre IA, trazabilidad, reproducibilidad y reflexión. No se proponen aquí nuevos porcentajes. El examen aportaría evidencia individual complementaria; su relación con esos productos requiere acuerdo para evitar doble carga o doble contabilización.
+
+La capacidad operativa con agentes se observaría formativamente. Un minirreporte elaborado sin agente no recibe menor valoración por esa razón. Se evalúa qué puede explicar y comprobar cada estudiante, no cantidad de prompts, velocidad ni complejidad del sistema utilizado.
+
+## Acuerdos que este borrador solicita deliberar
+
+1. ¿Adoptamos la progresión propuesta: formalización web desde el día 1, introducción a delegación el 4, demostración el 6 y ensayo condicionado el 7?
+2. ¿Usamos la preparación por equipo con apoyo individual o el umbral grupal del plan recuperado? Recomiendo la primera, con alfabetización común.
+3. ¿Conservamos factorial como anexo acumulativo y bloques como práctica base, incorporando bandejas sólo después de recuperarla y verificarla?
+4. ¿Acordamos con coordinación la profundidad de cobertura y la evaluación, para que los fundamentos causales y la auditoría no queden desplazados por el repertorio técnico?
+
+Hasta resolverlos, este archivo se mantiene en preparativos. No cambia el libro, sus perfiles, el programa estudiantil, la rúbrica vigente ni los eventos del calendario. La creación del borrador está autorizada; sus propuestas curriculares siguen pendientes de decisión del responsable.

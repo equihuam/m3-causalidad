@@ -1,0 +1,169 @@
+---
+title: "Módulo III de Estadística y Diseño Experimental"
+subtitle: "INECOL 2027 · Guía operativa de las nueve sesiones"
+lang: es
+format:
+  html:
+    toc: true
+    toc-depth: 2
+---
+
+## Calendario, grupo y preparación
+
+El curso general comienza el **lunes 4 de enero** con Rosario Landgrave. El Módulo III se imparte **del 25 al 29 de enero y del 2 al 5 de febrero de 2027**, de **10:00 a 14:00**, en el Aula Híbrida de Posgrado, edificio E, Campus I. Son 36 horas. El lunes 1 de febrero es feriado. El examen escrito está previsto para el viernes 5 de febrero.
+
+El padrón privado del módulo registra 19 participantes. Las claves de matrícula se usaron para identificar 10 estudiantes de maestría y 6 de doctorado del INECOL. Tres registros se identifican como UV y dejan en blanco matrícula y nivel. El nombre oficial de cada programa o posgrado se confirma con la coordinación. Usar el número de lista para vincular asistencia y entregas. Conservar el padrón y el seguimiento nominal en archivos de trabajo separados de los materiales para estudiantes.
+
+| Cuándo | Responsable propuesto | Qué dejar listo |
+|---|---|---|
+| Antes del 4 de enero | Miguel y coordinación | Verificar el padrón, acordar el canal para materiales y entregas, y confirmar datos faltantes con Maritza. |
+| Entre el 4 y el 22 de enero | Miguel, con Rosario y Óscar | Confirmar la política de recursos, duración y ponderación del examen. Consultar qué preparación en R traen los estudiantes y acordar una comprobación breve de instalación o ejecución. |
+| Antes del 25 de enero | Miguel | Preparar datos de trabajo locales, scripts iniciales, salidas de referencia y copias accesibles en el aula. Completar las guías de comparaciones y transformaciones, anidamiento y medidas repetidas. Verificar los materiales reutilizados desde una copia limpia. |
+| Al terminar el diagnóstico del 25 de enero | Miguel | Registrar resultados por criterio y revisar la viabilidad del piloto agéntico. Para el trabajo por equipos con 19 participantes, prever ocho parejas y un trío, sujeto a asistencia. |
+| Antes del 2 de febrero | Miguel | Ensayar la demostración y la comprobación de código desde una copia limpia. Dejar lista una versión de la actividad que se pueda auditar con archivos y salidas preparados. |
+
+Fuentes de coordinación. [Programa analítico enviado por Óscar](https://mail.google.com/mail/u/?authuser=equihuam%40gmail.com#all/19e51e3fa7b04d96) · [Confirmación del aula](https://mail.google.com/mail/u/?authuser=equihuam%40gmail.com#all/1a26b193dae37440) · [Lista actualizada de Maritza](https://mail.google.com/mail/u/?authuser=equihuam%40gmail.com#all/1a26b202dbf78561)
+
+## Secuencia de trabajo y entregas
+
+En las primeras ocho sesiones se plantea el diseño, se formula el contraste, se ajusta el modelo y se comprueba una decisión. Las pausas son de **11:30 a 11:40** y **12:45 a 12:55**. Cada sesión cierra con un producto breve. Para la revisión docente, registrar por número de lista la asistencia, la entrega, el criterio que requiere retroalimentación y, cuando corresponda, la comprobación documentada.
+
+El primer día cada persona inicia una cuartilla sobre **una sola pregunta** de su propio proyecto. Describe la unidad que observaría o intervendría, la comparación de interés y la evidencia que permitiría responder. La entrega antes de la segunda sesión y conserva esta versión en la bitácora. Al final se entrega una versión revisada y una reflexión breve sobre qué cambió y qué actividad o evidencia motivó el cambio. Para proyectos observacionales, la revisión incluye qué comparación puede sostenerse y qué supuesto requeriría una interpretación causal.
+
+## Lunes 25 de enero · Diseño y ANOVA de una vía
+
+**Resultado esperado.** Identificar la unidad experimental, formular un contraste en unidades de la respuesta y explicar cómo lo estima una regresión con un predictor categórico.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Presentación del módulo y diagnóstico individual de 20 minutos. En un diseño breve, identificar unidad y réplicas, formular un contraste y ejecutar un script inicial de R. |
+| 10:35–11:30 | Distinguir asignación aleatoria, réplica y submuestra. Representar el diseño y conectar medias de grupo, coeficientes de regresión y prueba F. |
+| 11:40–12:45 | Ajustar un ANOVA de una vía con datos de fertilización disponibles localmente. Estimar una diferencia de medias y su intervalo. Revisar residuos frente a ajustados. |
+| 12:55–13:35 | Intercambiar diagramas y revisar si la unidad del análisis coincide con la asignación. Formular una aplicación a un proyecto propio. |
+| 13:35–14:00 | Entregar unidad, contraste en palabras y estimación con intervalo. Iniciar la cuartilla de la pregunta propia y completarla antes de la sesión siguiente. |
+
+**Materiales.** Hoja diagnóstica, script de arranque y adaptación local del caso de fertilización de 2026.
+
+## Martes 26 de enero · Comparaciones múltiples y transformaciones
+
+**Resultado esperado.** Definir una familia de comparaciones y comunicar una estimación en la escala que responda la pregunta.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Formular dos comparaciones planeadas en un caso de cuatro tratamientos. Distinguir comparaciones contra control y comparaciones de todos los pares. |
+| 10:35–11:30 | Discutir multiplicidad y elegir un ajuste según la familia. Examinar mediante residuos cuándo se justifica una transformación para una respuesta positiva. |
+| 11:40–12:45 | Comparar en R contrastes sin ajuste y con ajuste. Ajustar un modelo con respuesta logarítmica y expresar un contraste como razón en la escala original. |
+| 12:55–13:35 | Pedir a un chat una objeción a una comparación, o usar una objeción preparada. Comprobar en R la familia, el ajuste o la interpretación de escala. |
+| 13:35–14:00 | Entregar familia, justificación del ajuste, estimación con intervalo y comprobación en la bitácora. |
+
+**Materiales.** Guía por completar, datos positivos de cuatro tratamientos, script y objeción preparada.
+
+## Miércoles 27 de enero · ANOVA de dos vías e interacciones
+
+**Resultado esperado.** Interpretar una interacción mediante contrastes condicionados a los niveles del segundo factor.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Dibujar la asignación y anticipar el patrón de respuesta en un factorial de luz por fertilización. |
+| 10:35–11:30 | Desarrollar efectos principales, interacción y diferencia de diferencias. Discutir cuándo una media marginal oculta patrones relevantes. |
+| 11:40–12:45 | Ajustar en R el modelo factorial y estimar el efecto del fertilizante en cada condición de luz con intervalos. Construir el gráfico de interacción. |
+| 12:55–13:35 | Contrastar una afirmación extraída del gráfico con la estimación del modelo. Cambiar el nivel de referencia y revisar qué cambia en la interpretación de los coeficientes. |
+| 13:35–14:00 | Entregar gráfico y dos contrastes condicionados. Explicar en qué condición los datos respaldan la afirmación formulada. |
+
+**Materiales.** Taller factorial del libro, datos y script de referencia.
+
+## Jueves 28 de enero · Efectos fijos, aleatorios y modelos mixtos
+
+**Resultado esperado.** Relacionar la elección de efectos fijos y aleatorios con el muestreo, la agrupación y la población sobre la que interesa inferir.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Diagramar un caso con tratamientos aplicados a unidades dentro de sitios. Identificar cómo se eligieron los sitios y dónde se aplicó el tratamiento. |
+| 10:35–11:30 | Comparar preguntas sobre sitios concretos y sobre una población de sitios. Introducir interceptos por grupo, variación entre grupos y agrupamiento parcial. |
+| 11:40–12:45 | Ajustar un modelo con sitio como factor y un modelo mixto con intercepto aleatorio por sitio. Localizar la estimación del tratamiento, su incertidumbre y la variación entre sitios. |
+| 12:55–13:35 | Revisar qué supuestos permiten cada interpretación. Examinar una salida con poca información entre grupos y reconocer un ajuste singular si aparece. |
+| 13:35–14:00 | Entregar el diagrama y una justificación del modelo elegido, con el alcance de la inferencia. |
+
+**Materiales.** Caso con sitios y unidades agrupadas, script en R y salidas de referencia.
+
+## Viernes 29 de enero · Bloques completos al azar
+
+**Resultado esperado.** Reconocer pseudorreplicación, elegir el error que corresponde a la asignación y comunicar la incertidumbre del efecto.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Dibujar las dos mesas, ocho bandejas y 32 plantas. Identificar bloque, unidad experimental y unidad de observación. Anticipar el efecto de contar 32 réplicas. |
+| 10:35–11:30 | Discutir aleatorización dentro de bloques, modelo aditivo y supuestos del análisis de medias por bandeja. |
+| 11:40–12:45 | Ejecutar los modelos por planta y por bandeja en R. Comparar diferencia estimada, intervalo del 95 % y grados de libertad residuales. |
+| 12:55–13:35 | Auditar la afirmación de que incluir mesa resuelve la dependencia entre plantas. Intercambiar y reejecutar el código con otro equipo. |
+| 13:35–14:00 | Entregar el resultado defendible. Resolver individualmente qué sucede si se aplica un tratamiento a cada mesa completa. |
+
+**Materiales.** Práctica de bandejas ya preparada, datos incluidos en la guía y salida de referencia docente. En el conjunto balanceado ambos modelos estiman +1,5 g y tienen 29 y 5 grados de libertad residuales, respectivamente.
+
+## Martes 2 de febrero · Anidamiento
+
+**Resultado esperado.** Distinguir los niveles de muestreo y asignación y especificar la estructura de dependencia.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Dibujar parcelas, subparcelas y mediciones. Contar unidades por nivel y distinguir anidamiento de cruce. |
+| 10:35–11:30 | Relacionar la jerarquía con el modelo. Discutir cuándo los identificadores de subparcela son locales y cómo representarlos junto con el identificador de parcela. |
+| 11:40–12:45 | Ajustar un modelo en R con la estructura anidada y compararlo con el análisis que trata las submuestras como independientes. Revisar el contraste y su intervalo. |
+| 12:55–13:35 | Demostrar cómo se revisa el plan de un agente antes de modificar una copia del ejercicio. Comprobar el cambio de una fórmula o de un identificador y volver a ejecutar. |
+| 13:35–14:00 | Entregar el diagrama jerárquico, la fórmula justificada y el resultado de la comprobación. |
+
+**Materiales.** Guía por completar, datos con subparcelas numeradas dentro de cada parcela, copia del script y salida de referencia.
+
+## Miércoles 3 de febrero · Parcelas divididas
+
+**Resultado esperado.** Asociar cada factor con su escala de asignación y justificar el modelo para ambos niveles.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Dibujar la aleatorización en dos etapas. Ubicar el factor de parcela principal, el factor de subparcela y sus unidades. |
+| 10:35–11:30 | Desarrollar los estratos de error. Explicar por qué el número de subparcelas no aumenta las réplicas del factor aplicado a parcelas principales. |
+| 11:40–12:45 | Ajustar en R el modelo del taller y estimar un contraste por factor. Identificar el nivel que sostiene cada estimación. |
+| 12:55–13:35 | Si se cumple el criterio del piloto, cada equipo inspecciona y autoriza un cambio acotado, revisa el resultado y reejecuta en limpio. Con la vía preparada, audita el mismo cambio y sus salidas. |
+| 13:35–14:00 | Entregar diagrama, dos contrastes y registro de qué se aceptó o corrigió, con evidencia de la comprobación. |
+
+**Materiales.** Taller de parcelas divididas, copia para ensayo, comprobación de referencia y cambio preparado con su salida.
+
+**Criterio propuesto.** Hacer la ejecución en equipos si al menos 75 % de quienes completen el diagnóstico logra sus tres tareas y se verifica el flujo con acceso gratuito en el aula. Con 19 diagnósticos completos, el mínimo sería 15. Si el grupo todavía requiere práctica con los fundamentos o el acceso falla, el docente usa la demostración o la versión preparada y todos entregan la misma auditoría.
+
+## Jueves 4 de febrero · Medidas repetidas
+
+**Resultado esperado.** Distinguir la unidad de seguimiento de las observaciones a lo largo del tiempo e interpretar un contraste de trayectorias.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Trazar mediciones de árboles individuales en el caso Sitka. Formular una pregunta sobre diferencias de crecimiento entre tratamientos. |
+| 10:35–11:30 | Discutir dependencia temporal, intercepto por individuo e interacción tratamiento × tiempo. Explicar qué representa el modelo y revisar si quedan patrones temporales. |
+| 11:40–12:45 | Ajustar en R un modelo para las mediciones repetidas. Comparar trayectorias y comunicar un contraste en un tiempo definido o una diferencia de pendientes si el modelo la respalda. |
+| 12:55–13:35 | Reconstruir por pares el análisis con el script y la bitácora. Resolver después una variación individual con otra unidad de seguimiento. |
+| 13:35–14:00 | Entregar el contraste y una limitación del modelo. Dejar un esquema de revisión de la pregunta propia para el cierre. |
+
+**Materiales.** Caso Sitka de 2026, datos locales, guía por completar y variación individual.
+
+## Viernes 5 de febrero · Examen y transferencia al proyecto
+
+**Resultado esperado.** Resolver individualmente un caso nuevo y aplicar el razonamiento de diseño a la pregunta de investigación propia.
+
+| Hora propuesta | Contenido y actividad |
+|---|---|
+| 10:00–10:15 | Explicar consignas y recursos permitidos conforme al acuerdo de coordinación. |
+| 10:15–12:15 | Examen escrito individual. Identificar unidades y asignación, formular un contraste, elegir una estructura de análisis e interpretar una salida con incertidumbre y alcance. Se propone resolverlo sin IA, sujeto a acuerdo. |
+| 12:15–12:25 | Pausa posterior al examen. |
+| 12:25–13:15 | Volver al escrito inicial. Presentar la pregunta revisada, la comparación que se puede defender y la evidencia o supuesto que falta para responderla. |
+| 13:15–14:00 | Entregar la versión revisada y una reflexión breve sobre el cambio respecto de la primera versión. Cerrar identificando qué decisión del diseño merece la siguiente revisión del proyecto. |
+
+**Materiales.** Caso de examen y salidas impresas, criterios de corrección y escritos iniciales. Confirmar la distribución horaria, la política de recursos y la ponderación del examen con la coordinación.
+
+## Criterios comunes de retroalimentación
+
+| Criterio | Evidencia en las entregas |
+|---|---|
+| Diseño y unidad | Diagrama o explicación coherente con el mecanismo de asignación o muestreo. |
+| Pregunta y contraste | La comparación responde a la pregunta y se expresa en una escala interpretable. |
+| Modelo e incertidumbre | El modelo representa la dependencia pertinente. La magnitud e intervalo sostienen la interpretación enunciada. |
+| Comprobación | La bitácora deja rastrear qué se verificó, cómo se hizo y qué se corrigió. |
+| Transferencia | La revisión de la pregunta propia justifica un cambio concreto mediante evidencia o razonamiento del módulo. |

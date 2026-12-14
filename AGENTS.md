@@ -1,5 +1,7 @@
 # Instrucciones permanentes
 
+- Para la edición 2027, utilizar como lista de referencia `00-docencia/04-ediciones/2027/estudiantes.csv` (19 estudiantes; fuente del 10 de diciembre de 2026, reenviada por Oscar el 12 de diciembre). La logística, procedencia y agenda ya registrada en el calendario se documentan en `00-docencia/04-ediciones/2027/README.md`. No duplicar eventos sin solicitud explícita. No confundirla con las exportaciones de participación de 2026. Mantenerla fuera de los libros y del paquete estudiantil; documentar futuras actualizaciones con fuente y fecha.
+
 - Este repositorio corresponde a un curso intensivo de 9 días sobre teoría causal, diseño experimental e inteligencia artificial.
 - El curso mantiene un enfoque epistemológico de la causalidad.
 - La IA se utiliza como herramienta de exploración, razonamiento, crítica y apoyo al trabajo científico, no como autoridad.

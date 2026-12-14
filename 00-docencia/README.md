@@ -27,11 +27,13 @@ El plan es un borrador didáctico en revisión. El aula asignada y la lista de a
 | `01-diseno-curso/` | Marco epistemológico, objetivos de diseño, progresión, arquitectura didáctica y propuesta de evaluación |
 | `02-guias-instructores/` | Facilitación, pistas, soluciones orientativas, observación del aprendizaje y preparación técnica |
 | `03-desarrollo/` | Materiales en preparación que todavía no se entregan, incluido el futuro ejemplo de orquestación |
+| `04-ediciones/` | Registros y planificación específicos de cada edición; [edición 2027](04-ediciones/2027/README.md): estudiantes, aula y agenda |
 | `90-antecedentes/` | Exportaciones de Vevox y otros insumos de revisión del curso |
 | `99-archivo/` | Documentos históricos y respaldo de la estructura anterior |
 
 ## Guías para preparar las clases
 
+- [Guía para Octavio: continuidad conceptual entre m3 y m4](02-guias-instructores/guia-octavio-continuidad-m3-m4.qmd).
 - [Enseñar la bitácora analítica](02-guias-instructores/ensenar-bitacora-analitica.qmd).
 - [Talleres RStudio: propósitos, pistas y soluciones](02-guias-instructores/guia-docente-prototipos.qmd).
 - [Controversias: facilitación y revelación por rondas](02-guias-instructores/guia-docente-controversias.qmd).

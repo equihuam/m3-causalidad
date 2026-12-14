@@ -1,0 +1,5 @@
+archivo_mencionado,tipo,descripcion_visible,estado_recuperacion,pendiente
+m3-inecol-2027-plan-docente.qmd,Quarto,"Diagnóstico, propuesta de nueve sesiones y criterio preliminar para piloto agéntico",Solo nombre y descripción visibles,Exportar original y revisar contenido
+m3-inecol-2027-practica-bandejas.qmd,Quarto,"Práctica propuesta de ocho bandejas y 32 plantas",Solo nombre y descripción visibles,Exportar original y verificar datos y código
+m3-inecol-2027-padron.csv,CSV,"Padrón descrito con nombre correo matrícula institución nivel y programa",Solo nombre y descripción visibles,Exportar original y contrastar campos con fuentes administrativas
+m3-inecol-2027-plan-operativo.qmd,Quarto,"Horarios contenidos actividades materiales y entregas de nueve sesiones",Recuperado íntegro del adjunto del usuario el 2026-12-14,Revisar y acordar el borrador antes de incorporarlo al libro

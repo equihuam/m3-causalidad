@@ -7,3 +7,6 @@
 **/*.quarto_ipynb
 /_book/
 /_freeze/
+
+# Adjuntos de chats: conservar las copias de trabajo en su carpeta canónica.
+/.codex-attachments/

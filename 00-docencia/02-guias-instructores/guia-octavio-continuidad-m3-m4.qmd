@@ -1,0 +1,127 @@
+---
+title: "Guía para Octavio: continuidad conceptual entre m3 y m4"
+subtitle: "Fundamentos compartidos y autonomía del módulo de análisis no paramétrico"
+date: 2026-10-08
+lang: es
+format:
+  html:
+    embed-resources: true
+    toc: true
+    number-sections: false
+---
+
+## Propósito y estado de esta guía
+
+Octavio: esta guía propone una manera de mantener la continuidad epistemológica y filosófica del curso entre **m3, causalidad**, y **m4, análisis no paramétrico**, conservando tu responsabilidad sobre el contexto, las técnicas y el alcance de m4.
+
+El responsable de m3 acordó utilizar referencias a su repositorio como punto de partida para compartir fundamentos. Las adaptaciones aquí sugeridas son propuestas del asistente para tu revisión; no constituyen decisiones curriculares adoptadas por ti. Todavía no se ha creado ni configurado un repositorio m4.
+
+La recomendación es mantener repositorios independientes y enlazar documentos específicos. No hace falta mover los materiales de m3 ni copiar el módulo completo.
+
+## Qué conviene compartir
+
+El marco de m3 ofrece orientaciones que pueden examinarse y adaptarse en m4:
+
+| Orientación de m3 | Posible traducción a m4, pendiente de tu decisión |
+|---|---|
+| Distinguir plausibilidad, evidencia, inferencia y causalidad | Separar una diferencia o asociación observada, el resultado de una prueba, su interpretación y una afirmación causal |
+| La creatividad expande posibilidades; la evidencia las restringe | Generar interpretaciones alternativas y contrastarlas con datos, supuestos y conocimiento sustantivo |
+| La IA apoya la exploración, el razonamiento y la crítica | Usarla para proponer análisis y objeciones, comprobando referencias, código y resultados |
+| El pensamiento contrafáctico conecta imaginación e inferencia | Preguntar qué cambiaría bajo decisiones analíticas alternativas; reservar la interpretación causal para contrastes y supuestos que la justifiquen |
+| Registrar decisiones y cambios de confianza | Documentar la pregunta, las unidades de análisis, la estructura de los datos, la elección del procedimiento y las revisiones de interpretación |
+| Distinguir reconstrucción, replicación y robustez | Examinar por separado si un cálculo se reconstruye, si un hallazgo aparece con nuevos datos y si resiste alternativas pertinentes |
+
+Estas distinciones no forman una escala automática de certeza. Un resultado puede ser reproducible y estar mal interpretado; una hipótesis puede ser plausible y carecer todavía de contraste.
+
+En particular, el resultado de una prueba no paramétrica no establece por sí solo un mecanismo causal. Un cambio en la configuración de un análisis tampoco equivale automáticamente a una intervención en el sistema estudiado. Como preguntas para desarrollar en m4: ¿qué hipótesis examina el procedimiento elegido?, ¿qué supuestos requiere?, ¿qué magnitud y qué incertidumbre interesa comunicar?, ¿qué permite concluir el diseño? Estas preguntas orientan la revisión; no fijan cuáles técnicas debes enseñar.
+
+## Referencias concretas para comenzar
+
+El repositorio de referencia es [equihuam/m3-causalidad](https://github.com/equihuam/m3-causalidad). Los siguientes enlaces fijan la versión del commit `afc247ffb92bf7d8a8e7f3ee4a84af772d3d55f4`, utilizado al preparar esta guía:
+
+1. [Marco epistemológico: IA, causalidad y evidencia](https://github.com/equihuam/m3-causalidad/blob/afc247ffb92bf7d8a8e7f3ee4a84af772d3d55f4/00-docencia/01-diseno-curso/marco-epistemologico-ia-causalidad.qmd). Es la lectura principal para discutir los fundamentos compartidos.
+2. [Competencia de reproducibilidad analítica](https://github.com/equihuam/m3-causalidad/blob/afc247ffb92bf7d8a8e7f3ee4a84af772d3d55f4/00-docencia/01-diseno-curso/competencia-reproducibilidad-analitica.qmd). Revisar sus fundamentos distinguiéndolos de las propuestas concretas de tiempos, pesos y herramientas de m3.
+3. [Guía estudiantil de bitácora analítica](https://github.com/equihuam/m3-causalidad/blob/afc247ffb92bf7d8a8e7f3ee4a84af772d3d55f4/01-estudiantes/01-guias/guia-bitacora-analitica.qmd). Puede servir para adaptar la competencia de trazabilidad a los análisis de m4.
+4. [Guía de continuidad con IA en modalidad gratuita](https://github.com/equihuam/m3-causalidad/blob/afc247ffb92bf7d8a8e7f3ee4a84af772d3d55f4/01-estudiantes/01-guias/guia-continuidad-ia-free-tier.qmd). Revisar qué prácticas permiten participar sin depender de funciones de pago.
+
+Los documentos docentes se consultan para diseñar m4. El paquete estudiantil de m4 debe contener sus propias consignas y explicaciones, sin depender de enlaces al paquete docente de m3.
+
+## Cómo incorporar la continuidad en m4
+
+### README: declarar el antecedente
+
+Cuando exista m4, su README puede presentar el vínculo con una formulación como ésta, ajustada a tus decisiones:
+
+> Este módulo toma como antecedente conceptual el módulo m3 de causalidad. Su continuidad se documenta en el marco docente de m4, que indica los principios adoptados, sus adaptaciones y la versión de m3 consultada. El contexto, las técnicas y el alcance de m4 son definidos por su responsable, Octavio.
+
+Acompañar el texto con enlaces a los documentos concretos. Un enlace general al repositorio ayuda a orientarse, pero no indica por sí solo qué fundamentos se adoptaron.
+
+### Marco docente: registrar tu interpretación
+
+Un documento propio, por ejemplo `00-docencia/01-diseno-curso/marco-epistemologico-m4.qmd`, puede contener una tabla breve:
+
+| Principio o pregunta | Fuente y versión | Decisión de Octavio | Adaptación a m4 | Estado |
+|---|---|---|---|---|
+| Distinguir patrón e interpretación | Documento de m3 y commit | Pendiente | Por definir | En revisión |
+| Trazabilidad de decisiones analíticas | Documento de m3 y commit | Pendiente | Por definir | En revisión |
+
+Registrar también las diferencias justificadas. La continuidad permite conservar preguntas comunes y desarrollar respuestas propias del módulo.
+
+### AGENTS.md: dar instrucciones explícitas a Codex
+
+Una referencia web no incorpora automáticamente todo m3 al contexto de cada chat. Conviene indicar qué consultar, cuándo hacerlo y cómo proceder si la fuente no está disponible. Como borrador para adaptar:
+
+```markdown
+# Instrucciones para m4
+
+- Octavio define el contexto, el alcance y las técnicas del módulo.
+- El marco docente propio de m4 registra los principios adoptados y
+  las adaptaciones respecto de m3. No atribuir a Octavio decisiones
+  que sólo aparecen como propuestas o antecedentes.
+- Al diseñar o revisar fundamentos epistemológicos, consultar los
+  documentos de m3 listados en el marco de m4, en la versión indicada.
+- Si una referencia no está disponible, declarar la limitación y
+  trabajar con el material accesible sin inventar su contenido.
+- Distinguir plausibilidad, evidencia, inferencia y causalidad.
+- Usar IA como apoyo a la exploración y la crítica; verificar las
+  afirmaciones y los resultados con procedimientos pertinentes.
+- Registrar decisiones docentes por separado de la bitácora
+  analítica que lleva cada estudiante o equipo.
+- Redactar los materiales estudiantiles para su destinatario y
+  permitir el trabajo con herramientas de acceso gratuito.
+```
+
+Este bloque es una propuesta. Antes de incorporarlo, decidir qué reglas adopta m4 y completar en su marco los enlaces exactos.
+
+## Cómo mantener las referencias
+
+Para el fundamento adoptado, utilizar enlaces a un **commit completo**. Esto conserva la versión que motivó una decisión, aunque `main` cambie después. El enlace a `main` puede añadirse como consulta del desarrollo reciente.
+
+Cuando aparezca un cambio pertinente en m3:
+
+1. Comparar la versión nueva con la utilizada por m4.
+2. Decidir si afecta sus fundamentos, materiales o actividades.
+3. Registrar quién decide, fuente, interpretación y estado en la bitácora docente de m4.
+4. Actualizar las referencias sólo si se adopta la nueva versión.
+
+Si necesitas una adaptación extensa o consulta sin conexión, puede convenir una copia selectiva. En ese caso, conservar procedencia y commit de origen, identificar las modificaciones y revisar las condiciones de reutilización. Para comenzar, las referencias específicas evitan mantener duplicados.
+
+## Colaboración práctica
+
+Cada responsable puede trabajar con su propio proyecto local de Codex y su repositorio. Los archivos versionados transportan las instrucciones y decisiones; no se debe suponer que el otro proyecto tiene acceso al historial de este chat.
+
+La invitación de colaboración en GitHub de m3 permite a Octavio aportar allí una vez aceptada. El futuro repositorio m4 necesitará sus propios permisos para quienes colaboren en él. Para cambios compartidos, trabajar en ramas separadas y revisar mediante pull requests; `main` es la rama de producción de m3. La política de ramas de m4 queda por decidir.
+
+Puede mantenerse una organización local de carpetas hermanas:
+
+```text
+2-Codex/
+├── m3-causalidad/
+└── m4-no-parametrico/   # nombre propuesto
+```
+
+La ruta de cada equipo puede ser distinta. Los enlaces de GitHub y los enlaces relativos dentro de cada repositorio permiten evitar dependencias de una ruta personal.
+
+## Primer paso sugerido para Octavio
+
+Leer el marco epistemológico de m3 y anotar qué principios adoptarías, cuáles adaptarías y qué preguntas necesitas desarrollar para m4. Después, definir el contexto, el alcance y los productos de aprendizaje de tu módulo. Con esas decisiones podremos preparar su repositorio y las instrucciones de Codex sin anticipar el temario.

@@ -1,0 +1,88 @@
+---
+title: "Planeación 2027: recuperación y contraste de conversación"
+date: 2026-12-14
+lang: es
+format:
+  html:
+    embed-resources: true
+    toc: true
+---
+
+## Fuente, autoría y alcance
+
+**Actualización del 14 de diciembre de 2026:** después de esta recuperación del chat, el usuario aportó el [plan operativo original](m3-inecol-2027-plan-operativo.qmd). Véase su [revisión separada](revision-plan-operativo-recuperado.qmd). Las limitaciones sobre adjuntos y el criterio sin umbral que se describen más adelante corresponden a la lectura inicial del chat; el plan recuperado sí explicita un umbral propuesto de 75 %. Los otros tres adjuntos siguen pendientes.
+
+Fuente: [conversación compartida «Planificación Estadística 2027»](https://chatgpt.com/share/6b2032a1-e954-83e8-bd6c-dc1c6a9f3e2f?ogimg=plain), leída el 14 de diciembre de 2026. Registra y contrasta: asistente de este proyecto. La página muestra cinco intervenciones del usuario y cinco respuestas del asistente, hasta la pregunta sobre dónde quedó el plan de clase.
+
+Esta recuperación conserva lo relevante para revisar la adaptación 2027. No adopta el plan propuesto, no reproduce los adjuntos originales y no modifica programa, rúbrica ni calendario.
+
+## Encargos explícitos del usuario en la fuente
+
+1. Organizar Estadística 2027 a partir de los mensajes de Oscar y adaptar el proyecto m3.
+2. Examinar dos antecedentes: [M3-2026-causalidad](https://github.com/equihuam/M3-2026-causalidad), correspondiente al curso impartido, y [m3-causalidad](https://github.com/equihuam/m3-causalidad), con el desarrollo del enfoque de causalidad e IA.
+3. Preparar un diagnóstico y una prospectiva sobre la transición a IA. El usuario expresa que todavía no sabe si comenzar por un uso básico o impulsar un enfoque agéntico.
+4. Contrastar la recomendación con lo que ya se venía preparando.
+5. Atender la operación: padrón con datos pertinentes y precisión de actividades y contenidos por sesión.
+
+La solicitud de explorar información pública del estudiantado aparece en el chat como posibilidad. No es evidencia de sus habilidades, temas de tesis o necesidades. Esta recuperación no realiza esa investigación ni incorpora inferencias personales al registro.
+
+## Propuestas del asistente de la conversación
+
+| Propuesta recuperada | Estado y condición |
+|---|---|
+| Introducir IA como apoyo crítico desde la primera semana | Propuesta; vincularla a decisiones científicas concretas y a comprobaciones |
+| Una práctica agéntica supervisada en la segunda semana | Propuesta condicionada al diagnóstico y a viabilidad gratuita en el aula |
+| Diagnóstico inicial de 20 minutos | Duración sugerida; examinar unidad experimental, contraste, ejecución de un script y experiencia con IA |
+| Caso común y aplicación al proyecto propio | Propuesta compatible con el diseño actual; precisar transferencia y productos |
+| Práctica de ocho bandejas y 32 plantas | Idea recuperada; adjunto, datos, código y resultados no recuperados |
+| Revisión final de la pregunta inicial apoyada en bitácora | Ya existe en el proyecto; conservar y hacer explícita en la adaptación |
+| Secuencia estadística de la edición impartida junto al enfoque epistemológico del libro | Propuesta de articulación; requiere revisar programa de coordinación y duración real de actividades |
+
+El criterio «si la mayoría puede…» aparece en la recomendación para decidir el piloto agéntico, pero no define umbral, instrumento ni tratamiento de necesidades individuales. Es una regla preliminar, no un criterio adoptado. Si el diagnóstico muestra necesidades de apoyo, la alternativa propuesta es demostración docente y práctica de comprobación en R.
+
+La finalidad sugerida es aprender a delimitar lo delegado, comprobar resultados y defender conclusiones. El uso de un agente no demuestra por sí mismo aprendizaje, validez estadística o causalidad.
+
+## Datos administrativos y fuerza de su respaldo
+
+La [carpeta 2027](../README.md) ya conserva las fuentes primarias consultadas para inscripción, aula y agenda. Son la referencia administrativa local.
+
+| Afirmación del chat | Contraste disponible en este proyecto |
+|---|---|
+| 19 estudiantes | Corroborada con la lista enviada por Maritza y reenviada por Oscar; véase [CSV canónico](../estudiantes.csv) |
+| 10 de maestría, 6 de doctorado del INECOL y 3 de UV | La lista contiene 10 matrículas MM, 6 DD y 3 observaciones U.V. La equivalencia de prefijos con nivel requiere confirmación administrativa antes de incorporarla como dato verificado; el programa individual no está acreditado |
+| Curso completo del 4 de enero al 15 de febrero | Corroborado en el correo del aula |
+| Nueve sesiones de m3, 25 de enero a 5 de febrero, 10:00–14:00 | Corroborado en el calendario principal; véase [instantánea CSV](../sesiones-calendario.csv). Suman 36 horas de agenda, no 36 horas netas de actividades |
+| Examen escrito el 5 de febrero | El calendario corrobora un evento titulado «Examen del Módulo III»; formato escrito, duración efectiva, recursos y ponderación no se verificaron con el programa adjunto |
+| Feriado el 1 de febrero | El chat lo afirma y no hay sesión de m3 ese día en la instantánea; esto último no verifica por sí solo la causa de la interrupción |
+
+La referencia del chat a convocatorias y al Coloquio Estudiantil no demuestra que los ejemplos mencionados correspondan a estos 19 inscritos. Tampoco permite inferir dominio de R o de IA. Un diagnóstico directo sigue siendo necesario para esas preguntas.
+
+## Contraste con lo ya preparado
+
+El [diseño general](../../../01-diseno-curso/diseno-general-curso.qmd) ya articula el proyecto propio, una cuartilla inicial, casos comunes, contrafactuales, DAG, diseño y reflexión final. El [programa estudiantil](../../../../01-estudiantes/00-curso/programa-del-curso.qmd) incluye revisar la pregunta inicial y justificar cambios o continuidades con entradas de bitácora.
+
+Por tanto, el cierre reflexivo sugerido en la conversación **ya forma parte del diseño local**. Su presencia debe comprobarse en el futuro plan de sesiones, sin crear un producto duplicado.
+
+El [marco epistemológico](../../../01-diseno-curso/marco-epistemologico-ia-causalidad.qmd) y la [guía de continuidad gratuita](../../../../01-estudiantes/01-guias/guia-continuidad-ia-free-tier.qmd) respaldan la orientación de usar IA como herramienta crítica, distinguir plausibilidad, evidencia, inferencia y causalidad, y mantener alternativas de trabajo accesibles.
+
+El [taller factorial existente](../../../../01-estudiantes/02-actividades/talleres-rstudio/01-factorial-completamente-aleatorizado.qmd) asigna tratamientos a macetas con una planta cada una. La propuesta de bandejas cambia la unidad de asignación y agrega submuestras. Es un caso distinto: requiere aclarar qué se contrasta y cómo se conserva la correspondencia entre asignación, análisis e interpretación.
+
+La conversación recomienda recuperar el caso de árboles de Sitka del repositorio impartido. Se registra como candidato; no se recuperaron ni revisaron aquí sus archivos. La comparación detallada de ambos repositorios sigue pendiente.
+
+## Artefactos identificados y límite de recuperación
+
+Se mencionan cuatro archivos: plan docente, práctica de bandejas, padrón y plan operativo. Véase el [inventario](inventario-artefactos.csv). Sus nombres y descripciones son visibles; sus contenidos no se descargaron. No deben tratarse como entregables disponibles ni como código comprobado.
+
+La fuente afirma haber comprobado resultados simulados y reconoce como pendientes la ejecución en RStudio y el ensayo agéntico en aula. Son declaraciones del asistente original, sin evidencia de ejecución recuperada. Aquí no se certifican.
+
+## Pendientes para una decisión de diseño
+
+1. Recuperar los cuatro adjuntos originales y el programa analítico enviado por coordinación; contrastar versiones y fuentes.
+2. Revisar la secuencia de nueve sesiones frente al diseño epistemológico, los temas de agenda y el tiempo de pausas, apoyo técnico y evaluación.
+3. Preparar y pilotar el diagnóstico; acordar criterios observables para elegir práctica agéntica o demostración docente.
+4. Desarrollar o recuperar datos y código de bandejas; verificar cálculos, supuestos y alcance de las conclusiones antes de convertirlo en actividad estudiantil.
+5. Asegurar transferencia al proyecto propio y revisión final de la pregunta, con evidencias en la bitácora analítica.
+6. Acordar con coordinación formato, duración, recursos permitidos y ponderación del examen. No trasladar automáticamente pesos propuestos del libro.
+7. Confirmar campos administrativos faltantes si se necesita ampliar el padrón. Conservar el CSV actual como referencia hasta contar con fuentes.
+
+Registrar las decisiones que adopte el responsable en la [bitácora docente](../../../00-bitacora/bitacora-maestra.qmd), distinguiendo fuente, autoría, estado de decisión e implementación. Los materiales para estudiantes se redactarán y publicarán después en su paquete, sin enlaces a estos preparativos docentes.

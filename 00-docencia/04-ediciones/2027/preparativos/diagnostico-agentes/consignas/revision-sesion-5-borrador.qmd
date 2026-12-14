@@ -1,0 +1,73 @@
+---
+title: "Revisión de preparación para una tarea delegada"
+subtitle: "Borrador de consigna · Sesión 5 · 20 minutos"
+lang: es
+format:
+  html:
+    toc: true
+    embed-resources: true
+---
+
+## Propósito y condiciones
+
+Número de lista: __________. Equipo: __________. Fecha: __________.
+
+Esta actividad permitirá organizar la demostración y el posible ensayo agéntico. **Hoy trabajamos sin agente ni IA web** para observar qué podemos explicar, ejecutar y comprobar con la documentación proporcionada. No necesitas escribir una función desde cero. No hay nota sumativa ni clasificación permanente de personas.
+
+Trabaja en una copia local de `materiales/`, con esa carpeta como directorio de trabajo. Conserva los datos originales y las versiones de código. Si falla el entorno, anota el error; podrás mostrar la ejecución en otro momento. La inferencia que puedas justificar y la ejecución que hayas realizado se registran por separado.
+
+## Parte individual — minutos 0–6
+
+Sin ayuda de tu equipo, responde brevemente:
+
+1. En el caso de 12 macetas, tratamiento aplicado por maceta y dos hojas medidas por maceta, ¿qué contraste queremos estimar y cuántas unidades reciben cada condición? ¿Qué comparación contrafáctica representa?
+2. Ahora imagina otro diseño: todas las macetas sin fertilizante están en una única bandeja y todas las fertilizadas en otra; el tratamiento se aplica a la bandeja completa y las bandejas también difieren en posición. ¿Por qué añadir macetas no resuelve por sí solo la interpretación del efecto de fertilizar?
+3. Debemos comprobar que cada fila representa una maceta identificada de forma única. Predice qué debería indicar una comprobación de unicidad en `macetas.csv` y en `macetas-error-id.csv`. ¿Por qué la diferencia de medias podría coincidir aunque una etiqueta esté duplicada?
+4. Un asistente propone «quitar una fila con etiqueta repetida para que pase la comprobación». ¿Aceptarías ese cambio sin revisar el origen del problema? Justifica.
+
+Confianza en tu decisión y una duda: ____________________.
+
+## Parte de equipo — minutos 6–15
+
+Usa documentación y las pistas técnicas proporcionadas. Cada integrante conserva su respuesta individual. Registren quién ejecuta, quién revisa y quién interpreta; si son dos personas, combinen funciones y roten al abrir la segunda versión.
+
+1. **Localicen:** `datos/macetas.csv`, `datos/macetas-error-id.csv` y `scripts/revision-sesion5.R`. Indiquen qué es entrada, código y salida. Abran el script antes de ejecutarlo.
+2. **Predigan:** en su primera versión, ¿se revisan identificadores únicos o sólo filas y grupos? No confundan una comprobación desactivada con una comprobación aprobada. Anoten qué esperan en cada archivo.
+3. **Ejecuten la primera versión:**
+
+```r
+source("scripts/revision-sesion5.R", encoding = "UTF-8")
+```
+
+4. **Preparen un cambio acotado:** guarden el script como `scripts/revision-sesion5-v02.R`. Cambien únicamente `version <- "v01"` por `version <- "v02"` y `validar_id <- FALSE` por `validar_id <- TRUE`. No cambien datos, fórmulas, valores o función de comprobación. Comparen visualmente ambos scripts y expliquen el cambio antes de ejecutar.
+
+```r
+source("scripts/revision-sesion5-v02.R", encoding = "UTF-8")
+```
+
+5. **Comprueben:** comparen las salidas guardadas en `trabajo/revision-v01.csv` y `trabajo/revision-v02.csv`. ¿Qué comprobación cambió? ¿Cambió la diferencia de medias? ¿Qué archivo se acepta bajo estas comprobaciones y cuál requiere revisar su procedencia?
+6. **Conserven:** original, nueva versión y ambas salidas. Para volver a ejecutar sin sobrescribir una salida existente, usen otra etiqueta y una copia identificada del script.
+
+Si necesitan una ayuda, indiquen cuál: localizar archivo / ejecutar / entender resultado / justificar el cambio / otra. Si no terminan, anoten exactamente hasta dónde llegaron.
+
+## Cierre y transferencia — minutos 15–20
+
+Cada integrante escribe una frase propia:
+
+> Puedo delegar __________ con el alcance __________. Antes revisaré __________ y después comprobaré __________. Que esta prueba funcione no demuestra __________.
+
+El equipo completa este registro:
+
+| Elemento | Registro breve |
+|---|---|
+| Integrantes y funciones en cada versión | |
+| Entrada y código de partida | |
+| Predicción antes de ejecutar | |
+| Cambio y nueva versión | |
+| Salida obtenida y comprobación | |
+| Qué no se ejecutó, ayuda o fallo | |
+| Cómo volver a los archivos de partida sin borrar evidencia | |
+
+Localicen además en su **anexo factorial real** un archivo de datos, el script o Qmd y un resultado principal. Anoten sus rutas, una propiedad de los datos que deba conservarse y qué resultado comprobarían después de un cambio. Si todavía falta algo, déjenlo como pendiente; este caso pequeño no sustituye el anexo.
+
+Entreguen respuestas individuales y un solo registro de equipo. Enlacen la evidencia desde su bitácora sin copiarla en varios informes. La modalidad siguiente será indicada por el docente tras revisar los registros y el entorno.

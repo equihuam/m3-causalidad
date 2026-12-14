@@ -274,7 +274,7 @@ La evidencia puede justificar sostener, reducir o posponer la operación. Si el 
 | Comparaciones y transformación | Día 2 | Guía, datos positivos y comprobaciones por preparar |
 | Modelos agrupados y anidamiento | Días 4 y 6 | Selección o desarrollo mínimo y prueba pendientes |
 | Sitka o alternativa de medidas repetidas | Día 8 | Recuperación/adaptación y comprobación pendientes |
-| Diagnóstico y control de preparación | Días 1 y 5 | Instrumentos y pautas por redactar y pilotar |
+| [Diagnóstico y control de preparación](diagnostico-agentes/README.md) | Días 1 y 5 | Borradores de consignas, claves y pauta preparados; material mínimo en R comprobado. Aplicación y pilotaje de tiempos pendientes |
 | Demostración y ensayo agénticos | Días 6 y 7 | Herramienta, archivos, prueba de error conocido y expediente por preparar |
 | Evaluación final | Día 9 | Formato, duración, recursos y peso por acordar; caso y pauta por preparar |
 

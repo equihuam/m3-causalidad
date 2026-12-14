@@ -1,0 +1,85 @@
+---
+title: "Captación de respuestas e identidad — M3 2027"
+subtitle: "Borrador de arquitectura: Quarto Live, Vevox y registro docente"
+date: 2026-12-14
+lang: es
+format:
+  html:
+    toc: true
+    embed-resources: true
+---
+
+## Estado y procedencia
+
+El responsable acordó un cuestionario resoluble en navegador con Quarto Live y señaló Google Sheets o Supabase como posibles destinos. Después aportó una captura de Integrations en Vevox y destacó la ventaja de su autenticación e identificación. La captura muestra **Embed Vevox → Copy embed code** disponible en su cuenta. El asistente confirmó la opción mediante lectura de la interfaz, sin cambiar ajustes ni activar una sesión.
+
+Esta es una propuesta técnica y pedagógica, sin ruta desplegada de recepción ni autenticación verificada para alumnos. El [prototipo completo en Quarto](README.md) prueba R, respuestas abiertas y exportación, pero no tiene integración de identidad con Vevox. No modificar la evaluación vigente ni presentar este esquema como implantado.
+
+## Recomendación después de la captura
+
+**Priorizar una prueba híbrida:** una página Quarto con consigna, datos y editor de R a la izquierda; la aplicación participante de Vevox embebida a la derecha, donde el alumno se identifica y registra predicción, respuestas y justificación. En pantalla pequeña, disponer los paneles uno debajo del otro y ofrecer abrir Vevox en otra pestaña. No embeber el panel administrador ni usar una sesión histórica con respuestas de otra edición.
+
+En esta vía, Vevox sería el receptor principal de respuestas identificadas; Quarto sería el espacio de cálculo. Así no hace falta construir al comienzo otra autenticación en Quarto o Supabase. Google Sheets puede ser el registro docente de revisión después de importar el informe, sin duplicar la captura de todas las respuestas. No se ha comprobado una sincronización automática Vevox–Sheets.
+
+El diagnóstico exigiría responder la predicción antes de ejecutar y copiar la salida relevante junto con la interpretación a la pregunta correspondiente de Vevox. Esto conserva la respuesta identificada, pero es autorreporte de la salida. Para conservar también el código y su procedencia se necesita el vínculo de evidencia descrito abajo. Antes del pilotaje, comprobar límites de texto y qué formatos admite efectivamente cada pregunta de Survey.
+
+La documentación confirma que Vevox ofrece código para embeber la aplicación participante. La disponibilidad y funcionamiento en la sesión 2027, incluidos cookies y acceso desde los equipos del aula, deben probarse. [Cambios oficiales sobre embed](https://help.vevox.com/hc/en-us/articles/25454126726301-Changelog-March-2025).
+
+## Identificación y autenticación no son el mismo ajuste
+
+Según Vevox, el modo **Identified** vincula respuestas a un nombre introducido por el participante. La autenticación institucional mediante **SAML SSO** es otra opción, sujeta a la configuración institucional. Ni la captura de Integrations ni el acceso autenticado del docente prueban que el alumnado esté entrando por SSO. [Identificación de participantes](https://help.vevox.com/hc/en-us/articles/360001038537-Identifying-participants).
+
+Antes de aplicar: comprobar en una sesión de prueba cómo entra un estudiante y qué identificador aparece en el informe. Si sólo introduce nombre, acordar una convención como número de lista y nombre y contrastarla con el padrón. Si hay SSO disponible y apropiado para participantes de INECOL y UV, aprovechar el identificador verificado sin pedirles una segunda autenticación innecesaria. No cambiar opciones de seguridad como parte de una exploración.
+
+## Lo que el iframe no resuelve automáticamente
+
+El código ejecutado en webR pertenece al entorno de la página Quarto, mientras las respuestas de Vevox se registran en su aplicación. **Compartir pantalla no demuestra que ambas partes compartan identidad o evidencias.** No se presume acceso de Quarto al nombre, sesión, token o respuestas del iframe ni se lee su almacenamiento interno.
+
+Para el piloto, la opción simple es que las respuestas finales y la salida pertinente se registren dentro de Vevox. Si se exige entregar un archivo de código/JSON, usar un identificador de entrega que el alumno registre también en una pregunta de Vevox. La comparación posterior se hace en el espacio docente; no se publican nombres o respuestas del grupo en la página.
+
+Ese código vincula dos registros declarados; no constituye por sí solo firma, autenticación ni log certificado de ejecución. Si necesitamos asociación automática y fuerte, habrá que usar una integración documentada o un receptor autenticado común y ensayarlo. No introducir claves de administración ni adivinar una API a partir del iframe.
+
+## Opciones de captación y decisión pendiente
+
+| Ruta | Qué capta | Qué falta antes de aplicarla |
+|---|---|---|
+| Quarto Live + Vevox embebido — recomendada para el primer piloto | Respuestas y justificaciones en el receptor identificado de Vevox; cálculo en Quarto | Sesión 2027 de prueba, modo de identificación, preguntas Survey, límites de texto y prueba de asociación de evidencia |
+| Quarto completo + entrega mediante Google | JSON descargado y recepción mediante un formulario/canal acordado; revisión indexada en Sheets | Crear y probar formulario, permisos, identidad de la cuenta, aceptación del archivo y acuse |
+| Quarto completo + Supabase | Envío directo potencial de respuestas e intentos con recepción central | Proyecto y autenticación elegidos, relación cuenta–alumno, reglas de acceso, captura del código/resultados, historial y acuse; no está implementado |
+
+Google Forms puede guardar respuestas en una hoja vinculada. Si se usan preguntas de carga de archivos, Google requiere que el participante inicie sesión en una cuenta Google; esto debe comprobarse con estudiantes de ambas instituciones. [Destino de respuestas](https://support.google.com/docs/answer/2917686), [carga de archivos](https://support.google.com/docs/answer/15473134). No es preciso que todas las respuestas del diagnóstico se vuelvan a escribir allí: el archivo puede ser la entrega.
+
+Supabase se valoraría si la fricción de descargar y entregar resulta excesiva o necesitamos historial y guardado central continuo. No hace falta adoptarlo antes de comprobar si Vevox ya satisface el objetivo. La decisión entre las rutas sigue abierta; la preferencia híbrida es una propuesta del asistente a partir de la captura.
+
+## Registro mínimo de una entrega
+
+Separar campos declarados de campos comprobados por el receptor:
+
+| Campo | Procedencia y uso |
+|---|---|
+| Edición, instrumento y versión | Fijados al publicar el cuestionario; no reutilizar una página modificada silenciosamente |
+| Número de lista e identidad declarada | Alumno; contraste con padrón en espacio docente |
+| Identificador del participante autenticado, si existe | Receptor documentado; no derivarlo de un nombre escrito |
+| Identificador de intento/entrega | Receptor o código de vinculación; conservar su procedencia y límites |
+| Respuesta por identificador estable de pregunta | Cuestionario o Vevox; permitir distinguir pendiente de respuesta incorrecta |
+| Predicción previa y respuesta posterior | Registros separados; conservar la primera versión en vez de sobrescribirla |
+| Código conservado y salida declarada/registrada | Indicar qué se capturó automáticamente y qué escribió el alumno |
+| Estado de ejecución e incidencias | No ejecutado, ejecutado, fallo o apoyo; no inferirlo de una cifra correcta |
+| Fecha de recepción y acuse | Receptor; distinta de la hora declarada por el navegador |
+| Modalidad de revisión y criterio docente | Pauta M/A/P/NE; sin habilitación agéntica automática por puntuación |
+
+No se utiliza la lista de alumnos como un selector público ni se distribuyen correos con la página. Conservar las entregas y su tabla de revisión en un espacio de acceso apropiado, separado de las fuentes públicas del curso.
+
+## Prueba de aceptación antes de aplicar
+
+Con dos participantes ficticios, verificar:
+
+1. Carga de R sin instalación y, en el diseño híbrido, carga de Vevox con enlace de participante real de prueba; no usar la sesión activa de otra actividad.
+2. Una respuesta y un resultado diferentes por participante; cada uno debe quedar asociado al identificador correcto en el informe.
+3. Diferencia entre salir de la página, guardar localmente, confirmar una respuesta y recibirla en el servidor. La interfaz no mostrará «entregado» sólo por descargar un archivo.
+4. Reanudación y entrega parcial; conservación de predicción y primera respuesta sin confundirlas con una revisión posterior.
+5. Enlace correcto entre el resultado de R/código y el registro de Vevox o receptor, documentando cuándo la asociación depende de una copia manual.
+6. Exportación e incorporación de muestra a la revisión docente, sin acceso de un alumno a respuestas de otros.
+7. Una prueba breve en móvil y otra en equipo de escritorio; si el iframe falla, enlace alternativo sin perder el trabajo.
+
+Todavía no se han completado estas pruebas de integración. El prototipo Quarto sí fue probado por separado con identidad ficticia, ejecución R y descarga; esa evidencia no debe ampliarse a Vevox, Google Sheets o Supabase.

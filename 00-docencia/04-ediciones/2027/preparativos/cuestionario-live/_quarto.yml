@@ -1,0 +1,19 @@
+project:
+  type: default
+  output-dir: _salida
+  render:
+    - diagnostico-inicial-live.qmd
+    - hibrido-live-vevox.qmd
+lang: es
+engine: knitr
+format:
+  live-html:
+    toc: true
+    toc-depth: 2
+    theme: cosmo
+execute:
+  echo: false
+  warning: false
+  message: false
+
+

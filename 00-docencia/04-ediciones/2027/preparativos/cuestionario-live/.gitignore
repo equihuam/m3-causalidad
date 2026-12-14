@@ -1,0 +1,8 @@
+/_salida/
+/.quarto/
+/entregas-locales/
+/diagnostico-inicial-live_files/
+
+**/*.quarto_ipynb
+/hibrido-live-vevox_files/
+/__pycache__/

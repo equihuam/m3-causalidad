@@ -1,0 +1,12 @@
+{
+  "evidencia": {
+    "version": "m3-hibrido-v01",
+    "intento": "73fb9bcb-29aa-41cf-a473-38666defbcd4",
+    "fecha_cliente": "2026-12-14T20:13:38.928Z",
+    "dataset": "macetas-sinteticas-12-v01",
+    "resultado_R": "n=12;sin=9.0;con=11.0;ajuste=0.0;diferencia=2.0",
+    "codigo": "ajuste <- 0\nmacetas <- data.frame(\n  id = sprintf(\"M%02d\", 1:12),\n  tratamiento = rep(c(\"sin\", \"con\"), each = 6),\n  longitud_cm = c(7,8,9,9,10,11,9,10,11,11,12,13)\n)\nstopifnot(nrow(macetas) == 12, !anyDuplicated(macetas$id))\nmedias <- tapply(macetas$longitud_cm, macetas$tratamiento, mean)\ndiferencia <- unname(medias[\"con\"] - medias[\"sin\"]) + ajuste\n# Esta cadena se exporta desde R a la interfaz, sin transcribir el resultado.\nresultado_recibo <- sprintf(\"n=%d;sin=%.1f;con=%.1f;ajuste=%.1f;diferencia=%.1f\",\n  nrow(macetas), medias[\"sin\"], medias[\"con\"], ajuste, diferencia)\ncat(resultado_recibo)",
+    "identidad": "Se consulta en el reporte Vevox mediante el intento"
+  },
+  "sha256": "cb8701b37df4cfcc4847ed5b4c3e37fe03287ff558717bb5fea85ea4d29f361d"
+}

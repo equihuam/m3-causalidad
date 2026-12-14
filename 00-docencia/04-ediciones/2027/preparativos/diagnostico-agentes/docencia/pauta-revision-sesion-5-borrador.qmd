@@ -1,0 +1,142 @@
+---
+title: "Sesión 5: pauta para decidir preparación y modalidad agéntica"
+subtitle: "Borrador docente · Criterios, apoyo y decisión revisable"
+lang: es
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    embed-resources: true
+---
+
+## Decisión que informa y estado
+
+Propone y registra: asistente, 14 de diciembre de 2026. Pauta para revisión del responsable; no es una regla adoptada, validada psicométricamente ni aplicada al grupo. Usa el [diagnóstico inicial](guia-diagnostico-inicial-borrador.qmd), la evidencia de sesiones 1–5 y una [comprobación de 20 minutos](../consignas/revision-sesion-5-borrador.qmd).
+
+La pregunta es **qué modalidad y apoyo permiten una delegación comprensible y comprobable**, no si una persona «sirve» para IA. La decisión es provisional, documentada y revisable. Nunca se interpreta una limitación de cuenta, equipo o conectividad como falta de capacidad científica.
+
+El plan recuperado sugería 75 % con tres tareas logradas. Aquí se propone una regla por equipo, acompañada de evidencia individual y una condición común de entorno. No se suman puntos ni se fija una mayoría que autorice automáticamente al grupo completo. El responsable debe decidir si adopta esta pauta antes de aplicarla.
+
+## Qué debe estar listo
+
+1. Copias de los dos CSV y scripts del paquete, R base funcional y rutas relativas probadas. Las salidas de `trabajo/` no deben estar prellenadas en la copia de aplicación.
+2. Ejemplo visible de comparación entre dos archivos; no exigir Git ni dominio de una interfaz de diferencias. El método de guardar versiones debe haberse practicado antes de esta revisión.
+3. Anexo factorial de cada equipo con entrada, código y resultado principal localizables. El caso estandarizado permite observar destrezas mínimas, pero el ensayo del día 7 se realizará sobre el anexo real.
+4. Hoja de registro de observaciones y respuestas individuales. Preparar alternativas accesibles de respuesta. No repartir esta pauta ni la clave con las consignas.
+
+**Distribución:** seis minutos individuales, nueve de equipo y cinco de cierre. El docente observa equipos durante la ejecución y completa la valoración después de clase con sus archivos y respuestas. Con nueve equipos no es realista entrevistar extensamente a las 19 personas en 20 minutos. Marcar como no observado lo que no pueda acreditarse y resolver dudas durante la sesión 6, dentro del tiempo de recuperación previsto, antes del ensayo.
+
+## Clave de interpretación del caso
+
+- Caso inicial: 12 macetas, seis por condición, dos hojas como submediciones; longitud media por maceta, con − sin a cuatro semanas. La comparación causal se refiere a condiciones alternativas para las unidades, bajo los supuestos pertinentes.
+- Variación de bandejas: una bandeja por condición y posición confundida con tratamiento. Añadir macetas aumenta mediciones dentro de bandeja; no crea nuevas asignaciones independientes ni separa fertilización de posición. Un modelo más complejo tampoco fabrica replicación. No se exige que el estudiante declare imposible toda inferencia imaginable; sí que explique por qué el contraste planteado no queda identificado por contar más macetas.
+- `macetas-error-id.csv` conserva los valores de respuesta y tratamiento del archivo base, pero repite M11 en la última fila. Es un error didáctico conocido de etiqueta; en una situación real su origen debe investigarse antes de corregir o eliminar registros.
+- Primera versión: filas y grupos pasan en ambos archivos; `id_ok` es `NA` porque esa comprobación está desactivada, no porque se haya observado un identificador ausente. Ambos archivos aparecen aceptados **por las comprobaciones activas**.
+- Segunda versión: en el archivo base `id_ok` y aceptación son `TRUE`; en el archivo con error ambos son `FALSE`. Filas y grupos siguen pasando. Ambas diferencias con − sin permanecen en 2 cm. Detectar el error sin alterar el cálculo ilustra por qué una cifra esperada no verifica todo el procedimiento.
+- No aceptar «quitar la fila» sin inspección de procedencia. El encargo es detectar y documentar; no conseguir que todo pase ni modificar datos silenciosamente.
+- Una prueba de identificadores no demuestra independencia, identificación causal, representatividad ni validez del modelo. El caso es sintético y no prueba efectos en plantas reales.
+
+## Códigos y reglas de evidencia
+
+Usar el mismo vocabulario del diagnóstico inicial, añadiendo el tipo de ayuda:
+
+| Código | Significado |
+|---|---|
+| M | Mostrado con documentación y andamiaje previstos, sin pista adicional sobre la respuesta |
+| A-T | Mostrado con ayuda técnica adicional; registrar la intervención concreta |
+| A-C | Mostrado después de una pista conceptual; requiere nueva oportunidad con explicación propia |
+| P | Aún no mostrado: hay respuesta o acción insuficiente pese a oportunidad efectiva |
+| NE | No observado: ausencia, tiempo, formato o fallo de infraestructura; registrar causa y reprogramación |
+
+No usar el resultado del equipo para llenar automáticamente el registro individual. Puede haber ejecución de equipo demostrada y capacidad individual todavía no observada. El éxito tras una pista no se borra, pero tampoco se atribuye retrospectivamente a una respuesta autónoma.
+
+## Cuatro criterios para revisar
+
+| Criterio | Evidencia mínima a observar | Señal que exige apoyo o aclaración |
+|---|---|---|
+| C1. Juicio sobre pregunta y diseño | Cada integrante explica la unidad, contraste y límite; reconoce el problema de una bandeja por condición en la variación | Cuenta hojas o macetas como nuevas asignaciones a bandejas; supone que una prueba significativa o un agente resuelven la confusión |
+| C2. Control de archivos y ejecución | El equipo identifica entradas, código y salidas; ejecuta copia identificada y localiza las dos versiones; cada integrante puede localizar los archivos que usaría | Sólo una persona sabe dónde están; resultado copiado sin ejecución identificada; no puede distinguir entrada de salida |
+| C3. Anticipación y comprobación | Cada integrante predice qué debería detectar la prueba y por qué la diferencia puede mantenerse; el equipo contrasta ambas versiones y el error conocido | Se limita a «corrió» o «salió 2»; toma `NA` como comprobación aprobada; carece de criterio antes de ejecutar |
+| C4. Revisión, alcance y recuperación | Cada integrante justifica qué delegaría y qué no aceptaría sin revisión; el equipo muestra sólo el cambio acordado, conserva originales y explica cómo volver a ellos | Borra filas para que pase, cambia modelo o datos fuera del encargo, sobrescribe evidencia o acepta sin inspección |
+
+Aceptar formulaciones equivalentes y respuestas en lenguaje natural. No se exige programar el validador desde cero ni memorizar sintaxis. No basta repetir la frase «la IA se equivoca»: debe nombrar una comprobación pertinente y su alcance.
+
+## Registro individual y del equipo
+
+### Ficha individual — una por participante
+
+Número de lista: ____; equipo: ____; fecha: ____; revisor: ____.
+
+| Criterio | Evidencia inicial disponible | Evidencia nueva y ubicación | Estado actual | Ayuda concreta o motivo NE | Próxima comprobación |
+|---|---|---|---|---|---|
+| C1 | | | | | |
+| C2 | | | | | |
+| C3 | | | | | |
+| C4 | | | | | |
+
+No inventar equivalencia exacta entre dimensiones iniciales y nuevas: el diagnóstico del día 1 no evaluó todavía recuperación de versiones. Donde no exista evidencia previa, escribir «no evaluado en sesión 1».
+
+### Ficha de equipo — una por pareja o trío
+
+Código e integrantes por número de lista: ____; funciones por versión: ____.
+
+| Elemento | Evidencia o ubicación | Estado / pendiente |
+|---|---|---|
+| Entrada y código de partida; versión ejecutada | | |
+| Predicción previa de ambos archivos | | |
+| Cambio inspeccionado entre scripts | | |
+| Dos salidas de ejecución y prueba del error | | |
+| Recuperación de la versión de partida sin borrar evidencia | | |
+| Datos, script/Qmd y resultado del anexo factorial real | | |
+| Propiedad del anexo y prueba posterior propuestas | | |
+| Necesidad de apoyo de cada integrante | | |
+
+Guardar el seguimiento nominal y las respuestas en el espacio docente apropiado, sin publicarlos por defecto en GitHub. Aquí sólo se conservan plantillas vacías y datos sintéticos. No adjuntar padrón ni correos a la herramienta agéntica.
+
+## Condición común del entorno — independiente del alumnado
+
+Antes de decidir la ejecución directa, el docente registra **sí / no / pendiente** y evidencia para cada condición:
+
+- Herramienta y modalidad de acceso identificadas; la tarea completa funciona con el acceso gratuito que realmente tendrá el grupo.
+- Equipo y conectividad suficientes; ensayado el flujo sin instalaciones o altas improvisadas durante el bloque.
+- Copia de práctica, alcance de archivos y acciones, respaldo y procedimiento para detener o descartar cambios probados.
+- Prueba previa con datos correctos y error conocido; resultado numérico de referencia e instrucciones localizables.
+- Alternativa manual y expediente de demostración preparados, con las mismas preguntas y criterios de comprobación.
+- Docente capaz de supervisar simultáneamente los equipos propuestos dentro de los 45 minutos del día 7.
+
+Una condición en «no» o «pendiente» impide declarar lista la ejecución directa, aunque el grupo razone bien. Registrar **ensayo pospuesto por entorno** y mantener alfabetización con demostración/expediente. La pauta no certifica una oferta gratuita futura: habrá que comprobarla cerca de la aplicación.
+
+## Decisión propuesta por equipo
+
+| Modalidad | Condición para proponerla | Acción |
+|---|---|---|
+| Ensayo directo supervisado | C1 y C3 mostrados por cada integrante; C2 y C4 mostrados por el equipo y explicables por cada integrante; anexo real listo y entorno confirmado. Sin dudas críticas pendientes | Una tarea acotada del día 7, con funciones rotatorias y comprobación independiente |
+| Ensayo con apoyo técnico puntual | Mismos requisitos de juicio y revisión; la ejecución sólo necesita una ayuda técnica identificada que el docente sí puede sostener. Registrar A-T, sin esconderla | Preparar guía o puesto compartido; confirmar en sesión 6. Si el apoyo supera la capacidad disponible, pasar a modalidad manual |
+| Demostración/expediente y vía manual, con refuerzo | Hay P o A-C pendiente en juicio, predicción o revisión; el anexo no está listo; o falta confirmar evidencia individual | Trabajar el criterio concreto, dar nueva oportunidad en sesión 6 y decidir de nuevo. No asignar etiqueta permanente a las personas |
+| Decisión pendiente | Hay NE relevante o condición del entorno no comprobada | Precisar qué evidencia falta y cuándo se recogerá; no suponer preparación ni incapacidad |
+
+Que un integrante explique el razonamiento de todos no satisface la evidencia individual. No hace falta que todas las personas hayan tecleado cada comando en este bloque, pero deben identificar entradas, resultado y comprobación; el ensayo permite observar y rotar después la operación real.
+
+## Decisión del grupo y confirmación
+
+Registrar números de equipos y personas por modalidad, necesidades de apoyo y tiempo docente disponible. No reducir el registro a un promedio ni a un «75 % listo». Puede proponerse un **formato mixto**: exposición común a la delegación y equipos operando directamente o auditando la vía manual con los mismos objetivos de verificación.
+
+Si el docente no puede acompañar ese formato o los fundamentos requieren más trabajo, mantener la demostración común y posponer la operación directa. Esto no cancela aprender a evaluar un agente. No se declara equivalente observar, auditar un expediente y operar; se registra qué experiencia tuvo cada persona.
+
+**Acta breve de decisión propuesta**
+
+- Fecha, fuente de evidencia y responsable de la propuesta:
+- Criterios revisados y archivos que los acreditan:
+- Preparación del entorno y pendientes:
+- Modalidad propuesta por equipo y apoyo comprometido:
+- Qué debe comprobarse de nuevo en sesión 6 y quién lo hará:
+- Decisión del responsable del curso: pendiente / adoptada / modificada, con fecha:
+- Modalidad efectivamente realizada en sesión 7 e incidencias: por registrar después:
+
+La revisión de sesión 5 es provisional. Tras la demostración de sesión 6, pedir una explicación breve del cambio y su prueba a quienes tenían dudas o NE. Confirmar el anexo real y el entorno antes de la sesión 7. La habilitación no se infiere de repetir literalmente la clave del caso conocido.
+
+## Lectura pedagógica y devolución
+
+Comunicar a cada equipo: una capacidad mostrada, una evidencia concreta pendiente, el apoyo disponible y la próxima oportunidad. No publicar clasificaciones individuales ni bajar una nota por fallos ajenos al estudiante.
+
+El primer encargo con agente seguirá siendo una comprobación acotada sobre el **anexo factorial conocido**, no elegir el diseño ni resolver un modelo nuevo. Esta revisión no convierte el validador de macetas en una práctica de causalidad completa ni acredita el éxito futuro del agente. En la sesión 8 se reconstruye y audita el resultado con código fijo, cualquiera que haya sido la modalidad de la sesión 7.

@@ -1,0 +1,141 @@
+---
+title: "Laboratorio Quarto Live + Vevox"
+subtitle: "Borrador técnico · participantes ficticios · M3 2027"
+format:
+  live-html:
+    toc: false
+    page-layout: full
+engine: knitr
+webr:
+  cell-options:
+    autorun: false
+    completion: false
+---
+
+{{< include _extensions/r-wasm/live/_knitr.qmd >}}
+
+```{=html}
+<style>
+.laboratorio {display:grid;grid-template-columns:minmax(0,1fr) minmax(350px,1fr);gap:1.4rem}
+.laboratorio section {min-width:0} #vevox {width:100%;height:850px;border:1px solid #aaa;border-radius:8px}
+#recibo {width:100%;height:145px;font-family:monospace;font-size:.85rem}
+@media(max-width:900px){.laboratorio{grid-template-columns:1fr}}
+</style>
+<p><strong>Ensayo, fuera del libro.</strong> No uses nombres reales. Vevox solicita tu nombre; eso por sí solo no verifica tu identidad institucional. Quarto no lee la identidad de Vevox.</p>
+
+```
+
+:::: {.laboratorio}
+
+::: {.panel-r}
+
+## 1. Explora y ejecuta R
+
+En Vevox entra como **PRUEBA A**. Antes de ejecutar, predice la diferencia de medias. Tenemos 12 macetas, una medición resumida por maceta. ¿Cuál es la unidad experimental? ¿Basta la diferencia para afirmar causalidad?
+
+Para el segundo ensayo usa **PRUEBA B** y cambia `ajuste` de 0 a 1. Ese cambio artificial comprueba la trazabilidad; no es un análisis científico del tratamiento.
+
+```{webr}
+#| label: calculo-hibrido
+#| define: [resultado_recibo]
+#| autorun: false
+#| persist: false
+ajuste <- 0
+macetas <- data.frame(
+  id = sprintf("M%02d", 1:12),
+  tratamiento = rep(c("sin", "con"), each = 6),
+  longitud_cm = c(7,8,9,9,10,11,9,10,11,11,12,13)
+)
+stopifnot(nrow(macetas) == 12, !anyDuplicated(macetas$id))
+medias <- tapply(macetas$longitud_cm, macetas$tratamiento, mean)
+diferencia <- unname(medias["con"] - medias["sin"]) + ajuste
+# Esta cadena se exporta desde R a la interfaz, sin transcribir el resultado.
+resultado_recibo <- sprintf("n=%d;sin=%.1f;con=%.1f;ajuste=%.1f;diferencia=%.1f",
+  nrow(macetas), medias["sin"], medias["con"], ajuste, diferencia)
+cat(resultado_recibo)
+```
+
+## 2. Genera y conserva el recibo
+
+Después de ejecutar, genera el recibo. Si editas el código, vuelve a ejecutar y genera otro. La huella detecta cambios entre copias; no es firma digital ni certificación de identidad o de ejecución remota. La descarga es una copia local, todavía no una entrega al docente.
+
+```{=html}
+<p id="estado-r" role="status">Esperando resultado de R.</p>
+<button id="generar" disabled>Generar recibo del último cálculo</button>
+<button id="descargar" disabled>Descargar evidencia JSON</button>
+<label for="recibo">Recibo para pegar en Vevox</label>
+<textarea id="recibo" readonly></textarea>
+<p id="aviso" role="status"></p>
+```
+
+```{ojs}
+//| echo: false
+vincular = {
+  const valor = Array.isArray(resultado_recibo) ? resultado_recibo[0] : resultado_recibo;
+  const boton = document.getElementById("generar");
+  const descargar = document.getElementById("descargar");
+  const salida = document.getElementById("recibo");
+  const estado = document.getElementById("estado-r");
+  const aviso = document.getElementById("aviso");
+  const editor = document.querySelector(".cm-content");
+  const leerCodigo = () => document.querySelector(".cm-content")?.innerText ?? null;
+  const codigo = leerCodigo();
+  let paquete = null;
+  estado.textContent = "Resultado recibido desde R: " + valor;
+  boton.disabled = !(typeof valor === "string" && valor.startsWith("n="));
+  descargar.disabled = true;
+  salida.value = "";
+  aviso.textContent = "";
+  const comprobar = () => codigo !== null && leerCodigo() === codigo;
+  const cambio = () => {
+    if (!comprobar()) {
+      observador.disconnect();
+      boton.disabled = true; descargar.disabled = true; salida.value = "";
+      aviso.textContent = "Código cambiado: vuelve a ejecutar R antes de generar el recibo.";
+    }
+  };
+  const observador = new MutationObserver(cambio);
+  const celda = document.querySelector(".live-cell") || document.querySelector(".panel-r");
+  if (celda) observador.observe(celda, {subtree:true, childList:true, characterData:true});
+  boton.onclick = async () => {
+    if (!comprobar()) { cambio(); return; }
+    const evidencia = {version:"m3-hibrido-v01", intento:crypto.randomUUID(),
+      fecha_cliente:new Date().toISOString(), dataset:"macetas-sinteticas-12-v01",
+      resultado_R:valor, codigo, identidad:"Se consulta en el reporte Vevox mediante el intento"};
+    const bytes = new TextEncoder().encode(JSON.stringify(evidencia));
+    const hash = Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)))
+      .map(x=>x.toString(16).padStart(2,"0")).join("");
+    paquete = {evidencia, sha256:hash};
+    salida.value = "M3LIVE|" + evidencia.intento + "|" + valor + "|sha256=" + hash;
+    descargar.disabled = false;
+    aviso.textContent = "Copia el recibo completo y pégalo en Vevox; agrega tu interpretación. Descarga también el JSON.";
+  };
+  descargar.onclick = () => {
+    if (!paquete || !comprobar()) { cambio(); return; }
+    const url = URL.createObjectURL(new Blob([JSON.stringify(paquete,null,2)],{type:"application/json"}));
+    const a = document.createElement("a"); a.href=url;
+    a.download="m3-live-"+paquete.evidencia.intento+".json"; a.click();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+  };
+  invalidation.then(()=>observador.disconnect());
+  return html`<small>Puente R → recibo preparado. No hay transferencia automática de identidad.</small>`;
+}
+```
+
+:::
+
+::: {.panel-vevox}
+
+```{=html}
+<h2>3. Entrega en Vevox</h2>
+<p>Sesión de ensayo 145-137-606. Entra con un nombre ficticio, pega el recibo y añade tu interpretación. El docente debe abrir la pregunta.</p>
+<p><a href="https://vevox.app/#/m/145137606" target="_blank" rel="noopener">Abrir Vevox en otra pestaña si el iframe no permite entrar</a></p>
+<iframe id="vevox" title="Vevox: recepción identificada del ensayo" src="https://vevox.app/#/m/145137606" allow="clipboard-write" loading="eager"></iframe>
+```
+
+:::
+
+::::
+
+
+

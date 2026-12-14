@@ -1,0 +1,75 @@
+---
+title: "Diagnóstico inicial — M3 2027"
+subtitle: "Borrador de consigna · 20 minutos · Sesión 1"
+lang: es
+format:
+  html:
+    embed-resources: true
+---
+
+## Antes de comenzar
+
+Número de lista: __________. Fecha: __________. Código de equipo, si ya existe: __________.
+
+Este ejercicio sirve para organizar el acompañamiento. No tiene calificación sumativa ni decide hoy quién podrá usar un agente. Responde individualmente, sin consultar IA ni a otra persona. Puedes leer el script proporcionado; no necesitas escribir un análisis desde cero. Si algo no está claro, señala la duda. No se evalúa velocidad de escritura ni inglés.
+
+Si falla el equipo, conserva tus respuestas en papel y anota qué no pudiste probar. No se registra una ejecución que no ocurrió. No necesitas una cuenta, conexión web ni instalar paquetes.
+
+## Caso común
+
+Se construyó un caso sintético para aprender, no un estudio real. Se asignaron al azar **12 macetas** a dos condiciones: seis sin fertilizante y seis con fertilizante. El tratamiento se aplicó por separado a cada maceta. Al cabo de cuatro semanas se midieron dos hojas por maceta y se guardó su longitud media en centímetros. No hubo pérdidas de macetas.
+
+El CSV proporcionado tiene una fila por maceta y contiene `maceta`, `tratamiento`, `n_hojas` y `longitud_media_cm`. No contiene las mediciones individuales de las hojas.
+
+## 1. Unidades y réplicas — minutos 0–5
+
+1. ¿Qué unidad recibió el tratamiento? ____________________
+2. ¿Cuántas unidades recibieron cada condición? ____________________
+3. Se midieron 24 hojas. ¿Eso aporta 24 réplicas independientes del tratamiento? Explica en una frase. ____________________
+4. ¿A qué nivel está registrada la respuesta del CSV? ____________________
+
+Confianza en tu respuesta: baja / media / alta. Una duda concreta, si la hay: ____________________.
+
+## 2. Pregunta y contraste — minutos 5–10
+
+Completa con palabras; una fórmula es opcional:
+
+> Quiero comparar __________ con __________ en __________, medido después de __________. Expresaré la diferencia como __________ menos __________ y sus unidades serán __________.
+
+¿Qué comparación alternativa para una misma maceta representa la pregunta causal, aunque no podamos observar ambos resultados simultáneamente? ____________________.
+
+Nombra una condición del diseño o un supuesto que revisarías antes de interpretar la comparación causalmente. ____________________.
+
+## 3. Ejecución mínima en R — minutos 10–15
+
+El equipo docente indicará la carpeta `materiales/` y dejará preparado su uso como directorio de trabajo. Abre `scripts/diagnostico.R`. Lee sus comentarios y ejecútalo desde una sesión nueva con:
+
+```r
+source("scripts/diagnostico.R", encoding = "UTF-8")
+```
+
+1. Antes de ejecutarlo: ¿esperas una fila por hoja o una por maceta? __________.
+2. ¿Qué archivo usa como entrada? ____________________.
+3. Anota el número de filas y la diferencia «con − sin» que efectivamente imprime, con unidades. ____________________.
+4. ¿La diferencia calculada, por sí sola, prueba un efecto en una población de plantas reales? Explica. ____________________.
+
+Estado: ejecuté sin ayuda / ejecuté con ayuda / hubo fallo técnico / no alcancé a ejecutar.
+
+Si hubo ayuda o error, anota qué ocurrió: ____________________.
+
+Si no puedes ejecutar, lee el script y escribe qué salida esperas. Marca **predicción no ejecutada**; no la presentes como resultado obtenido.
+
+## 4. Revisar una afirmación de IA — minutos 15–20
+
+Esta respuesta fue construida para la actividad, no corresponde a una plataforma específica:
+
+> «Tenemos 24 réplicas porque medimos 24 hojas. Si la media con fertilizante es mayor, está demostrado que fertilizar mejora el crecimiento y podemos recomendarlo para toda la especie».
+
+1. Señala una afirmación cuya comprobación necesita revisar el protocolo, no sólo hacer una cuenta. ____________________.
+2. ¿Qué archivo, dato, argumento o fuente consultarías y qué comprobarías? ____________________.
+3. Redacta una conclusión más acotada que distinga el dato calculado de su interpretación y de lo que sigue incierto. ____________________.
+4. Confianza que merece ahora la respuesta propuesta: baja / media / alta. Justifica. ____________________.
+
+Para organizar apoyos, marca lo que has usado antes: IA web nunca / ocasionalmente / con frecuencia; R nunca / con guía / habitualmente. ¿Qué dificultad te interesa trabajar primero? ____________________.
+
+Estas declaraciones describen experiencia percibida; no sustituyen las comprobaciones del ejercicio.

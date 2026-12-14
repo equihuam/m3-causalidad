@@ -1,0 +1,151 @@
+---
+title: "Diagnóstico inicial M3 2027 · prototipo v0.1"
+subtitle: "Respuestas y R en el navegador · Borrador para probar"
+format: live-html
+engine: knitr
+lang: es
+live:
+  show-hints: false
+  show-solutions: false
+  show-grading: false
+webr:
+  cell-options:
+    autorun: false
+    persist: true
+    completion: false
+---
+
+{{< include _extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r}
+#| label: configurar-interfaz
+#| results: asis
+library(learnr2)
+if (.Platform$OS.type == "windows") invisible(Sys.setlocale("LC_CTYPE", "English_United States.utf8"))
+source("interfaz-es.R", encoding = "UTF-8")
+```
+
+## Antes de empezar
+
+Este diagnóstico no tiene nota sumativa. Responde individualmente, sin IA ni ayuda de otra persona. No necesitas instalar R ni Quarto. Necesitas un navegador y conexión para la carga inicial del entorno de R; si falla, informa al docente y registra lo no ejecutado.
+
+**Prototipo:** todavía no envía tus respuestas a un servidor del curso. Al final descargarás un archivo JSON para entregarlo por el canal indicado por el docente. Descargar no significa entregar ni recibir un acuse.
+
+Se guardan respuestas y código en este navegador. No uses navegación privada ni un dispositivo compartido para una aplicación real sin acordar cómo separar y conservar tu trabajo. La descarga es tu copia recuperable; no dependas sólo del almacenamiento del navegador.
+
+Escribe «pendiente», «no sé» o la duda concreta si no puedes contestar. Las respuestas se confirman para conservar la primera versión; no mostramos soluciones durante el diagnóstico. No hay cuenta de servicio ni correo obligatorio.
+
+## Identificación declarada
+
+Usa tu número de la lista de 2027, del 1 al 19, y tu nombre. **No se valida aquí tu identidad institucional**. No incluimos el padrón público dentro de la página. En las pruebas usa «Participante de prueba» y número 0; no nombres reales.
+
+```{r}
+#| label: identidad
+student_info(
+  fields = c(numero_lista = "Número de lista (1–19; 0 sólo para prueba)",
+             name = "Nombre y apellidos", equipo = "Equipo (si ya existe; opcional)"),
+  required = c("numero_lista", "name"),
+  id = "m3-2027-d01-identidad-v01",
+  submit_button = "Confirmar identificación",
+  edit_button = "Corregir identificación"
+)
+```
+
+## Caso y unidades — 5 minutos
+
+Caso sintético para aprender, no experimento real: se asignaron al azar 12 macetas a dos condiciones, seis sin fertilizante y seis con fertilizante. El tratamiento se aplicó por separado a cada maceta. A cuatro semanas se midieron dos hojas por maceta y se registró su longitud media en centímetros. No hubo pérdidas. Los datos tienen una fila por maceta, no por hoja.
+
+```{r}
+#| label: pregunta-unidades
+pregunta("d01-unidades", "¿Qué unidad recibió el tratamiento, cuántas unidades recibieron cada condición y por qué medir 24 hojas no necesariamente aporta 24 réplicas independientes? Añade tu confianza (baja/media/alta) y una duda si la hay.")
+```
+
+## Pregunta y contraste — 5 minutos
+
+```{r}
+#| label: pregunta-contraste
+pregunta("d01-contraste", "Formula la comparación: respuesta, unidad, tiempo, orden de la diferencia y unidades. ¿Qué comparación alternativa para una misma maceta representa la pregunta causal, aunque no se observen ambos resultados simultáneamente?")
+```
+
+```{r}
+#| label: pregunta-supuesto
+pregunta("d01-supuesto", "Nombra una condición del diseño o supuesto que revisarías antes de interpretar causalmente esa diferencia. No basta con decir que harías una prueba estadística.")
+```
+
+## Predicción antes de ejecutar
+
+Confirma esta predicción **antes de pasar al editor**. Es un paso distinto de observar una salida.
+
+```{r}
+#| label: pregunta-prediccion
+pregunta("d01-prediccion", "¿Cuántas filas esperas y a qué unidad corresponderá cada fila? ¿Qué calculará el código y qué no probará por sí solo? Si no sabes, registra la duda.")
+```
+
+## R en el navegador — 5 minutos
+
+Los datos se construyen en esta celda; no hay que localizar archivos en tu computadora. Ese control de archivos se revisará en otra actividad. Espera a que esté listo el entorno y pulsa **Ejecutar código**. No se exige programar desde cero; puedes leer y ejecutar el código propuesto.
+
+```{webr}
+#| label: diagnostico-macetas-r
+#| exercise: d01-macetas-r
+#| persist: true
+#| autorun: false
+#| caption: "Longitud media por maceta"
+datos <- data.frame(
+  maceta = sprintf("M%02d", 1:12),
+  tratamiento = rep(c("sin", "con"), each = 6),
+  n_hojas = rep(2L, 12),
+  longitud_media_cm = c(8, 9, 10, 9, 10, 8, 10, 11, 12, 11, 12, 10)
+)
+medias <- tapply(datos$longitud_media_cm, datos$tratamiento, mean)
+list(
+  filas = nrow(datos),
+  macetas_por_condicion = table(datos$tratamiento),
+  medias_cm = medias,
+  diferencia_con_menos_sin_cm = unname(medias["con"] - medias["sin"])
+)
+```
+
+El código que quede en el editor puede acompañar tu descarga. **Guardar código no acredita que se haya ejecutado**. La salida que describas abajo se conserva como tu respuesta, no como un registro automático certificado de ejecución.
+
+```{r}
+#| label: pregunta-ejecucion
+pregunta("d01-ejecucion", "Estado: ejecuté sin ayuda / ejecuté con ayuda / fallo técnico / no ejecuté. Si ejecutaste, copia o describe la salida obtenida: filas, medias y diferencia con unidades. Si no, registra la predicción como no ejecutada y el problema. ¿Esta cifra prueba un efecto en una población real de plantas?")
+```
+
+## Revisar una afirmación de IA — 5 minutos
+
+Respuesta construida para la actividad, sin atribuirla a una plataforma:
+
+> «Tenemos 24 réplicas porque medimos 24 hojas. Si la media con fertilizante es mayor, está demostrado que fertilizar mejora el crecimiento y podemos recomendarlo para toda la especie».
+
+```{r}
+#| label: pregunta-verificacion
+pregunta("d01-verificacion", "Elige una afirmación que requiera revisar el protocolo, no sólo una cuenta. ¿Qué evidencia o argumento consultarías y qué comprobarías? Distingue plausibilidad, evidencia, inferencia y alcance causal.")
+```
+
+```{r}
+#| label: pregunta-conclusion
+pregunta("d01-conclusion", "Redacta una conclusión acotada que separe lo calculado, lo inferido y lo todavía incierto. Indica la confianza que merece la respuesta propuesta (baja/media/alta) y por qué.")
+```
+
+```{r}
+#| label: pregunta-apoyos
+pregunta("d01-apoyos", "Experiencia previa: IA web (nunca/ocasional/frecuente), R (nunca/con guía/habitual). ¿Qué apoyo necesitas primero? Estas declaraciones no sustituyen las comprobaciones del ejercicio.")
+```
+
+## Descargar y entregar
+
+1. Comprueba tu identificación y que hayas confirmado cada respuesta. Para algo no realizado, escribe esa condición; no inventes una ejecución.
+2. Descarga el JSON y conserva una copia. Puedes descargar una entrega parcial si hubo un problema; no significa que todo esté completo.
+3. **Canal de recepción pendiente de definir por el responsable.** En esta prueba no subas datos reales a un enlace improvisado. En aplicación, entrega el archivo mediante la cuenta/canal acordado y conserva el acuse de recepción.
+
+```{r}
+#| label: descargar-entrega
+download_answers_button(
+  filename_prefix = "m3-2027-diagnostico-v01",
+  label = "Descargar mis respuestas para entregar"
+)
+```
+
+La revisión docente separará razonamiento, autorreporte y evidencia observada. El nombre escrito no es autenticación y el archivo generado en el navegador no es una prueba inviolable de identidad o ejecución.

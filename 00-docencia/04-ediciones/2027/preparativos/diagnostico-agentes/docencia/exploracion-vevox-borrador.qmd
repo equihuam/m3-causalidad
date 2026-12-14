@@ -1,0 +1,76 @@
+---
+title: "Vevox: propuesta de montaje del diagnóstico y revisión"
+subtitle: "Exploración de la cuenta abierta · Borrador docente"
+date: 2026-12-14
+lang: es
+format:
+  html:
+    toc: true
+    embed-resources: true
+---
+
+## Alcance de la exploración
+
+**Actualización posterior:** el responsable aportó una captura que muestra Embed Vevox disponible y señaló Google Sheets o Supabase como destinos posibles. Se confirmó el botón de integración en la interfaz. La [propuesta actualizada de captación](../../cuestionario-live/captacion-identidad-vevox-borrador.qmd) prioriza probar Quarto Live junto a Vevox embebido; el editor R ya se probó por separado. Se mantiene sin verificar la vinculación de identidad entre ambos entornos.
+
+El responsable propuso utilizar Vevox y dejó su sesión autenticada abierta. El asistente revisó el 14 de diciembre de 2026 la lista de sesiones y las opciones de una sesión detenida de 2026. No se crearon sesiones, actividades ni preguntas; no se guardaron ajustes, abrieron votaciones o activaron sesiones. No se descargaron respuestas individuales.
+
+Referencia de interfaz: [panel de sesiones](https://equihuam.vevox.com/#/meetings). Lo observado corresponde a esta cuenta y fecha, no a una garantía de disponibilidad futura ni a las condiciones de una cuenta gratuita del docente. La vía gratuita del curso debe comprobarse desde el acceso real de participantes, sin presuponer licencias equivalentes.
+
+## Capacidades observadas y límites de comprobación
+
+| Elemento | Observación directa |
+|---|---|
+| Presentation → Add content | Multichoice, Text, Numeric, Rating scale, Ranking, Matching, Word cloud, XY plot y otras opciones |
+| Self-paced → Add activity | Survey, Quiz e importación de encuestas/cuestionarios |
+| Importación | El diálogo anuncia Excel y ZIP creados por Vevox, con botón de plantilla de ejemplo |
+| Identificación de participantes | Opciones Anonymous e Identified. La sesión histórica revisada está en Identified |
+| Resultados de encuestas en vivo | Ajustes para mostrar en tiempo real o al cerrar la pregunta; en la sesión revisada el segundo estaba activado |
+| Puntuación por velocidad | Existe Speed scoring; estaba desactivado en la sesión revisada |
+| Datos | Vistas de resultados de polls, Q&A, self-paced y asistentes; menú de descarga Data report y Data images |
+
+No se inspeccionó un editor de Survey completo ni su experiencia participante: los tipos vistos en Presentation no se dan por confirmados en todos los modos. Tampoco se verificaron campos obligatorios, límites de texto, comportamiento de revisión de respuestas o formato efectivo del informe exportado. Se abrió el diálogo de plantilla, pero no se obtuvo un archivo de descarga verificable; no hay plantilla recuperada para construir una importación todavía.
+
+## Recomendación de montaje
+
+Utilizar **dos actividades Survey separadas**, una para el diagnóstico inicial y otra para la respuesta individual de sesión 5, preferentemente en una sesión nueva de 2027 que no mezcle respuestas con 2026. Survey parece más coherente con la finalidad formativa que Quiz: necesitamos justificaciones y apoyo por criterios, sin clasificación por rapidez o puntuación global. Esta es una propuesta; todavía no se ha creado.
+
+Confirmar en el editor y con un participante de prueba que Survey permite recoger los tipos necesarios, conservar una identificación estable y controlar cuándo se revela retroalimentación. Si alguna opción no está disponible, usar Presentation con preguntas abiertas por bloques o mantener parte de la respuesta en el archivo local. No sacrificar el razonamiento para acomodar todo a una pregunta cerrada.
+
+Para seguimiento individual necesitamos vincular respuestas a un código estable, por ejemplo el número de lista acordado, sin pedir correo o datos personales adicionales. No asumir que un campo escrito o un nombre mostrado verifican identidad: probar el informe con dos códigos ficticios y comprobar cómo se relacionan respuestas y participante. Si se opta por anonimato, explicar que el análisis agregado no permite decidir apoyo individual sin otra evidencia identificada.
+
+## Traducción de los instrumentos
+
+La tabla sugiere tipos; los disponibles dentro de Survey deben comprobarse. No es una importación lista ni reemplaza las consignas originales.
+
+| Parte | Montaje sugerido | Qué conserva el docente fuera de la respuesta automática |
+|---|---|---|
+| Identificación | Código de participante; código de equipo en sesión 5 | Correspondencia con número de lista en registro docente apropiado |
+| Diseño y unidades | Selección de unidad, cantidad numérica y texto breve que explique por qué hojas no equivalen a réplicas | Calidad de la explicación y coherencia con asignación |
+| Pregunta y contraste | Texto breve con comparación, unidad, tiempo, orden y supuesto | Interpretación causal y contrafáctica; no corregir por palabras clave |
+| Ejecución inicial | Estado de ejecución, cifra obtenida y texto de procedencia/incidencia | Ejecución en R, script y evidencia observada; autorreporte no equivale a ejecución comprobada |
+| Juicio sobre IA | Afirmación seleccionada, comprobación propuesta y conclusión acotada | Pertinencia de evidencia, límites y actualización de confianza |
+| Confianza y experiencia previa | Escala o selección con justificación cuando corresponda | Diferenciar autopercepción de competencia observada |
+| Sesión 5: variación de bandejas | Respuesta individual abierta antes del trabajo en equipo | Evidencia de transferencia, sin que el operador responda por todos |
+| Sesión 5: comprobación del error | Predicción individual y explicación posterior del cambio; estado e incidencias | Comparación de versiones y salidas locales, control de archivos y recuperación |
+
+En los 20 minutos iniciales hay cuatro bloques de cinco. Preparar el contexto común en una consigna visible para evitar copiarlo en cada pregunta. Ensayar lectura y escritura en móvil y en equipo: transcribir todas las subpreguntas a pantallas separadas puede consumir el tiempo de razonamiento. Reducir navegación y combinar respuestas relacionadas antes de agregar más reactivos.
+
+En sesión 5 se mantienen seis minutos individuales, nueve de equipo y cinco de cierre. Vevox recoge lo individual y, si conviene, el cierre; el equipo conserva un solo registro local con versiones y salidas. No pedir que las 19 personas vuelvan a copiar el mismo informe técnico en el teléfono.
+
+## Qué debe seguir ocurriendo fuera de Vevox
+
+La ejecución de R, la localización y comparación de archivos, la conservación de versiones, la prueba con error conocido y la revisión del anexo factorial real siguen en el entorno de trabajo. Vevox puede registrar su descripción; no demuestra que ocurrieron.
+
+La [pauta de sesión 5](pauta-revision-sesion-5-borrador.qmd) sigue siendo el instrumento docente para integrar evidencia individual, equipo y entorno. Las respuestas cerradas sirven para localizar dificultades. Ni un total de aciertos, ni una nube de palabras, ni la confianza declarada habilitan automáticamente el ensayo agéntico.
+
+## Prueba necesaria antes de usarlo
+
+1. Crear un borrador separado de 2027 cuando se acuerde el montaje; conservar las sesiones históricas.
+2. Probar dos participantes ficticios desde la vista de participante y comprobar identificación, navegación, tiempos y continuidad si se pierde conexión.
+3. Evitar mostrar respuestas agregadas, soluciones o clasificaciones antes de cerrar la respuesta individual. Los ajustes históricos no deben copiarse suponiendo que ya satisfacen esta condición.
+4. Comprobar exportación real con preguntas cerradas y abiertas y la relación código → criterio → respuesta. Conservar la valoración M/A/P/NE y el juicio docente fuera de un marcador automático.
+5. Probar la vía en papel o archivo local para fallos de acceso. Registrar «no observado» si falta una ejecución, sin transformarlo en respuesta incorrecta.
+6. Aplicar primero una muestra corta, revisar carga de escritura y ajustar el instrumento. No se ha hecho ese pilotaje ni se ha certificado la duración.
+
+Una vez aprobado el formato, el siguiente trabajo concreto sería preparar el banco de preguntas y una plantilla de importación validada contra el archivo oficial, o capturarlas en un borrador de Vevox. Esta exploración no publica ni incorpora la evaluación al libro.

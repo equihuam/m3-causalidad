@@ -1,0 +1,61 @@
+---
+title: "Diagnóstico inicial: aplicación y pauta docente"
+subtitle: "Borrador · Sesión 1 · Interpretación por criterios"
+lang: es
+format:
+  html:
+    toc: true
+    embed-resources: true
+---
+
+## Estado y propósito
+
+Propone y registra: asistente, 14 de diciembre de 2026. Instrumento sin pilotaje de tiempo ni aplicación al grupo. Su función es detectar necesidades para las sesiones 1–5; **no autoriza ni excluye del ensayo agéntico**. La familiaridad declarada con IA web es un dato distinto de la capacidad de revisar sus resultados.
+
+La [consigna](../consignas/diagnostico-inicial-borrador.qmd) conserva cuatro bloques de cinco minutos del plan integrado. Ofrecer tiempo o formato accesible cuando sea necesario y registrar la adaptación; no interpretar una dificultad de lectura, motricidad, idioma o infraestructura como incapacidad para razonar.
+
+## Preparación de la aplicación
+
+Antes de clase, copiar `consignas/` y `materiales/` a una carpeta de entrega sin soluciones. Confirmar que la copia de `materiales/` sea el directorio de trabajo y que funcione `source("scripts/diagnostico.R", encoding = "UTF-8")`. Utiliza sólo R base. No hacer instalaciones dentro de los 20 minutos. Preparar papel y un puesto funcional para una nueva oportunidad de ejecución.
+
+El docente puede ayudar a abrir RStudio y localizar la carpeta antes de iniciar. Durante el ejercicio registrar cualquier ayuda adicional: localizar una ruta no es lo mismo que explicar la unidad experimental. Anunciar cada cambio de bloque y recoger lo escrito al terminar. No mostrar la salida de referencia antes de la predicción.
+
+## Respuestas y criterios de lectura
+
+| Criterio | Respuesta defendible o evidencia | Qué revela una dificultad |
+|---|---|---|
+| D: diseño y unidades | Maceta como unidad de asignación; seis por condición; 24 hojas son submediciones, no 24 asignaciones; CSV agregado por maceta | Confusión entre medición, fila y réplica; requiere trabajo con esquema de asignación |
+| P: pregunta y contraste | Diferencia de longitud media por maceta a cuatro semanas, con menos sin —o el orden inverso explícito— en cm; contraste entre resultados bajo condiciones alternativas; revisar, por ejemplo, interferencia, implementación o medición comparable | Contraste sin unidad, signo o tiempo; confundir comparación observada con causalidad ya establecida |
+| R: ejecución y procedencia | Ejecuta la versión proporcionada, identifica `datos/macetas.csv`, observa 12 filas, seis por condición, medias 9 y 11 cm y diferencia con − sin = 2 cm; distingue datos sintéticos de sistema real | Necesidad de apoyo técnico, lectura del código o interpretación; separar la causa antes de inferir dificultad conceptual |
+| V: verificación y alcance | Revisa asignación y nivel de observación en el protocolo; identifica la generalización no sustentada; propone comprobación pertinente y conclusión limitada | Aceptar IA por autoridad o sustituir identificación/generalización por diferencia o valor p |
+
+La maceta recibe el tratamiento, pero no se exige que el estudiante enumere todos los supuestos causales. La asignación aleatoria apoya la comparación en el caso bajo condiciones; no implica muestreo representativo ni ausencia automática de interferencia. El caso fue construido, por lo que ninguna cifra constituye evidencia empírica sobre una especie real.
+
+Aceptar el orden «sin − con» si es coherente: en esos datos será −2 cm. Una duda bien formulada se conserva como información para enseñar. La confianza puede permanecer igual; no se premia que disminuya.
+
+## Registro sin nota sumativa
+
+Para cada criterio usar uno de los siguientes estados y una evidencia breve:
+
+- **M:** mostrado con la consigna o documentación proporcionada, sin pista sobre el contenido.
+- **A:** mostrado después de una pista adicional; registrar cuál.
+- **P:** respuesta insuficiente o incompatible con el criterio, pese a haber tenido oportunidad de responder.
+- **NE:** no observado por tiempo, ausencia, formato o infraestructura; registrar motivo. No equivale a P.
+
+La ejecución predicha pero no realizada se registra como NE en su componente operativo, aunque la lectura del script pueda ser adecuada. Registrar ayuda logística y conceptual por separado. No sumar letras ni convertirlas a porcentaje de aptitud.
+
+| Número de lista | D y evidencia | P y evidencia | R y evidencia | V y evidencia | Ayuda/incidencia | Apoyo previsto y nueva oportunidad |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+Esta es una plantilla vacía de uso docente. Guardar respuestas nominales y seguimiento en un espacio de acceso apropiado del responsable, sin incorporarlos a materiales estudiantiles o al repositorio compartido por defecto. Los instrumentos no necesitan nombres ni correos; basta número de lista.
+
+## Cómo usarlo para enseñar
+
+1. Leer D y P antes de aumentar la complejidad de los modelos; usar la controversia de germinación y diagramas de asignación.
+2. Si R falla por entorno, preparar ejecución asistida y repetir. Si el script corre pero no se interpreta, trabajar la conexión cifra–pregunta.
+3. Para V, mostrar en clase una auditoría que separe cálculo, supuesto causal y generalización; usar una respuesta preparada evita depender de acceso web.
+4. Revisar patrones del grupo sin exhibir resultados individuales. Ajustar apoyos y parejas con funciones rotatorias, evitando que la persona más experimentada sustituya el razonamiento de las demás.
+5. Conservar la evidencia inicial y contrastarla con la revisión de sesión 5. No sobrescribir el diagnóstico con respuestas corregidas ni interpretar una repetición del mismo caso como prueba de transferencia suficiente.
+
+La [pauta de sesión 5](pauta-revision-sesion-5-borrador.qmd) incorpora una variación conceptual y exige mirar el anexo real antes del ensayo. Los criterios son propuestas pedagógicas, no una escala psicométrica validada ni un diagnóstico personal.

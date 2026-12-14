@@ -11,6 +11,14 @@ Este paquete pertenece al responsable del curso y a los instructores. Reúne ref
 
 El libro completo presenta primero diseño y facilitación, después materiales estudiantiles y al final memoria, desarrollo y organización. Los archivos mantienen sus carpetas por destinatario.
 
+## Planificación del Módulo 3 para 2027
+
+El plan es un borrador didáctico en revisión. El aula asignada y la lista de alumnos están confirmadas.
+
+- [Plan operativo de las nueve sesiones](01-diseno-curso/m3-inecol-2027-plan-operativo-v2.qmd).
+- [Intercambio que dio lugar a la revisión](00-bitacora/intercambio-rediseno-m3-2027.md).
+- [Decisión en la bitácora docente](00-bitacora/bitacora-maestra.qmd#dc-20261212-01).
+
 ## Organización
 
 | Carpeta | Contenido |

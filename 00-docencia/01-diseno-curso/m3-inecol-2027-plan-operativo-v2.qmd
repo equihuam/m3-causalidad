@@ -1,0 +1,184 @@
+---
+title: "Módulo 3 · Diseño experimental y causalidad"
+subtitle: "INECOL 2027 · Guía operativa de las nueve sesiones"
+lang: es
+format:
+  html:
+    toc: true
+    toc-depth: 2
+---
+
+**Borrador didáctico para revisión.** La secuencia, las actividades, los materiales y la evaluación son propuestas de trabajo. La asignación del aula y la lista de alumnos son datos operativos confirmados.
+
+## Alcance del módulo
+
+El curso de Estadística y Diseño Experimental se organiza en módulos, cada uno con un titular distinto. Miguel Equihua es el titular del Módulo 3. Esta guía describe sus nueve sesiones y las tareas de coordinación que requieren para integrarse al curso.
+
+La pregunta que recorre el módulo es **¿qué efecto permite estimar este diseño y cómo lo expresa el modelo lineal?** Se conservan los nombres y las prácticas de los diseños clásicos. En cada caso, el grupo dibuja un grafo dirigido acíclico (DAG), documenta cómo se asignaron los tratamientos, define el contraste de interés y ajusta el modelo en R para estimar el efecto y su incertidumbre. ANOVA, regresión con factores y modelos lineales mixtos se presentan a medida que los diseños los requieren.
+
+Se usarán dos representaciones complementarias. El DAG explicita los supuestos sobre qué variables influyen en la asignación y en la respuesta. El esquema de aleatorización indica a qué unidad se asigna cada tratamiento, qué restricciones tiene el sorteo y qué observaciones comparten unidad. De ahí se justifica qué términos y estructura de dependencia necesita el modelo. La lectura de los DAGs empieza con flechas, orden temporal y una ruta de confusión. Las reglas de ajuste se introducen mediante casos concretos, incluido qué sucede al controlar una variable que el tratamiento pudo cambiar.
+
+## Calendario, grupo y preparación
+
+El primer módulo del curso comienza el **lunes 4 de enero**. El Módulo III se imparte **del 25 al 29 de enero y del 2 al 5 de febrero de 2027**, de **10:00 a 14:00**. Son 36 horas. El lunes 1 de febrero es feriado. El examen escrito está previsto para el viernes 5 de febrero.
+
+El aula asignada y la lista de alumnos están confirmadas. Los datos nominales y de contacto se gestionan en el padrón interno. Usar el número de lista para el seguimiento de asistencia y entregas.
+
+| Cuándo | Responsable propuesto | Qué dejar listo |
+|---|---|---|
+| Antes del 4 de enero | Miguel y coordinación | Preparar el registro de trabajo a partir de la lista confirmada, completar los campos administrativos que falten y acordar el canal para materiales y entregas. |
+| Entre el 4 y el 22 de enero | Miguel y coordinación | Confirmar la política de recursos, duración y ponderación del examen. Consultar qué preparación en R traen los estudiantes y acordar una comprobación breve de instalación o ejecución. |
+| Antes del 25 de enero | Miguel | Preparar datos de trabajo locales, DAGs, esquemas de asignación, scripts iniciales, salidas de referencia y copias accesibles en el aula. Completar las guías de comparaciones y transformaciones, anidamiento y medidas repetidas. Verificar los materiales reutilizados desde una copia limpia. |
+| Al terminar el diagnóstico del 25 de enero | Miguel | Registrar resultados por criterio y decidir si la práctica supervisada con IA se realiza en equipos o mediante una demostración. Para el trabajo por equipos, formar parejas y, si hace falta, un trío. |
+| Antes del 2 de febrero | Miguel | Ensayar la demostración y la comprobación de código desde una copia limpia. Dejar lista una versión de la actividad que se pueda auditar con archivos y salidas preparados. |
+
+## Secuencia de trabajo y entregas
+
+En las primeras ocho sesiones se formula la pregunta causal, se representa la asignación, se define el contraste, se ajusta el modelo y se comprueba una decisión. Las pausas son de **11:30 a 11:40** y **12:45 a 12:55**. Cada sesión cierra con un producto breve. Para la revisión docente, registrar por número de lista la asistencia, la entrega, el criterio que requiere retroalimentación y, cuando corresponda, la comprobación documentada.
+
+El primer día cada persona inicia una cuartilla sobre **una sola pregunta** de su propio proyecto. Describe la intervención o exposición, la respuesta, la unidad que observaría o intervendría y la comparación de interés. Dibuja un primer DAG y señala cómo se asignó o se asignaría el tratamiento. La entrega antes de la segunda sesión y conserva esta versión en la bitácora. Al final se entrega una versión revisada y una reflexión breve sobre qué cambió y qué actividad o evidencia motivó el cambio. Para proyectos observacionales, la revisión incluye qué comparación puede sostenerse, qué causas comunes pueden sesgarla y qué supuestos y datos serían necesarios para darle una interpretación causal.
+
+## Práctica introductoria con IA
+
+Se parte de que la mayoría del grupo carece de formación previa en el uso agéntico de IA. El 26 de enero se modela una consulta breve para cuestionar una decisión estadística. El 2 de febrero se demuestra un flujo supervisado en una copia de trabajo. El 3 de febrero se audita una sola modificación, por ejemplo, la incorporación del identificador de parcela principal al modelo de parcelas divididas. Las tres intervenciones están integradas en las prácticas de estadística.
+
+El protocolo de trabajo consta de cinco pasos. Delimitar la tarea y el resultado esperado. Revisar el plan propuesto. Autorizar una sola modificación en una copia. Inspeccionar el cambio y ejecutar el script desde una sesión limpia de R. Registrar la evidencia y explicar qué se acepta o se corrige. El docente proporciona los datos de práctica y una versión preparada con el cambio y su salida para la auditoría si el acceso en aula limita la ejecución. Se evalúa la justificación estadística y su comprobación.
+
+## Lunes 25 de enero · Diseño completamente al azar y ANOVA de una vía
+
+**Resultado esperado.** Explicar por qué la asignación al azar permite estimar un efecto del tratamiento y cómo una regresión con un factor estima la diferencia de medias.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Presentación del módulo y diagnóstico individual de 20 minutos. En un diseño breve, identificar unidad y réplicas, formular un contraste y ejecutar un script inicial de R. |
+| 10:35–11:30 | Distinguir asignación aleatoria, réplica y submuestra. Dibujar una asignación por sorteo y otra por vigor inicial. En el segundo DAG, seguir la ruta que une tratamiento y respuesta a través del vigor. Conectar el modelo `lm(respuesta ~ tratamiento)` con medias de grupo y prueba F. |
+| 11:40–12:45 | Ajustar un ANOVA de una vía con datos de fertilización disponibles localmente. Estimar una diferencia de medias y su intervalo. Revisar residuos frente a ajustados. |
+| 12:55–13:35 | Intercambiar diagramas y revisar si la unidad del análisis coincide con la asignación. Formular una aplicación a un proyecto propio. |
+| 13:35–14:00 | Entregar el DAG del experimento, la unidad asignada, el contraste y su estimación con intervalo. Iniciar la cuartilla de la pregunta propia y completarla antes de la sesión siguiente. |
+
+**Materiales.** Hoja diagnóstica, script de arranque y adaptación local del caso de fertilización de 2026.
+
+## Martes 26 de enero · Comparaciones múltiples y transformaciones
+
+**Resultado esperado.** Definir una familia de comparaciones y comunicar una estimación en la escala que responda la pregunta.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Definir dos efectos de interés para un diseño completamente al azar con cuatro tratamientos. Distinguir comparaciones contra control y comparaciones de todos los pares. |
+| 10:35–11:30 | Discutir multiplicidad y elegir un ajuste según la familia. Examinar mediante residuos cuándo se justifica una transformación para una respuesta positiva. |
+| 11:40–12:45 | Comparar en R contrastes sin ajuste y con ajuste. Ajustar un modelo con respuesta logarítmica y reexpresar un contraste como razón de medias geométricas. |
+| 12:55–13:35 | Revisar el DAG del caso y decidir si se ajustaría por una variable medida después del tratamiento que podría mediar el efecto. Solicitar una objeción breve a un chat o usar la preparada y justificar la decisión con el DAG. Comprobar en R la interpretación de escala. |
+| 13:35–14:00 | Entregar familia, justificación del ajuste, estimación con intervalo y comprobación en la bitácora. |
+
+**Materiales.** Guía por completar, datos positivos de cuatro tratamientos, script y objeción preparada.
+
+## Miércoles 27 de enero · ANOVA de dos vías e interacciones
+
+**Resultado esperado.** Interpretar una interacción mediante contrastes condicionados a los niveles del segundo factor.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Dibujar dos factores asignados al azar y sus flechas hacia la respuesta en un factorial de luz por fertilización. Anticipar cómo variaría el efecto del fertilizante con la luz. |
+| 10:35–11:30 | Distinguir el DAG de asignación de la fórmula `respuesta ~ luz * fertilizante`. Desarrollar efectos principales, interacción y diferencia de diferencias. Discutir cuándo una media marginal oculta patrones relevantes. |
+| 11:40–12:45 | Ajustar en R el modelo factorial y estimar el efecto del fertilizante en cada condición de luz con intervalos. Construir el gráfico de interacción. |
+| 12:55–13:35 | Contrastar una afirmación extraída del gráfico con la estimación del modelo. Cambiar el nivel de referencia y revisar qué cambia en la interpretación de los coeficientes. |
+| 13:35–14:00 | Entregar gráfico y dos contrastes condicionados. Explicar en qué condición los datos respaldan la afirmación formulada. |
+
+**Materiales.** Taller factorial del libro, datos y script de referencia.
+
+## Jueves 28 de enero · Efectos fijos, aleatorios y modelos mixtos
+
+**Resultado esperado.** Relacionar la elección de efectos fijos y aleatorios con el muestreo, la agrupación y la población sobre la que interesa inferir.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Dibujar un caso de tratamientos sorteados dentro de sitios. Mediante el DAG y el esquema de asignación, distinguir el papel del sitio en el diseño, el posible efecto del sitio sobre la respuesta y la dependencia entre unidades del mismo sitio. |
+| 10:35–11:30 | Comparar preguntas sobre sitios concretos y sobre una población de sitios. Distinguir el efecto que identifica la asignación del alcance de la inferencia, que depende de la selección de sitios y de los supuestos para generalizar. Introducir interceptos por grupo, variación entre grupos y agrupamiento parcial. |
+| 11:40–12:45 | Ajustar un modelo con sitio como factor y un modelo mixto con intercepto aleatorio por sitio. Localizar la estimación del tratamiento, su incertidumbre y la variación entre sitios. |
+| 12:55–13:35 | Revisar qué supuestos permiten cada interpretación. Examinar una salida con poca información entre grupos y reconocer un ajuste singular si aparece. |
+| 13:35–14:00 | Entregar el diagrama y una justificación del modelo elegido, con el alcance de la inferencia. |
+
+**Materiales.** Caso con sitios y unidades agrupadas, script en R y salidas de referencia.
+
+## Viernes 29 de enero · Bloques completos al azar
+
+**Resultado esperado.** Reconocer pseudorreplicación, elegir el error que corresponde a la asignación y comunicar la incertidumbre del efecto.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Dibujar las dos mesas, ocho bandejas y 32 plantas. Identificar bloque, unidad experimental y unidad de observación. Anticipar el efecto de contar 32 réplicas. |
+| 10:35–11:30 | Dibujar la aleatorización dentro de mesas y cómo influye cada mesa en las respuestas. Justificar `lm(media_bandeja ~ mesa + tratamiento)` y reconocer que las plantas de una bandeja comparten la asignación. |
+| 11:40–12:45 | Ejecutar los modelos por planta y por bandeja en R. Comparar diferencia estimada, intervalo del 95 % y grados de libertad residuales. |
+| 12:55–13:35 | Auditar la afirmación de que incluir mesa resuelve la dependencia entre plantas. Intercambiar y reejecutar el código con otro equipo. |
+| 13:35–14:00 | Entregar el resultado defendible. Resolver individualmente qué sucede si cada tratamiento se aplica a una sola mesa y explicar cómo queda confundida la diferencia entre tratamientos con la diferencia entre mesas. |
+
+**Materiales.** Práctica de bandejas ya preparada, datos incluidos en la guía y salida de referencia docente. En el conjunto balanceado ambos modelos estiman +1,5 g y tienen 29 y 5 grados de libertad residuales, respectivamente.
+
+## Martes 2 de febrero · Anidamiento
+
+**Resultado esperado.** Distinguir los niveles de muestreo y asignación y especificar la estructura de dependencia.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Dibujar el DAG y la jerarquía de un caso donde el tratamiento se sortea entre parcelas y la respuesta se mide en subparcelas. Contar unidades por nivel y distinguir anidamiento de cruce. |
+| 10:35–11:30 | Relacionar la jerarquía con el modelo. Discutir cuándo los identificadores de subparcela son locales y cómo representarlos junto con el identificador de parcela. |
+| 11:40–12:45 | Ajustar un modelo en R con la estructura anidada y compararlo con el análisis que trata las submuestras como independientes. Revisar el contraste y su intervalo. |
+| 12:55–13:35 | Demostrar el protocolo supervisado con IA en una copia. Revisar el plan, autorizar un cambio en un identificador anidado, inspeccionarlo y reejecutar el script. Documentar el efecto del cambio sobre el modelo. |
+| 13:35–14:00 | Entregar el diagrama jerárquico, la fórmula justificada y el resultado de la comprobación. |
+
+**Materiales.** Guía por completar, datos con subparcelas numeradas dentro de cada parcela, copia del script y salida de referencia.
+
+## Miércoles 3 de febrero · Parcelas divididas
+
+**Resultado esperado.** Asociar cada factor con su escala de asignación y justificar el modelo para ambos niveles.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Dibujar el DAG para los dos tratamientos y la respuesta. Acompañarlo con el esquema de aleatorización en dos etapas. Ubicar el factor de parcela principal, el de subparcela y sus respectivas unidades asignadas. |
+| 10:35–11:30 | Desarrollar los estratos de error. Explicar por qué el número de subparcelas no aumenta las réplicas del factor aplicado a parcelas principales. |
+| 11:40–12:45 | Ajustar en R el modelo lineal mixto del taller con ambos factores, su interacción y un efecto de parcela principal. Estimar un contraste por factor y reconocer las unidades que sostienen su incertidumbre. |
+| 12:55–13:35 | Si se cumple el criterio del piloto, cada equipo inspecciona y autoriza un cambio acotado, revisa el resultado y reejecuta en limpio. Con la vía preparada, audita el mismo cambio y sus salidas. |
+| 13:35–14:00 | Entregar diagrama, dos contrastes y registro de qué se aceptó o corrigió, con evidencia de la comprobación. |
+
+**Materiales.** Taller de parcelas divididas, copia para ensayo, comprobación de referencia y cambio preparado con su salida.
+
+**Criterio propuesto.** Hacer la ejecución en equipos si al menos 75 % de quienes completen el diagnóstico logra sus tres tareas y se verifica el flujo con acceso gratuito en el aula. Si el grupo todavía requiere práctica con los fundamentos o el acceso falla, el docente usa la demostración o la versión preparada y todos entregan la misma auditoría.
+
+## Jueves 4 de febrero · Medidas repetidas
+
+**Resultado esperado.** Distinguir la unidad de seguimiento de las observaciones a lo largo del tiempo e interpretar un contraste de trayectorias.
+
+| Hora | Contenido y actividad |
+|---|---|
+| 10:00–10:35 | Trazar las mediciones de árboles individuales en el caso Sitka y verificar la unidad de asignación en el material del caso. Dibujar el orden temporal y formular una pregunta sobre el efecto del tratamiento en un tiempo definido o en el crecimiento a lo largo del seguimiento. |
+| 10:35–11:30 | Discutir dependencia temporal, intercepto por individuo e interacción tratamiento × tiempo. Explicar qué representa el modelo y revisar si quedan patrones temporales. |
+| 11:40–12:45 | Ajustar en R un modelo para las mediciones repetidas. Comparar trayectorias y comunicar un contraste en un tiempo definido o una diferencia de pendientes si el modelo la respalda. |
+| 12:55–13:35 | Reconstruir por pares el análisis con el script y la bitácora. Resolver después una variación individual con otra unidad de seguimiento. |
+| 13:35–14:00 | Entregar el contraste y una limitación del modelo. Dejar un esquema de revisión de la pregunta propia para el cierre. |
+
+**Materiales.** Caso Sitka de 2026, datos locales, guía por completar y variación individual.
+
+## Viernes 5 de febrero · Examen y transferencia al proyecto
+
+**Resultado esperado.** Resolver individualmente un caso nuevo y aplicar el razonamiento de diseño a la pregunta de investigación propia.
+
+| Hora propuesta | Contenido y actividad |
+|---|---|
+| 10:00–10:15 | Explicar consignas y recursos permitidos conforme al acuerdo de coordinación. |
+| 10:15–12:15 | Examen escrito individual. Identificar unidades y asignación, dibujar un DAG, formular un contraste causal, justificar el modelo lineal a partir del diseño e interpretar una salida con incertidumbre y alcance. Se propone resolverlo sin IA, sujeto a acuerdo. |
+| 12:15–12:25 | Pausa posterior al examen. |
+| 12:25–13:15 | Volver al escrito inicial. Presentar la pregunta revisada, la comparación que se puede defender y la evidencia o supuesto que falta para responderla. |
+| 13:15–14:00 | Entregar la versión revisada y una reflexión breve sobre el cambio respecto de la primera versión. Cerrar identificando qué decisión del diseño merece la siguiente revisión del proyecto. |
+
+**Materiales.** Caso de examen y salidas impresas, criterios de corrección y escritos iniciales. Confirmar la distribución horaria, la política de recursos y la ponderación del examen con la coordinación.
+
+## Criterios comunes de retroalimentación
+
+| Criterio | Evidencia en las entregas |
+|---|---|
+| Diseño y unidad | Esquema coherente con el mecanismo de asignación o muestreo, la unidad experimental y las submuestras. |
+| Razonamiento causal | El DAG expresa los supuestos relevantes y la entrega justifica qué ajuste procede para el efecto de interés. |
+| Pregunta y contraste | La comparación responde a la pregunta y se expresa en una escala interpretable. |
+| Modelo e incertidumbre | El modelo representa la dependencia pertinente. La magnitud e intervalo sostienen la interpretación enunciada. |
+| Comprobación | La bitácora deja rastrear qué se verificó, cómo se hizo y qué se corrigió. |
+| Transferencia | La revisión de la pregunta propia justifica un cambio concreto mediante evidencia o razonamiento del módulo. |

@@ -19,6 +19,7 @@ book:
         - 00-docencia/01-diseno-curso/diseno-general-curso.qmd
         - 00-docencia/01-diseno-curso/marco-epistemologico-ia-causalidad.qmd
         - 00-docencia/01-diseno-curso/contenido-tematico-y-experiencia-de-aprendizaje.qmd
+        - 00-docencia/01-diseno-curso/m3-inecol-2027-plan-operativo-v2.qmd
         - 00-docencia/01-diseno-curso/arquitectura-actividades-rstudio.qmd
         - 00-docencia/01-diseno-curso/competencia-reproducibilidad-analitica.qmd
         - 00-docencia/01-diseno-curso/evaluacion/rubrica-proyecto-y-reflexion.qmd
@@ -55,6 +56,7 @@ book:
       chapters:
         - 00-docencia/01-diseno-curso/decisiones-y-evolucion-del-curso.qmd
         - 00-docencia/00-bitacora/bitacora-maestra.qmd
+        - 00-docencia/00-bitacora/intercambio-rediseno-m3-2027.md
         - 00-docencia/00-bitacora/revision-editorial-2026-09-11.md
         - 00-docencia/03-desarrollo/README.md
         - 00-docencia/90-antecedentes/index.qmd

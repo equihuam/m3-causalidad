@@ -145,3 +145,31 @@ Incluye 250 minutos distribuidos, 15 % de reproducibilidad y redistribución de 
 # Antecedentes de diseño preservados
 
 Las entradas históricas de agosto y la primera formulación de reproducibilidad se conservan íntegramente en la [versión anterior de esta bitácora](../99-archivo/bitacora-antes-depuracion-2026-09-11.qmd). Sus decisiones no documentadas y sus propuestas se leen con las precisiones de autoría y estado de este registro. Se trasladó su lectura al archivo para evitar que aparezcan como instrucciones vigentes; no se eliminó su contenido.
+
+
+## DC-20261212-01 — 2026-12-12 — Situar el diseño experimental en un marco causal {#dc-20261212-01}
+
+**Decide:** Miguel Equihua, titular del Módulo 3. **Registra:** asistente.
+
+**Fuente:** [Indicaciones del titular y respuesta del asistente](intercambio-rediseno-m3-2027.md).
+
+**Estado de decisión:** adoptada para el alcance y el énfasis del módulo. La distribución de actividades y los detalles de implementación quedan como propuesta de trabajo.
+
+**Decisión:** circunscribir el rediseño al Módulo 3 y enseñar los diseños clásicos, incluido el completamente al azar, los bloques y las parcelas divididas, mediante DAGs y modelos lineales. Introducir el trabajo agéntico con IA como práctica supervisada de apoyo al análisis.
+
+**Motivo expresado:** priorizar el razonamiento causal y los fundamentos del modelo lineal en el diseño experimental. El titular espera que el grupo tenga poca preparación formal en el uso agéntico de IA.
+
+**Implementación:** las nueve sesiones del [plan operativo de 2027](../01-diseno-curso/m3-inecol-2027-plan-operativo-v2.qmd) vinculan DAG, asignación, contraste, modelo e incertidumbre. Se conserva la [primera versión](../99-archivo/m3-inecol-2027-plan-operativo-v1.qmd) como referencia del cambio.
+
+**Pendientes:** ajustar las guías para cada práctica y confirmar con coordinación las condiciones del examen. La demostración, la ejecución por equipos y el criterio de acceso al piloto son propuestas del asistente sujetas a la preparación del grupo y los recursos disponibles.
+
+
+## DC-20261212-02 — 2026-12-12 — Precisar el estado del plan didáctico {#dc-20261212-02}
+
+**Aclara:** Miguel Equihua, titular del Módulo 3. **Registra:** asistente.
+
+**Fuente:** [Aclaración del titular sobre el estado de la propuesta](intercambio-rediseno-m3-2027.md#aclaracion-estado-propuesta).
+
+**Estado del plan:** la propuesta didáctica de [la entrada anterior](#dc-20261212-01), incluida la secuencia de las sesiones y los detalles de implementación, sigue en revisión. El aula asignada y la lista de alumnos son datos operativos confirmados por el titular.
+
+**Implementación:** se explicita esta distinción en el [plan de trabajo](../01-diseno-curso/m3-inecol-2027-plan-operativo-v2.qmd) y en el índice docente.

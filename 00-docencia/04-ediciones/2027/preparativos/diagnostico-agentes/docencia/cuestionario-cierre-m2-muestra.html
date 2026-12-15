@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnóstico de cierre de M2 · Muestra</title>
+<style>
+  :root { color-scheme: light; font-family: system-ui, sans-serif; color: #19352e; background: #eff4ee; }
+  * { box-sizing: border-box; }
+  main { width: min(100% - 2rem, 45rem); margin: 2.25rem auto; }
+  header { margin-bottom: 1.3rem; }
+  h1 { margin: .25rem 0 .5rem; font-size: clamp(1.7rem, 5vw, 2.5rem); line-height: 1.1; }
+  h2 { margin: .2rem 0 .8rem; }
+  p { line-height: 1.55; }
+  #avance { color: #325f50; font-weight: 650; margin-bottom: .4rem; }
+  progress { width: 100%; height: .6rem; display: block; accent-color: #246753; }
+  form, #fin { padding: clamp(1.15rem, 4vw, 2rem); background: white; border: 1px solid #ccdbd1; border-radius: .75rem; }
+  label, legend { font-weight: 650; }
+  label { display: block; margin-top: .9rem; }
+  select, textarea { width: 100%; margin-top: .35rem; padding: .6rem; border: 1px solid #718b7b; border-radius: .35rem; font: inherit; color: inherit; background: white; }
+  textarea { min-height: 6rem; resize: vertical; }
+  fieldset { border: 1px solid #ccdbd1; border-radius: .35rem; padding: .4rem .85rem .85rem; }
+  fieldset label { font-weight: normal; }
+  pre, blockquote { background: #f0f5f1; padding: .85rem; border-left: .25rem solid #568674; margin: .85rem 0; }
+  pre { overflow-x: auto; }
+  .acciones { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+  button { font: inherit; font-weight: 650; background: #21634e; color: white; border: 1px solid #21634e; border-radius: .35rem; padding: .55rem .85rem; cursor: pointer; }
+  button.secundario { background: white; color: #20533f; }
+  button:focus-visible, select:focus-visible, textarea:focus-visible, h2:focus-visible, input:focus-visible { outline: 3px solid #257956; outline-offset: 3px; }
+  #aviso { color: #835025; margin-bottom: .3rem; }
+  #error { color: #8d2626; }
+  [hidden] { display: none !important; }
+  footer { margin-top: .7rem; }
+  @media (max-width: 520px) { main { margin-top: 1.2rem; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p id="avance"></p>
+    <progress id="progreso" aria-label="Respuestas confirmadas" max="10" value="0"></progress>
+    <h1>Diagnóstico de cierre de M2</h1>
+    <p>Muestra para probar el formulario con respuestas ficticias. El borrador se guarda en este navegador cuando está disponible. Al final puedes descargar un JSON con las respuestas y las marcas de apertura y confirmación.</p>
+    <p id="aviso" role="status" hidden></p>
+  </header>
+  <noscript>Activa JavaScript en tu navegador para usar esta muestra.</noscript>
+  <form id="formulario">
+    <h2 id="titulo" tabindex="-1"></h2>
+    <div id="pregunta"></div>
+    <div id="campos"></div>
+    <p id="error" role="alert" hidden></p>
+    <div class="acciones">
+      <button id="confirmar" type="submit">Confirmar y continuar</button>
+      <button id="anterior" type="button" class="secundario">Volver</button>
+    </div>
+  </form>
+  <section id="fin" hidden>
+    <h2 id="titulo-fin" tabindex="-1">Entrega de muestra lista</h2>
+    <p>Descarga el JSON para revisar las diez respuestas y sus marcas de tiempo. Esta muestra guarda y exporta en el dispositivo.</p>
+    <div class="acciones">
+      <button id="descargar" type="button">Descargar JSON</button>
+      <button id="revisar" type="button" class="secundario">Revisar respuestas</button>
+    </div>
+  </section>
+  <footer><button id="reiniciar" type="button" class="secundario">Borrar borrador y empezar de nuevo</button></footer>
+</main>
+<script>
+'use strict';
+
+const contextoIA = '<p>En chat web tú pides una respuesta y decides cómo usarla. En el trabajo agéntico delegas varios pasos y la herramienta puede usar archivos, herramientas o código. Puedes indicar que aún no has usado una modalidad o que no sabes si una experiencia cuenta.</p>';
+const caso = '<p>En este caso simulado se asignaron al azar 12 macetas, seis a fertilizante y seis a control. Cada maceta recibió el tratamiento por separado. A las cuatro semanas se midieron dos hojas de cada maceta y se registró su longitud media en centímetros. Hay una fila por maceta y se observaron las 12.</p>';
+const escenario = '<p>En otro estudio se dio fertilizante a las seis macetas que ya crecían más rápido antes de la aplicación. Las demás quedaron como control. A las cuatro semanas se ajustó el mismo modelo y se obtuvo el mismo coeficiente.</p>';
+const codigoR = [
+  'datos <- data.frame(',
+  '  maceta = sprintf("M%02d", 1:12),',
+  '  fertilizante = rep(0:1, each = 6),',
+  '  longitud_cm = c(8, 9, 10, 9, 10, 8, 10, 11, 12, 11, 12, 10)',
+  ')',
+  'modelo <- lm(longitud_cm ~ fertilizante, data = datos)',
+  'coef(modelo)'
+].join('\n');
+
+const preguntas = [
+  { id: 'A', titulo: 'Uso de chat web', consigna: contextoIA + '<p>En el último mes, ¿con qué frecuencia lo usaste para estudiar, analizar datos o trabajar en tu investigación?</p>', opciones: ['Nunca', 'Alguna vez', 'Con frecuencia'], detalle: 'Si lo usaste, describe una tarea y cómo valoraste la respuesta. Indica si no la comprobaste.' },
+  { id: 'B', titulo: 'Confianza con el chat', consigna: '<p>¿Qué tan capaz te sientes de decidir si la respuesta del chat es correcta y útil?</p>', opciones: ['Necesito guía', 'Puedo revisar con una pauta', 'Puedo justificar mi evaluación de forma autónoma'], detalle: '¿En qué situación te cuesta más decidir?' },
+  { id: 'C', titulo: 'Experiencia con agentes', consigna: '<p>¿Qué opción describe mejor tu experiencia?</p>', opciones: ['No los conozco', 'He visto ejemplos', 'He seguido una práctica guiada', 'He delegado y revisado una tarea real', 'No sé si mi experiencia cuenta'], detalle: 'Si seguiste una práctica o delegaste una tarea, describe qué hizo la herramienta y qué verificaste tú.' },
+  { id: 'D', titulo: 'Prioridades de aprendizaje', consigna: '<p>¿Qué te ayudaría más ahora? Elige hasta dos opciones o escribe otra prioridad.</p>', prioridades: ['Valorar respuestas del chat', 'Formular y revisar prompts', 'Diseñar una tarea para un agente', 'Supervisar y comprobar lo que un agente ejecuta'], detalle: 'Otra prioridad' },
+  { id: '1', titulo: 'Unidades y mediciones', consigna: caso, detalle: '¿Qué unidad recibió el tratamiento? ¿Cuántas unidades hay por grupo? ¿Cómo usarías las 24 mediciones sin contarlas como 24 asignaciones independientes?', textoObligatorio: true },
+  { id: '2', titulo: 'Predicción antes de ejecutar', consigna: caso + '<p>Confirma tu predicción para abrir el código del ejercicio.</p>', detalle: '¿Qué comparación esperas que represente el coeficiente de fertilizante con control = 0 y fertilizante = 1? Indica sus unidades.', textoObligatorio: true },
+  { id: '3', titulo: 'Resultado e interpretación', consigna: '<p>Ejecuta el código en tu instalación de R o usa la simulación local para recorrer esta muestra. Si no lograste ejecutarlo, puedes calcular la diferencia a partir de los datos y explicar qué ocurrió.</p>', codigo: true, opciones: ['Ejecuté en R', 'Usé la simulación de la muestra', 'Hice el cálculo manual', 'Tuve un fallo o no ejecuté'], detalle: 'Escribe el coeficiente e interprétalo. Indica qué se midió, en qué momento, en qué unidades y en qué dirección se compararon los grupos. Si hubo una incidencia, regístrala aquí.', textoObligatorio: true },
+  { id: '4', titulo: 'Dos diseños, el mismo coeficiente', consigna: escenario, detalle: '¿Qué informa el coeficiente en ambos estudios? ¿En cuál diseño hay mejores razones para interpretarlo como efecto del fertilizante? Explica qué cambia al elegir las macetas según su crecimiento previo.', textoObligatorio: true },
+  { id: '5', titulo: 'La misma maceta', consigna: caso, detalle: '¿Qué dos resultados querrías comparar en la misma maceta a las cuatro semanas? ¿Cuál observaste?', textoObligatorio: true },
+  { id: '6', titulo: 'Verifica una conclusión', consigna: '<p>Una respuesta de IA preparada para el ejercicio afirma:</p><blockquote>«El coeficiente es de 2 cm. Eso demuestra que fertilizar hace crecer más a las plantas y podemos recomendarlo para toda la especie».</blockquote>', detalle: '¿Qué revisarías en el protocolo? Reformula la conclusión, menciona lo que falta saber e indica qué parte te causa más duda.', textoObligatorio: true }
+];
+
+const claveBorrador = 'm3-diagnostico-cierre-m2-muestra-v1';
+const ahora = () => new Date().toISOString();
+const porId = (id) => document.getElementById(id);
+const formulario = porId('formulario');
+const campos = porId('campos');
+let guardadoDisponible = true;
+let estado = cargar();
+
+function nuevoEstado() {
+  return { indice: 0, respuestas: {}, marcas: {}, borradores: {} };
+}
+
+function cargar() {
+  try {
+    const previo = JSON.parse(localStorage.getItem(claveBorrador));
+    if (previo && Number.isInteger(previo.indice) && previo.indice >= 0 &&
+        previo.indice <= preguntas.length && previo.respuestas && previo.marcas && previo.borradores) {
+      return previo;
+    }
+  } catch {
+    guardadoDisponible = false;
+  }
+  return nuevoEstado();
+}
+
+function guardar() {
+  try {
+    localStorage.setItem(claveBorrador, JSON.stringify(estado));
+  } catch {
+    guardadoDisponible = false;
+  }
+  if (!guardadoDisponible) {
+    const aviso = porId('aviso');
+    aviso.textContent = 'El navegador no permite guardar el borrador. Mantén esta página abierta hasta descargar la muestra.';
+    aviso.hidden = false;
+  }
+}
+
+function crear(etiqueta, texto) {
+  const elemento = document.createElement(etiqueta);
+  if (texto) elemento.textContent = texto;
+  return elemento;
+}
+
+function mostrarCodigo() {
+  const pre = crear('pre');
+  pre.append(crear('code', codigoR));
+  const simular = crear('button', 'Simular salida con estos datos');
+  simular.type = 'button';
+  simular.className = 'secundario';
+  const salida = crear('pre');
+  salida.hidden = true;
+  salida.setAttribute('aria-live', 'polite');
+  simular.addEventListener('click', () => {
+    const media = (valores) => valores.reduce((total, valor) => total + valor, 0) / valores.length;
+    const control = media([8, 9, 10, 9, 10, 8]);
+    const tratamiento = media([10, 11, 12, 11, 12, 10]);
+    salida.textContent = 'Simulación local\n(Intercept)  fertilizante\n          ' + control + '             ' + (tratamiento - control);
+    salida.hidden = false;
+  });
+  porId('pregunta').append(pre, simular, salida);
+}
+
+function mostrarCampos(pregunta, respuesta) {
+  campos.replaceChildren();
+  if (pregunta.opciones) {
+    const etiqueta = crear('label', 'Elige una opción');
+    etiqueta.htmlFor = 'opcion';
+    const lista = crear('select');
+    lista.id = 'opcion';
+    lista.required = true;
+    lista.add(new Option('Selecciona', ''));
+    for (const opcion of pregunta.opciones) lista.add(new Option(opcion, opcion));
+    lista.value = respuesta.opcion ?? '';
+    campos.append(etiqueta, lista);
+  }
+  if (pregunta.prioridades) {
+    const grupo = crear('fieldset');
+    grupo.append(crear('legend', 'Prioridades'));
+    for (const opcion of pregunta.prioridades) {
+      const etiqueta = crear('label');
+      const cuadro = crear('input');
+      cuadro.type = 'checkbox';
+      cuadro.value = opcion;
+      cuadro.name = 'prioridad';
+      cuadro.checked = respuesta.prioridades?.includes(opcion) ?? false;
+      etiqueta.append(cuadro, ' ' + opcion);
+      grupo.append(etiqueta);
+    }
+    campos.append(grupo);
+  }
+  const etiqueta = crear('label', pregunta.detalle);
+  etiqueta.htmlFor = 'detalle';
+  const detalle = crear('textarea');
+  detalle.id = 'detalle';
+  detalle.maxLength = 4000;
+  detalle.required = Boolean(pregunta.textoObligatorio);
+  detalle.value = respuesta.detalle ?? '';
+  campos.append(etiqueta, detalle);
+}
+
+function leerCampos(pregunta) {
+  const respuesta = { detalle: porId('detalle').value.trim() };
+  if (pregunta.opciones) respuesta.opcion = porId('opcion').value;
+  if (pregunta.prioridades) {
+    respuesta.prioridades = Array.from(campos.querySelectorAll('input:checked'), (campo) => campo.value);
+  }
+  return respuesta;
+}
+
+function mostrar() {
+  const terminada = estado.indice === preguntas.length;
+  formulario.hidden = terminada;
+  porId('fin').hidden = !terminada;
+  const confirmadas = Object.keys(estado.respuestas).length;
+  porId('progreso').value = confirmadas;
+  porId('avance').textContent = confirmadas + ' de ' + preguntas.length + ' respuestas confirmadas';
+  if (terminada) {
+    porId('titulo-fin').focus();
+    guardar();
+    return;
+  }
+
+  const pregunta = preguntas[estado.indice];
+  estado.marcas[pregunta.id] ??= { primera_apertura_utc: ahora(), revisiones: [] };
+  const revisando = Boolean(estado.respuestas[pregunta.id]);
+  porId('titulo').textContent = pregunta.id + '. ' + pregunta.titulo;
+  porId('pregunta').innerHTML = pregunta.consigna;
+  if (pregunta.codigo) mostrarCodigo();
+  mostrarCampos(pregunta, estado.borradores[pregunta.id] ?? estado.respuestas[pregunta.id] ?? {});
+  porId('error').hidden = true;
+  porId('anterior').disabled = estado.indice === 0;
+  porId('confirmar').textContent = revisando ? 'Confirmar revisión y continuar' : 'Confirmar y continuar';
+  porId('titulo').focus();
+  guardar();
+}
+
+formulario.addEventListener('input', () => {
+  const pregunta = preguntas[estado.indice];
+  estado.borradores[pregunta.id] = leerCampos(pregunta);
+  guardar();
+});
+
+formulario.addEventListener('submit', (evento) => {
+  evento.preventDefault();
+  const pregunta = preguntas[estado.indice];
+  const respuesta = leerCampos(pregunta);
+  const error = porId('error');
+  if (pregunta.prioridades && (respuesta.prioridades.length > 2 ||
+      (!respuesta.prioridades.length && !respuesta.detalle))) {
+    error.textContent = 'Elige una o dos opciones, o escribe otra prioridad.';
+    error.hidden = false;
+    return;
+  }
+  if (pregunta.textoObligatorio && !respuesta.detalle) {
+    error.textContent = 'Escribe una respuesta. Si tienes una duda, puedes registrarla aquí.';
+    error.hidden = false;
+    porId('detalle').focus();
+    return;
+  }
+
+  const marca = estado.marcas[pregunta.id];
+  const anterior = estado.respuestas[pregunta.id];
+  if (!anterior) {
+    marca.primera_confirmacion_utc = ahora();
+    marca.primera_respuesta = respuesta;
+  } else if (JSON.stringify(anterior) !== JSON.stringify(respuesta)) {
+    marca.revisiones.push({ confirmada_utc: ahora(), respuesta });
+  }
+  estado.respuestas[pregunta.id] = respuesta;
+  delete estado.borradores[pregunta.id];
+  estado.indice += 1;
+  mostrar();
+});
+
+porId('anterior').addEventListener('click', () => {
+  if (estado.indice === 0) return;
+  estado.indice -= 1;
+  mostrar();
+});
+
+porId('revisar').addEventListener('click', () => {
+  estado.indice = 0;
+  mostrar();
+});
+
+porId('descargar').addEventListener('click', () => {
+  const entrega = {
+    instrumento: 'diagnostico-cierre-m2-muestra-v1',
+    exportada_utc: ahora(),
+    origen_marcas: 'reloj_del_dispositivo',
+    preguntas: preguntas.map(({ id, titulo }) => ({
+      id, titulo, respuesta: estado.respuestas[id], ...estado.marcas[id]
+    }))
+  };
+  const enlace = crear('a');
+  const url = URL.createObjectURL(new Blob([JSON.stringify(entrega, null, 2)], { type: 'application/json' }));
+  enlace.href = url;
+  enlace.download = 'diagnostico-cierre-m2-muestra.json';
+  document.body.append(enlace);
+  enlace.click();
+  enlace.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+
+porId('reiniciar').addEventListener('click', () => {
+  if (!window.confirm('¿Quieres borrar todas las respuestas y marcas de tiempo de esta muestra?')) return;
+  estado = nuevoEstado();
+  mostrar();
+});
+
+mostrar();
+</script>
+</body>
+</html>

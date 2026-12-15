@@ -11,6 +11,16 @@ format:
 
 **Propuesta para la edición 2027.** Aplicación individual al cierre de M2, en aula o de forma autónoma en el entorno habitual de cada estudiante. Duración orientativa de 25 minutos, incluidos 5 minutos de autorreporte, fuera del examen, sin calificación y con la consigna de responder sin consultar IA. M3 usaría las respuestas para preparar su primera sesión. Este borrador reúne las consignas y la pauta para la reunión docente.
 
+## Qué entendemos por modelo
+
+**Propuesta conceptual de Miguel Equihua para la discusión con Oscar y Octavio.** Un modelo es una representación cognitiva, construida por seres humanos, de algún aspecto de la realidad. Elaborar, contrastar y revisar esas representaciones constituye el núcleo del trabajo científico. Pueden expresarse en una explicación verbal, un diagrama, una ecuación o una simulación. La pregunta científica orienta qué se representa, qué se simplifica y en qué condiciones cabe usar el modelo.
+
+De un modelo surgen mecanismos causales propuestos, contrastes que permiten examinarlos, predicciones y, cuando se representa explícitamente la incertidumbre, probabilidades. Varios mecanismos pueden ser compatibles con el mismo patrón de datos. El diseño y la evidencia permiten discernir qué explicaciones quedan mejor apoyadas y qué preguntas siguen abiertas.
+
+La **reproducibilidad** y la **capacidad de pronosticar** son dos criterios centrales. La primera permite reconstruir, con los mismos datos y procedimientos, el camino que llevó a un resultado. La segunda permite confrontar un modelo con observaciones nuevas, en condiciones declaradas. En el caso de las macetas, cualquiera puede reconstruir el coeficiente de 2 cm con los datos simulados. Evaluar si un modelo predice el crecimiento de macetas nuevas exige formular la predicción y contrastarla con nuevas observaciones. Para sostener una explicación causal también importa cómo se obtuvo la evidencia.
+
+Esta concepción conecta las tres conversaciones. La regresión de M2 ofrece una representación estadística de un patrón. En M3, el diseño y los supuestos permiten discutir si la comparación informa sobre un efecto causal. Las rutas de modelación que Octavio considera para M4 amplían la pregunta hacia qué queremos entender, pronosticar o intervenir. Al trabajar con IA, el estudiante conserva la responsabilidad de formular y defender esa representación, y de comprobar lo que se produjo o se ejecutó en su nombre.
+
 ## Decisión que orienta el diagnóstico
 
 Miguel Equihua retomó el propósito original el 15 de diciembre de 2026. El diagnóstico debe orientar cómo formalizar el uso de IA web y si conviene ensayar el trabajo agéntico, cuándo y con qué apoyos, al servicio de los contenidos de M3 y M4. En la planeación original de M3 se propusieron un diagnóstico inicial y una revisión en sesión 5. Las macetas y las hojas aportaron un caso breve para observar el criterio estadístico necesario para supervisar una respuesta o un análisis delegado. La propuesta de aplicar el diagnóstico al cierre de M2 y conectarlo con regresión permite conservar ese caso como insumo para decidir.
@@ -128,14 +138,6 @@ El tiempo transcurrido puede incluir pausas, un cambio de ventana o un fallo de 
 - **Octavio, M4.** Discutir si «Rutas de modelación en ciencia» puede organizar el módulo y dar a los procedimientos no paramétricos un lugar dentro de ese marco. El ejemplo siguiente permite discutir el alcance de la propuesta antes de elegir contenidos y técnicas.
 
 ## M4 como rutas de modelación en ciencia
-
-### Qué entendemos por modelo
-
-**Propuesta conceptual de Miguel Equihua para la discusión con Oscar y Octavio.** Un modelo es una representación cognitiva, construida por seres humanos, de algún aspecto de la realidad. Elaborar, contrastar y revisar esas representaciones constituye el núcleo del trabajo científico. Pueden expresarse en una explicación verbal, un diagrama, una ecuación o una simulación. La pregunta científica orienta qué se representa, qué se simplifica y en qué condiciones cabe usar el modelo.
-
-De un modelo surgen mecanismos causales propuestos, contrastes que permiten examinarlos, predicciones y, cuando se representa explícitamente la incertidumbre, probabilidades. Varios mecanismos pueden ser compatibles con el mismo patrón de datos. El diseño y la evidencia permiten discernir qué explicaciones quedan mejor apoyadas y qué preguntas siguen abiertas.
-
-La **reproducibilidad** y la **capacidad de pronosticar** son dos criterios centrales. La primera permite reconstruir, con los mismos datos y procedimientos, el camino que llevó a un resultado. La segunda permite confrontar un modelo con observaciones nuevas, en condiciones declaradas. En el caso de las macetas, cualquiera puede reconstruir el coeficiente de 2 cm con los datos simulados. Evaluar si un modelo predice el crecimiento de macetas nuevas exige formular la predicción y contrastarla con nuevas observaciones. Para sostener una explicación causal también importa cómo se obtuvo la evidencia.
 
 ### Tres rutas según la incógnita
 

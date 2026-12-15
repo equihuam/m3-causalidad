@@ -1,0 +1,156 @@
+---
+title: "Del coeficiente de regresión a la pregunta causal"
+subtitle: "Borrador de cuestionario para discutir con Oscar Briones y Octavio"
+lang: es
+format:
+  html:
+    toc: true
+    embed-resources: true
+    number-sections: false
+---
+
+**Propuesta para la edición 2027.** Aplicación individual al cierre de M2, en aula o de forma autónoma en el entorno habitual de cada estudiante. Duración orientativa de 25 minutos, incluidos 5 minutos de autorreporte, fuera del examen, sin calificación y con la consigna de responder sin consultar IA. M3 usaría las respuestas para preparar su primera sesión. Este borrador reúne las consignas y la pauta para la reunión docente.
+
+## Decisión que orienta el diagnóstico
+
+Miguel Equihua retomó el propósito original el 15 de diciembre de 2026. El diagnóstico debe orientar cómo formalizar el uso de IA web y si conviene ensayar el trabajo agéntico, cuándo y con qué apoyos, al servicio de los contenidos de M3 y M4. En la planeación original de M3 se propusieron un diagnóstico inicial y una revisión en sesión 5. Las macetas y las hojas aportaron un caso breve para observar el criterio estadístico necesario para supervisar una respuesta o un análisis delegado. La propuesta de aplicar el diagnóstico al cierre de M2 y conectarlo con regresión permite conservar ese caso como insumo para decidir.
+
+**Ajuste propuesto para discusión.** Obtener primero una respuesta propia breve. Después, entregar la misma respuesta de IA preparada a todo el grupo y pedir que cada estudiante documente una comprobación, una corrección y qué tarea estaría dispuesto a delegar. Si se quiere observar el uso real de IA web, agregar una consulta breve y pedir un registro del intercambio y de lo comprobado. La revisión de una respuesta preparada muestra criterio de auditoría en condiciones comunes. La consulta adicional aporta evidencia sobre cómo formula y verifica una petición en web. La consigna de trabajar sin consultar IA se aplica al caso de las macetas. Si se incluye la consulta adicional, se abre al terminar ese caso.
+
+Para decidir sobre una práctica agéntica, la [pauta prevista para la sesión 5](pauta-revision-sesion-5-borrador.qmd) añade evidencia de ejecución y revisión del análisis. En M3 puede retomarse con el anexo de diseño experimental. En M4 queda por acordar con Octavio qué tarea de modelación se prestaría a comparar rutas, explicitar supuestos o comprobar un pronóstico. En ambos casos, la evidencia determina el apoyo y el grado de delegación que conviene ensayar.
+
+### Del criterio del libro al trabajo agéntico
+
+Miguel Equihua señala que la reflexión inicial del libro partía del contacto principalmente por chat web. El [inicio del libro](../../../../../../index.qmd) sitúa la IA al servicio de la exploración y la crítica, y deja la comprobación y la justificación bajo la responsabilidad de quien investiga. El [marco epistemológico](../../../../../01-diseno-curso/marco-epistemologico-ia-causalidad.qmd) usa la navegación de posibilidades lingüísticas como una metáfora didáctica para distinguir una respuesta plausible de una afirmación anclada en evidencia. Distingue un dato inventado, una hipótesis aún sin contrastar y una inferencia injustificada a partir de datos correctos. La [auditoría estudiantil](../../../../../../01-estudiantes/02-actividades/auditoria-epistemologica-ia.qmd) traduce esa distinción en una práctica de comprobación y revisión del juicio.
+
+La propuesta es extender ese criterio a las acciones que se delegan. **En el chat se examina la afirmación. En el trabajo agéntico se examinan también la tarea, las decisiones y las acciones que produjeron el resultado.** Una salida de R puede ser auténtica y reproducible aunque el agente haya usado la unidad equivocada, modificado un supuesto o ejecutado una comparación distinta de la acordada. La bitácora puede enlazar el plan revisado, el cambio observado, la prueba realizada y la decisión humana de aceptar, corregir o revertir. El modelo de lenguaje participa en el flujo de trabajo y el modelo científico sigue siendo la representación que el estudiante formula y defiende.
+
+El [plan operativo de M3](../../../../../01-diseno-curso/m3-inecol-2027-plan-operativo-v2.qmd) ya contempla, como borrador, una consulta, una demostración supervisada y la auditoría de una sola modificación. La decisión abierta es cuánto acompañamiento y cuánta operación directa conviene introducir. La formación común puede mostrar cómo se verifica una acción delegada con un expediente preparado. El grupo que ya justifica verificaciones en chat puede además diseñar el encargo, autorizar un cambio acotado en una copia y comprobarlo desde una sesión limpia. En M4, para discusión con Octavio, el mismo criterio se puede aplicar a la comparación de modelos o al examen de un pronóstico con datos reservados para ese fin.
+
+## Cuestionario para estudiantes
+
+### Tu experiencia con IA · 5 minutos
+
+Por **chat web** entendemos una conversación en la que tú pides una respuesta y decides cómo usarla. Aquí hablamos de **trabajo agéntico** cuando delegas una tarea de varios pasos y la herramienta puede usar herramientas, archivos o código para ejecutarla, bajo las instrucciones y la supervisión que tú definas. Un mismo producto puede ofrecer ambas modalidades. Puedes decir que aún no has usado alguna o que no sabes si una experiencia cuenta. Evita incluir información personal o de una investigación en curso.
+
+**A. Uso de chat web.** En el último mes, ¿lo usaste nunca, alguna vez o con frecuencia para estudiar, analizar datos o trabajar en tu investigación? Si lo usaste, menciona una tarea concreta y cómo valoraste la respuesta. Si no la comprobaste, indícalo.
+
+**B. Confianza con el chat.** ¿Qué tan capaz te sientes de decidir si la respuesta del chat es correcta y útil para tu tarea? Marca «necesito guía», «puedo revisar con una pauta» o «puedo justificar mi evaluación de forma autónoma». ¿En qué situación te cuesta más decidir?
+
+**C. Experiencia con agentes.** ¿Cuál describe mejor tu experiencia? «No los conozco», «he visto ejemplos», «he seguido una práctica guiada» o «he delegado y revisado una tarea real». Si has hecho una práctica o delegado una tarea real, describe qué dejaste hacer a la herramienta y qué verificaste tú.
+
+**D. Prioridad de aprendizaje.** ¿Qué te ayudaría más ahora? Puedes elegir hasta dos opciones: valorar respuestas del chat, formular y revisar prompts, diseñar una tarea para un agente, o supervisar y comprobar lo que un agente ejecuta. Si tienes otra prioridad, escríbela.
+
+### 1. Lee el diseño · 4 minutos
+
+En este caso simulado se asignaron **al azar** 12 macetas, seis a fertilizante y seis a control. El tratamiento se aplicó por separado a cada maceta. A las cuatro semanas se midieron dos hojas por maceta y se registró la longitud media de esas hojas en centímetros. Hay una fila de datos por maceta y se observaron las 12.
+
+**1. Unidades.** ¿Qué unidad recibió el tratamiento? ¿Cuántas unidades hay por grupo? Explica cómo usarías las 24 mediciones de hojas sin contarlas como 24 asignaciones independientes.
+
+### 2. Interpreta el modelo · 6 minutos
+
+**2. Predicción.** Antes de ejecutar el código, escribe qué comparación esperas que represente el coeficiente de `fertilizante` cuando el control se codifica como 0 y el tratamiento como 1. Indica en qué unidades se expresa.
+
+Ejecuta este código en R con los datos del ejercicio.
+
+```r
+datos <- data.frame(
+  maceta = sprintf("M%02d", 1:12),
+  fertilizante = rep(0:1, each = 6),
+  longitud_cm = c(8, 9, 10, 9, 10, 8, 10, 11, 12, 11, 12, 10)
+)
+
+modelo <- lm(longitud_cm ~ fertilizante, data = datos)
+coef(modelo)
+```
+
+**3. Resultado.** Escribe el coeficiente de `fertilizante` e interprétalo en una oración que incluya qué se midió, a qué tiempo, en qué unidades y en qué dirección se compararon los grupos. Si R no funcionó, conserva tu predicción e indica qué ocurrió. Puedes obtener la diferencia a partir de los datos que ves en el código e indicar cómo la calculaste.
+
+### 3. Cambia la asignación · 6 minutos
+
+Imagina ahora que, en otro estudio, el encargado dio fertilizante a las seis macetas que **ya crecían más rápido antes de la aplicación**. Las demás quedaron como control. A las cuatro semanas se ajustó el mismo modelo y se obtuvo el mismo coeficiente.
+
+**4. Dos diseños, el mismo coeficiente.** ¿Qué informa el coeficiente en ambos estudios? ¿En cuál diseño hay mejores razones para interpretar la diferencia como efecto del fertilizante? Explica qué cambia al elegir las macetas por su crecimiento previo.
+
+**5. La misma maceta.** Para saber cuánto cambió una maceta por el fertilizante, ¿qué dos resultados querrías comparar en esa misma maceta a las cuatro semanas? ¿Cuál de ellos pudiste observar?
+
+### 4. Revisa una conclusión · 4 minutos
+
+Una respuesta generada para este ejercicio afirma:
+
+> «El coeficiente es de 2 cm. Eso demuestra que fertilizar hace crecer más a las plantas y podemos recomendarlo para toda la especie».
+
+**6. Verificación.** ¿Qué revisarías en el protocolo para valorar esa afirmación? Escríbele una versión más precisa que distinga el resultado observado de lo que todavía falta saber. Indica qué parte de tu respuesta te causa más duda.
+
+## Pauta para la discusión docente
+
+| Qué observar | Evidencia suficiente para el diagnóstico | Cómo retomarlo en M3 |
+|---|---|---|
+| Unidades y mediciones · 1 | La maceta recibe el tratamiento, con seis macetas por grupo. Las hojas son mediciones dentro de la maceta. | Dibujar el nivel de asignación y el de medición. Preguntar qué pasaría si se fertilizara por bandeja. |
+| Interpretación del modelo · 2 y 3 | El intercepto es la media del control (9 cm). El coeficiente de fertilizante es la media tratada (11 cm) menos la media del control (9 cm), es decir, 2 cm en la longitud media por maceta a las cuatro semanas. El intercepto sirve de referencia docente y no se exige en la respuesta. | Recuperar que con grupos codificados 0/1 la regresión expresa la diferencia de medias. Registrar la ejecución de R y la interpretación por separado. |
+| Diseño y comparación causal · 4 y 5 | Los 2 cm describen la diferencia observada en ambos casos. En el primer diseño, el azar apoya la comparación causal si el tratamiento se implementó como se describe y no hubo interferencia entre macetas. En el segundo, el crecimiento previo puede influir tanto en la asignación como en el resultado. Para la misma maceta interesan sus resultados con y sin fertilizante a las cuatro semanas. Sólo se observa el correspondiente al tratamiento recibido. | Usar dos respuestas anónimas para discutir cómo el diseño modifica la interpretación de una misma cifra. La explicación en lenguaje cotidiano basta en esta etapa. |
+| Verificación y alcance · 6 | Identifica qué revisar en el protocolo, por ejemplo, cómo se asignó y aplicó el tratamiento, o en qué población se hizo el estudio. La diferencia sale de datos simulados y cualquier recomendación para una especie real requeriría evidencia empírica pertinente. | Separar cálculo, supuestos del diseño y alcance de una conclusión. |
+
+Registrar evidencia breve por criterio y anotar si hubo ayuda o un fallo técnico. Si una respuesta quedó sin observar por tiempo o por acceso, conservar ese dato al planificar el apoyo. Devolver al grupo patrones de razonamiento y reservar las respuestas individuales para el seguimiento docente.
+
+### Cómo decidir el punto de arranque en IA
+
+Miguel y Octavio anticipan que será frecuente encontrar estudiantes que ya usan el chat y todavía se sienten inexpertos para valorar sus respuestas, y poco frecuente encontrar experiencia funcional con agentes. Son expectativas para contrastar con el autorreporte y con la evidencia del ejercicio.
+
+| Lo que muestra el diagnóstico | Punto de arranque propuesto |
+|---|---|
+| Hay uso del chat, con poca confianza o comprobaciones vagas. | **Valorar y calificar respuestas del chat.** Aplicar juntos una pauta breve: pertinencia para la pregunta, corrección contrastada con el protocolo o los datos, alcance de lo que se afirma e incertidumbre. Justificar un juicio y corregir la respuesta. |
+| El estudiante puede justificar una comprobación en chat y su contacto con agentes se limita a ver ejemplos o seguir una guía. | **Diseño de prompts y demostración agéntica.** Reformular una petición para pedir evidencia comprobable. Observar cómo se traduce la petición a una tarea con permisos, pasos de revisión y un criterio de finalización. |
+| El estudiante describe una tarea delegada de varios pasos, los límites que fijó y una comprobación concreta. | **Diseño de prompts y de agentes.** Redactar y comparar encargos, definir qué acciones se delegan y cuándo debe intervenir la persona, y acordar una prueba de aceptación del resultado. Confirmar el punto de partida con una tarea breve y con el entorno disponible. |
+
+Comparar el autorreporte con la justificación que cada estudiante ofrece al revisar la respuesta sobre las macetas. Si el grupo es mixto, usar una pauta común para valorar respuestas y ofrecer una extensión de diseño y supervisión a quienes ya puedan justificar sus comprobaciones. En M3 se puede aplicar la pauta al diseño experimental y al código que ejecuta el análisis. En M4, Octavio puede valorar su uso para comparar modelos, examinar supuestos o verificar un pronóstico.
+
+## Opción de aplicación autónoma
+
+Dar una ventana común de entrega que cierre con margen suficiente para revisar las respuestas antes de abrir M3. Cada estudiante puede usar su propio navegador, ejecutar R en Quarto o en su instalación habitual y declarar dónde lo ejecutó. Mantener el mismo caso, consignas y criterios en ambas modalidades. Ante una interrupción, se puede retomar el borrador y declarar la pausa. Ante un fallo de R, se conserva la predicción y se entrega lo que se pudo interpretar.
+
+Para conservar la secuencia, la versión interactiva pediría confirmar primero la predicción de la pregunta 2 y después mostraría el código. Las preguntas 4 a 6 se abrirían al confirmar la interpretación de la pregunta 3, también cuando se haya declarado un fallo técnico. Las primeras respuestas quedan disponibles para la revisión docente. Si se admite una corrección posterior, se conserva como revisión.
+
+**Marcas de tiempo propuestas.** Registrar para cada pregunta la hora del navegador al habilitarla por primera vez y al confirmar por primera vez la respuesta. Si hay revisión, guardar la hora de esa confirmación. Conservar las marcas al guardar y reabrir el borrador, e incluirlas en el JSON que acompaña la entrega. El receptor conservaría por separado su hora de recepción.
+
+| Marca | Para qué serviría |
+|---|---|
+| Primera apertura y primera confirmación | Estimar el tiempo transcurrido por pregunta y detectar consignas que merecen revisión. Conservar la apertura original al recargar. |
+| Confirmación de la predicción | Comprobar que la predicción registrada precede a la disponibilidad del código en el cuestionario. |
+| Recepción en el servidor | Confirmar cuándo llegó la entrega, con independencia del reloj del dispositivo. |
+
+El tiempo transcurrido puede incluir pausas, un cambio de ventana o un fallo de conexión. La secuencia registrada describe lo que ocurrió dentro del cuestionario. La versión autónoma incluiría una declaración breve sobre apoyo recibido, recursos consultados, incidencias y entorno de R. La revisión docente usaría las marcas para mejorar el instrumento, sin convertirlas en puntuaciones ni inferir de ellas el uso de IA. Los datos serían privados y el aviso explicaría, antes de empezar, qué se registra, quién lo revisa y para qué. Basta guardar las confirmaciones y aperturas previstas, sin registrar pulsaciones ni actividad fuera de la página.
+
+## Acuerdos por revisar con Oscar y Octavio
+
+- **Oscar, M2.** Confirmar si la codificación 0/1 y la lectura del coeficiente resultan familiares al cierre de regresión lineal simple. Si la codificación es nueva, acordar una breve explicación común. Valorar si se reserva un bloque en M2 o se abre una ventana de entrega autónoma que deje tiempo para leer las respuestas antes de la primera sesión de M3.
+- **M3.** Acordar qué respuestas vale la pena llevar anonimizadas a la apertura y qué apoyos ofrecer según se observe una dificultad de interpretación del modelo, de diseño o de ejecución en R.
+- **Octavio, M4.** Discutir si «Rutas de modelación en ciencia» puede organizar el módulo y dar a los procedimientos no paramétricos un lugar dentro de ese marco. El ejemplo siguiente permite discutir el alcance de la propuesta antes de elegir contenidos y técnicas.
+
+## M4 como rutas de modelación en ciencia
+
+### Qué entendemos por modelo
+
+**Propuesta conceptual de Miguel Equihua para la discusión con Oscar y Octavio.** Un modelo es una representación cognitiva, construida por seres humanos, de algún aspecto de la realidad. Elaborar, contrastar y revisar esas representaciones constituye el núcleo del trabajo científico. Pueden expresarse en una explicación verbal, un diagrama, una ecuación o una simulación. La pregunta científica orienta qué se representa, qué se simplifica y en qué condiciones cabe usar el modelo.
+
+De un modelo surgen mecanismos causales propuestos, contrastes que permiten examinarlos, predicciones y, cuando se representa explícitamente la incertidumbre, probabilidades. Varios mecanismos pueden ser compatibles con el mismo patrón de datos. El diseño y la evidencia permiten discernir qué explicaciones quedan mejor apoyadas y qué preguntas siguen abiertas.
+
+La **reproducibilidad** y la **capacidad de pronosticar** son dos criterios centrales. La primera permite reconstruir, con los mismos datos y procedimientos, el camino que llevó a un resultado. La segunda permite confrontar un modelo con observaciones nuevas, en condiciones declaradas. En el caso de las macetas, cualquiera puede reconstruir el coeficiente de 2 cm con los datos simulados. Evaluar si un modelo predice el crecimiento de macetas nuevas exige formular la predicción y contrastarla con nuevas observaciones. Para sostener una explicación causal también importa cómo se obtuvo la evidencia.
+
+### Tres rutas según la incógnita
+
+La diapositiva compartida por el responsable del curso distingue una entrada **E**, un sistema **S** y una respuesta **R**. La ruta depende de qué se conoce o se toma como punto de partida y qué se quiere averiguar. En el caso de las macetas, el fertilizante es la entrada, el crecimiento de las plantas bajo ciertas condiciones es el sistema y la longitud media de las hojas a las cuatro semanas es la respuesta.
+
+| Ruta de la diapositiva | Punto de partida e incógnita | Pregunta con las macetas |
+|---|---|---|
+| **Síntesis · entendimiento** | E y R observadas. Se quiere caracterizar S. | Al observar el tratamiento y las longitudes, ¿qué componentes de la respuesta del sistema podemos caracterizar? ¿Qué evidencia adicional distinguiría dos mecanismos compatibles con los mismos datos? |
+| **Análisis · predicción** | E especificada y un modelo de S. Se quiere anticipar R. | Con ese modelo, ¿qué longitud esperaríamos en nuevas macetas bajo condiciones comparables y cuánta incertidumbre tendría la predicción? |
+| **Instrumentación · control** | Un modelo de S y una respuesta R deseada. Se quiere elegir E. | ¿Qué tratamiento o dosis elegiríamos para alcanzar una longitud objetivo? ¿Qué habría que medir o ensayar antes de decidir? El caso sólo compara dos condiciones, de modo que no permite estimar una curva dosis–respuesta. |
+
+**Consecuencia para la inferencia estadística.** Desde esta concepción, argumentar a partir de datos requiere explicitar qué representación y qué supuestos sustentan el paso a la conclusión. Esa estructura puede apoyarse en un modelo probabilístico para los resultados, en el diseño de asignación o en supuestos que hacen comparables ciertas observaciones bajo una hipótesis. El modelo científico representa el sistema estudiado. El modelo estadístico o el esquema de asignación representa aspectos de cómo se generaron los datos y sustenta la inferencia. Una distribución de referencia puede justificar una prueba y dejar abierto el mecanismo biológico.
+
+**Ejemplo para M4: prueba de aleatorización.** Mantener los 2 cm observados como estadístico y plantear la hipótesis nula de que el fertilizante no cambia el resultado de ninguna maceta. Bajo esa hipótesis, las respuestas de las 12 macetas se mantienen fijas y se recalcula la diferencia de medias para cada asignación de seis macetas por grupo que permitía el diseño. Si el diseño daba igual probabilidad a cada reparto, la proporción de diferencias tan extremas como la observada, en valor absoluto, da la referencia para una prueba bilateral. La unidad de reasignación es la maceta. Si el encargado eligió las macetas por su crecimiento previo, ese conjunto de reasignaciones equiprobables deja de representar el diseño. El ejemplo ilustra cómo un procedimiento sin un supuesto de normalidad puede justificar su inferencia con una estructura explícita.
+
+**Continuidad para discutir.** M2 aporta la lectura del coeficiente. M3 examina qué aporta la asignación para interpretarlo causalmente. M4 puede volver a los mismos datos y pedir que el estudiante nombre la incógnita, explique qué sostiene su inferencia y diga qué otra evidencia necesitaría para pasar de describir una respuesta a predecirla o intervenir. La elección de rutas, casos y técnicas queda a discusión con Octavio.
+
+Antecedentes: programa analítico de Estadística y Diseño Experimental, enero de 2026, diagnóstico inicial de M3 2027 y diapositiva «Modelación en ciencia» compartida para la discusión de M4. La modalidad, la duración y el uso de las marcas de tiempo quedan para la conversación con Oscar y Octavio. El registro por pregunta se propone para la futura versión interactiva de este cuestionario.
